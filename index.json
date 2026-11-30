@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-11-30T02:15:42.101Z",
-  "total_datasets": 692,
-  "total_records": 1341043,
+  "generated": "2026-11-30T02:15:50.486Z",
+  "total_datasets": 693,
+  "total_records": 1341136,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "economy",
@@ -477,6 +477,31 @@
         "xlsx": {
           "name": "fr-prix-goncourt-laureats_FR.xlsx",
           "size": 14020
+        }
+      }
+    },
+    {
+      "id": "fr-prix-interallie-laureats",
+      "name": "Lauréats du prix Interallié",
+      "category": "culture",
+      "record_count": 93,
+      "columns": [
+        "year",
+        "author",
+        "title",
+        "publisher"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Prix_Interallié",
+      "updated": "2026-11",
+      "size": 14358,
+      "files": {
+        "csv": {
+          "name": "fr-prix-interallie-laureats_FR.csv",
+          "size": 5584
+        },
+        "xlsx": {
+          "name": "fr-prix-interallie-laureats_FR.xlsx",
+          "size": 11081
         }
       }
     },
