@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-11-27T02:14:51.622Z",
-  "total_datasets": 691,
-  "total_records": 1341021,
+  "generated": "2026-11-30T02:15:42.101Z",
+  "total_datasets": 692,
+  "total_records": 1341043,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -553,6 +553,31 @@
         "xlsx": {
           "name": "fr-gouverneurs-banque-de-france_FR.xlsx",
           "size": 7772
+        }
+      }
+    },
+    {
+      "id": "fr-marches-d-interet-national",
+      "name": "Marchés d'intérêt national (MIN) en France",
+      "category": "economy",
+      "record_count": 22,
+      "columns": [
+        "market",
+        "classification_decree",
+        "declassification",
+        "status"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Marché_d'intérêt_national",
+      "updated": "2026-11",
+      "size": 5261,
+      "files": {
+        "csv": {
+          "name": "fr-marches-d-interet-national_FR.csv",
+          "size": 1222
+        },
+        "xlsx": {
+          "name": "fr-marches-d-interet-national_FR.xlsx",
+          "size": 7560
         }
       }
     },
