@@ -1,0 +1,401 @@
+{
+  "id": "fr-films-francais-plus-grosses-recettes-mondiales",
+  "name": "Films français ayant les plus grosses recettes au box-office mondial",
+  "title": "Films français ayant les plus grosses recettes au box-office mondial",
+  "description": "Les 50 films de production française ayant réalisé les plus grosses recettes mondiales (en dollars US), avec réalisateur et année de sortie. Source : Wikipédia en français.",
+  "category": "entertainment",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_plus_gros_succès_français_au_box-office_mondial",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_plus_gros_succès_français_au_box-office_mondial",
+  "updated": "2026-12",
+  "record_count": 50,
+  "columns": [
+    {
+      "key": "rang",
+      "label": "Rang",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "realisateur",
+      "label": "Realisateur",
+      "type": "string"
+    },
+    {
+      "key": "annee",
+      "label": "Annee",
+      "type": "number"
+    },
+    {
+      "key": "recettes_usd",
+      "label": "Recettes Usd",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "rang": 1,
+      "film": "Lucy",
+      "realisateur": "Luc Besson",
+      "annee": 2014,
+      "recettes_usd": 458863600
+    },
+    {
+      "rang": 2,
+      "film": "Intouchables",
+      "realisateur": "Éric Toledano / Olivier Nakache",
+      "annee": 2011,
+      "recettes_usd": 426588510
+    },
+    {
+      "rang": 3,
+      "film": "Taken 2",
+      "realisateur": "Olivier Megaton",
+      "annee": 2012,
+      "recettes_usd": 376141306
+    },
+    {
+      "rang": 4,
+      "film": "Taken 3",
+      "realisateur": "Olivier Megaton",
+      "annee": 2015,
+      "recettes_usd": 326479141
+    },
+    {
+      "rang": 5,
+      "film": "Le Cinquième Élément",
+      "realisateur": "Luc Besson",
+      "annee": 1997,
+      "recettes_usd": 263920180
+    },
+    {
+      "rang": 6,
+      "film": "Bienvenue chez les Ch'tis",
+      "realisateur": "Dany Boon",
+      "annee": 2008,
+      "recettes_usd": 245144417
+    },
+    {
+      "rang": 7,
+      "film": "Taken",
+      "realisateur": "Pierre Morel",
+      "annee": 2008,
+      "recettes_usd": 226837760
+    },
+    {
+      "rang": 8,
+      "film": "Valérian et La Cité des Mille Planètes",
+      "realisateur": "Luc Besson",
+      "annee": 2017,
+      "recettes_usd": 225874228
+    },
+    {
+      "rang": 9,
+      "film": "Qu'est-ce qu'on a fait au Bon Dieu?",
+      "realisateur": "Philippe de Chauveron",
+      "annee": 2014,
+      "recettes_usd": 176404493
+    },
+    {
+      "rang": 10,
+      "film": "Le Fabuleux Destin d'Amélie Poulain",
+      "realisateur": "Jean-Pierre Jeunet",
+      "annee": 2001,
+      "recettes_usd": 173921954
+    },
+    {
+      "rang": 11,
+      "film": "L'Ours",
+      "realisateur": "Jean-Jacques Annaud",
+      "annee": 1988,
+      "recettes_usd": 138241022
+    },
+    {
+      "rang": 12,
+      "film": "The Artist",
+      "realisateur": "Michel Hazanavicius",
+      "annee": 2011,
+      "recettes_usd": 133471171
+    },
+    {
+      "rang": 13,
+      "film": "Astérix aux Jeux olympiques",
+      "realisateur": "Thomas Langmann / Frédéric Forestier",
+      "annee": 2008,
+      "recettes_usd": 131856927
+    },
+    {
+      "rang": 14,
+      "film": "Astérix et Obélix: Mission Cléopâtre",
+      "realisateur": "Alain Chabat",
+      "annee": 2002,
+      "recettes_usd": 128027976
+    },
+    {
+      "rang": 15,
+      "film": "La Marche de l'empereur",
+      "realisateur": "Luc Jacquet",
+      "annee": 2005,
+      "recettes_usd": 127392693
+    },
+    {
+      "rang": 16,
+      "film": "Le Dernier Loup",
+      "realisateur": "Jean-Jacques Annaud",
+      "annee": 2015,
+      "recettes_usd": 125837070
+    },
+    {
+      "rang": 17,
+      "film": "Le Pianiste",
+      "realisateur": "Roman Polanski",
+      "annee": 2002,
+      "recettes_usd": 120072577
+    },
+    {
+      "rang": 18,
+      "film": "Emmanuelle",
+      "realisateur": "Just Jaeckin",
+      "annee": 1974,
+      "recettes_usd": 112100000
+    },
+    {
+      "rang": 19,
+      "film": "Ballerina",
+      "realisateur": "Éric Summer / Éric Warin",
+      "annee": 2016,
+      "recettes_usd": 109573511
+    },
+    {
+      "rang": 20,
+      "film": "Le Transporteur 3",
+      "realisateur": "Olivier Megaton",
+      "annee": 2008,
+      "recettes_usd": 108979549
+    },
+    {
+      "rang": 21,
+      "film": "Arthur et les Minimoys",
+      "realisateur": "Luc Besson",
+      "annee": 2006,
+      "recettes_usd": 108605609
+    },
+    {
+      "rang": 22,
+      "film": "Astérix et Obélix contre César",
+      "realisateur": "Claude Zidi",
+      "annee": 1999,
+      "recettes_usd": 101644060
+    },
+    {
+      "rang": 23,
+      "film": "Les Visiteurs",
+      "realisateur": "Jean-Marie Poiré",
+      "annee": 1993,
+      "recettes_usd": 98755038
+    },
+    {
+      "rang": 24,
+      "film": "Le Petit Prince",
+      "realisateur": "Mark Osborne",
+      "annee": 2015,
+      "recettes_usd": 97571250
+    },
+    {
+      "rang": 25,
+      "film": "Rien à déclarer",
+      "realisateur": "Dany Boon",
+      "annee": 2011,
+      "recettes_usd": 93811164
+    },
+    {
+      "rang": 26,
+      "film": "Le Transporteur 2",
+      "realisateur": "Louis Leterrier",
+      "annee": 2005,
+      "recettes_usd": 89083229
+    },
+    {
+      "rang": 27,
+      "film": "Les Choristes",
+      "realisateur": "Christophe Barratier",
+      "annee": 2004,
+      "recettes_usd": 88385944
+    },
+    {
+      "rang": 28,
+      "film": "Qu'est-ce qu'on a encore fait au Bon Dieu?",
+      "realisateur": "Philippe de Chauveron",
+      "annee": 2018,
+      "recettes_usd": 87761988
+    },
+    {
+      "rang": 29,
+      "film": "La Môme",
+      "realisateur": "Olivier Dahan",
+      "annee": 2007,
+      "recettes_usd": 87484847
+    },
+    {
+      "rang": 30,
+      "film": "Le Comte de Monte-Cristo",
+      "realisateur": "Alexandre de La Patellière / Matthieu Delaporte",
+      "annee": 2024,
+      "recettes_usd": 85935920
+    },
+    {
+      "rang": 31,
+      "film": "Un p'tit truc en plus",
+      "realisateur": "Artus",
+      "annee": 2024,
+      "recettes_usd": 84387951
+    },
+    {
+      "rang": 32,
+      "film": "Les Bronzés 3",
+      "realisateur": "Patrice Leconte",
+      "annee": 2006,
+      "recettes_usd": 84152064
+    },
+    {
+      "rang": 33,
+      "film": "Océans",
+      "realisateur": "Jacques Perrin / Jacques Cluzaud",
+      "annee": 2009,
+      "recettes_usd": 83090556
+    },
+    {
+      "rang": 34,
+      "film": "Malavita",
+      "realisateur": "Luc Besson",
+      "annee": 2013,
+      "recettes_usd": 78418811
+    },
+    {
+      "rang": 35,
+      "film": "Le Nom de la rose",
+      "realisateur": "Jean-Jacques Annaud",
+      "annee": 1986,
+      "recettes_usd": 77153847
+    },
+    {
+      "rang": 36,
+      "film": "La Famille Bélier",
+      "realisateur": "Éric Lartigau",
+      "annee": 2014,
+      "recettes_usd": 72775689
+    },
+    {
+      "rang": 37,
+      "film": "Le Transporteur: Héritage",
+      "realisateur": "Camille Delamarre",
+      "annee": 2015,
+      "recettes_usd": 72629670
+    },
+    {
+      "rang": 38,
+      "film": "Babylon A.D.",
+      "realisateur": "Mathieu Kassovitz",
+      "annee": 2008,
+      "recettes_usd": 72109200
+    },
+    {
+      "rang": 39,
+      "film": "Colombiana",
+      "realisateur": "Olivier Megaton",
+      "annee": 2011,
+      "recettes_usd": 71508440
+    },
+    {
+      "rang": 40,
+      "film": "Brick Mansions",
+      "realisateur": "Camille Delamarre",
+      "annee": 2014,
+      "recettes_usd": 71416730
+    },
+    {
+      "rang": 41,
+      "film": "Le Pacte des loups",
+      "realisateur": "Christophe Gans",
+      "annee": 2001,
+      "recettes_usd": 70767418
+    },
+    {
+      "rang": 42,
+      "film": "Un Indien dans la ville",
+      "realisateur": "Hervé Palud",
+      "annee": 1994,
+      "recettes_usd": 70497787
+    },
+    {
+      "rang": 43,
+      "film": "Un long dimanche de fiançailles",
+      "realisateur": "Jean-Pierre Jeunet",
+      "annee": 2004,
+      "recettes_usd": 69424389
+    },
+    {
+      "rang": 44,
+      "film": "Jeanne d'Arc",
+      "realisateur": "Luc Besson",
+      "annee": 1999,
+      "recettes_usd": 66976317
+    },
+    {
+      "rang": 45,
+      "film": "Taxi 3",
+      "realisateur": "Gérard Krawczyk",
+      "annee": 2002,
+      "recettes_usd": 65497208
+    },
+    {
+      "rang": 46,
+      "film": "Le Dîner de cons",
+      "realisateur": "Francis Veber",
+      "annee": 1998,
+      "recettes_usd": 65434960
+    },
+    {
+      "rang": 47,
+      "film": "Taxi 4",
+      "realisateur": "Gérard Krawczyk",
+      "annee": 2007,
+      "recettes_usd": 65125001
+    },
+    {
+      "rang": 48,
+      "film": "Le Baiser mortel du dragon",
+      "realisateur": "Chris Nahon",
+      "annee": 2001,
+      "recettes_usd": 64437847
+    },
+    {
+      "rang": 49,
+      "film": "Le Petit Nicolas",
+      "realisateur": "Laurent Tirard",
+      "annee": 2010,
+      "recettes_usd": 62794894
+    },
+    {
+      "rang": 50,
+      "film": "Deux Frères",
+      "realisateur": "Jean-Jacques Annaud",
+      "annee": 2004,
+      "recettes_usd": 62174008
+    }
+  ],
+  "meta": {
+    "title": "Films français ayant les plus grosses recettes au box-office mondial - Free Download",
+    "description": "Les 50 films de production française ayant réalisé les plus grosses recettes mondiales (en dollars US), avec réalisateur et année de sortie. Source : Wikipédia en français. Contains 50 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Films français ayant les plus grosses recettes au box-office mondial | ListBase",
+    "seo_description": "Download Films français ayant les plus grosses recettes au box-office mondial — 50 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 50 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_plus_gros_succès_français_au_box-office_mondial"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-11-30T02:15:58.667Z",
-  "total_datasets": 694,
-  "total_records": 1341160,
+  "generated": "2026-12-01T02:12:12.519Z",
+  "total_datasets": 695,
+  "total_records": 1341210,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -1967,6 +1967,32 @@
         "xlsx": {
           "name": "fr-chaines-de-television_FR.xlsx",
           "size": 11996
+        }
+      }
+    },
+    {
+      "id": "fr-films-francais-plus-grosses-recettes-mondiales",
+      "name": "Films français ayant les plus grosses recettes au box-office mondial",
+      "category": "entertainment",
+      "record_count": 50,
+      "columns": [
+        "rang",
+        "film",
+        "realisateur",
+        "annee",
+        "recettes_usd"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_plus_gros_succès_français_au_box-office_mondial",
+      "updated": "2026-12",
+      "size": 10095,
+      "files": {
+        "csv": {
+          "name": "fr-films-francais-plus-grosses-recettes-mondiales_FR.csv",
+          "size": 3217
+        },
+        "xlsx": {
+          "name": "fr-films-francais-plus-grosses-recettes-mondiales_FR.xlsx",
+          "size": 9334
         }
       }
     },
