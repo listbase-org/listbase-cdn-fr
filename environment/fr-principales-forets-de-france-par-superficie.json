@@ -1,0 +1,292 @@
+{
+  "id": "fr-principales-forets-de-france-par-superficie",
+  "name": "Principales forêts de France par superficie",
+  "title": "Principales forêts de France par superficie",
+  "description": "Grandes forêts et massifs forestiers de France métropolitaine et d’outre-mer de plus de 40 km², avec départements concernés et superficie approximative en km². Source : Wikipédia en français.",
+  "category": "environment",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_principales_forêts_de_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_principales_forêts_de_France",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "foret",
+      "label": "Foret",
+      "type": "string"
+    },
+    {
+      "key": "departements",
+      "label": "Departements",
+      "type": "string"
+    },
+    {
+      "key": "superficie_km2",
+      "label": "Superficie Km2",
+      "type": "number"
+    },
+    {
+      "key": "outre_mer",
+      "label": "Outre Mer",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "foret": "Forêt amazonienne",
+      "departements": "Guyane",
+      "superficie_km2": 74500,
+      "outre_mer": "oui"
+    },
+    {
+      "foret": "Forêt des Landes",
+      "departements": "Landes, Gironde et Lot-et-Garonne",
+      "superficie_km2": 12650,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Vercors",
+      "departements": "Isère",
+      "superficie_km2": 1250,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du littoral",
+      "departements": "Guadeloupe",
+      "superficie_km2": 650,
+      "outre_mer": "oui"
+    },
+    {
+      "foret": "Forêt d'Orléans",
+      "departements": "Loiret",
+      "superficie_km2": 500,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de la Double",
+      "departements": "Dordogne",
+      "superficie_km2": 500,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Landais",
+      "departements": "Dordogne",
+      "superficie_km2": 500,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Massif forestier du Beaujolais",
+      "departements": "Rhône",
+      "superficie_km2": 450,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de la Grande Chartreuse",
+      "departements": "Isère et Savoie",
+      "superficie_km2": 425,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Fontainebleau",
+      "departements": "Seine-et-Marne",
+      "superficie_km2": 250,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Haguenau",
+      "departements": "Bas-Rhin",
+      "superficie_km2": 210,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Chaux",
+      "departements": "Jura",
+      "superficie_km2": 205,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt d'Iraty",
+      "departements": "Pyrénées-Atlantiques",
+      "superficie_km2": 173,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt d'Arc-en-Barrois",
+      "departements": "Haute-Marne",
+      "superficie_km2": 152,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt d'Écouves",
+      "departements": "Orne",
+      "superficie_km2": 150,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Darney",
+      "departements": "Vosges et Haute-Saône",
+      "superficie_km2": 150,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Mont-Aigoual",
+      "departements": "Lozère et Gard",
+      "superficie_km2": 150,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Compiègne",
+      "departements": "Oise",
+      "superficie_km2": 143,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Tronçais",
+      "departements": "Allier",
+      "superficie_km2": 130,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de la Hardt",
+      "departements": "Haut-Rhin",
+      "superficie_km2": 130,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Haye",
+      "departements": "Meurthe-et-Moselle",
+      "superficie_km2": 110,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Mercoire",
+      "departements": "Lozère",
+      "superficie_km2": 110,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt domaniale de Lyons",
+      "departements": "Seine-Maritime et Eure",
+      "superficie_km2": 107,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt d'Horte",
+      "departements": "Charente",
+      "superficie_km2": 100,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Haut-Vallespir",
+      "departements": "Pyrénées-Orientales",
+      "superficie_km2": 100,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Mormal",
+      "departements": "Nord",
+      "superficie_km2": 91,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Sidobre",
+      "departements": "Tarn",
+      "superficie_km2": 88,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Bonnevaux",
+      "departements": "Isère",
+      "superficie_km2": 85,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Paimpont",
+      "departements": "Ille-et-Vilaine",
+      "superficie_km2": 80,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de la Coubre",
+      "departements": "Charente-Maritime",
+      "superficie_km2": 79,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Fontfroide",
+      "departements": "Aude",
+      "superficie_km2": 77,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt des Bertranges",
+      "departements": "Nièvre",
+      "superficie_km2": 76,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Moulière",
+      "departements": "Vienne",
+      "superficie_km2": 68,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Bercé",
+      "departements": "Sarthe",
+      "superficie_km2": 54,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Vierzon",
+      "departements": "Cher",
+      "superficie_km2": 53,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Châteauroux",
+      "departements": "Indre",
+      "superficie_km2": 52,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Perseigne",
+      "departements": "Sarthe",
+      "superficie_km2": 51,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de la Lande",
+      "departements": "Charente-Maritime",
+      "superficie_km2": 50,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Gérardmer",
+      "departements": "Vosges",
+      "superficie_km2": 48,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt du Gâvre",
+      "departements": "Loire-Atlantique",
+      "superficie_km2": 45,
+      "outre_mer": "non"
+    },
+    {
+      "foret": "Forêt de Boulogne",
+      "departements": "Loir-et-Cher",
+      "superficie_km2": 41,
+      "outre_mer": "non"
+    }
+  ],
+  "meta": {
+    "title": "Principales forêts de France par superficie - Free Download",
+    "description": "Grandes forêts et massifs forestiers de France métropolitaine et d’outre-mer de plus de 40 km², avec départements concernés et superficie approximative en km². Source : Wikipédia en français. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Principales forêts de France par superficie | ListBase",
+    "seo_description": "Download Principales forêts de France par superficie — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_principales_forêts_de_France"
+    ]
+  }
+}

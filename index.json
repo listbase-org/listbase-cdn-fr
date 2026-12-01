@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-01T02:12:12.519Z",
-  "total_datasets": 695,
-  "total_records": 1341210,
+  "generated": "2026-12-01T02:12:21.221Z",
+  "total_datasets": 696,
+  "total_records": 1341251,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -2255,6 +2255,31 @@
         "xlsx": {
           "name": "fr-plus-grands-lacs-et-etangs-naturels_FR.xlsx",
           "size": 11729
+        }
+      }
+    },
+    {
+      "id": "fr-principales-forets-de-france-par-superficie",
+      "name": "Principales forêts de France par superficie",
+      "category": "environment",
+      "record_count": 41,
+      "columns": [
+        "foret",
+        "departements",
+        "superficie_km2",
+        "outre_mer"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_principales_forêts_de_France",
+      "updated": "2026-12",
+      "size": 7659,
+      "files": {
+        "csv": {
+          "name": "fr-principales-forets-de-france-par-superficie_FR.csv",
+          "size": 1988
+        },
+        "xlsx": {
+          "name": "fr-principales-forets-de-france-par-superficie_FR.xlsx",
+          "size": 8247
         }
       }
     },
