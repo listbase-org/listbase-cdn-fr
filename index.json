@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-01T02:12:21.221Z",
-  "total_datasets": 696,
-  "total_records": 1341251,
+  "generated": "2026-12-01T02:12:30.466Z",
+  "total_datasets": 697,
+  "total_records": 1341362,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -2729,6 +2729,31 @@
         "xlsx": {
           "name": "fr-specialites-regionales-charcuterie_FR.xlsx",
           "size": 13065
+        }
+      }
+    },
+    {
+      "id": "fr-specialites-regionales-confiserie-chocolaterie",
+      "name": "Spécialités régionales françaises de confiserie et de chocolaterie",
+      "category": "food",
+      "record_count": 111,
+      "columns": [
+        "region",
+        "departement_ou_territoire",
+        "type",
+        "specialites"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_spécialités_régionales_françaises_de_confiserie_et_de_chocolaterie",
+      "updated": "2026-12",
+      "size": 27788,
+      "files": {
+        "csv": {
+          "name": "fr-specialites-regionales-confiserie-chocolaterie_FR.csv",
+          "size": 14433
+        },
+        "xlsx": {
+          "name": "fr-specialites-regionales-confiserie-chocolaterie_FR.xlsx",
+          "size": 13448
         }
       }
     },
