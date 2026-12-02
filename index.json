@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-02T02:19:44.832Z",
-  "total_datasets": 698,
-  "total_records": 1341405,
+  "generated": "2026-12-02T02:19:53.760Z",
+  "total_datasets": 699,
+  "total_records": 1341466,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -15313,6 +15313,29 @@
         "xlsx": {
           "name": "fr-academie-francaise-membres-actuels_FR.xlsx",
           "size": 8352
+        }
+      }
+    },
+    {
+      "id": "fr-faux-anglicismes",
+      "name": "Faux anglicismes en français",
+      "category": "language",
+      "record_count": 61,
+      "columns": [
+        "terme_francais",
+        "equivalent_anglais"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_faux_anglicismes_en_français",
+      "updated": "2026-12",
+      "size": 9308,
+      "files": {
+        "csv": {
+          "name": "fr-faux-anglicismes_FR.csv",
+          "size": 3697
+        },
+        "xlsx": {
+          "name": "fr-faux-anglicismes_FR.xlsx",
+          "size": 9335
         }
       }
     },
