@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-02T02:19:53.760Z",
-  "total_datasets": 699,
-  "total_records": 1341466,
+  "generated": "2026-12-02T02:20:02.670Z",
+  "total_datasets": 700,
+  "total_records": 1341504,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -14977,6 +14977,29 @@
         "xlsx": {
           "name": "fr-deces-esperance-de-vie_FR.xlsx",
           "size": 10839
+        }
+      }
+    },
+    {
+      "id": "fr-maladies-a-declaration-obligatoire",
+      "name": "Maladies à déclaration obligatoire en France",
+      "category": "health",
+      "record_count": 38,
+      "columns": [
+        "maladie",
+        "precision"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_maladies_à_signalement_obligatoire_en_France",
+      "updated": "2026-12",
+      "size": 5167,
+      "files": {
+        "csv": {
+          "name": "fr-maladies-a-declaration-obligatoire_FR.csv",
+          "size": 1572
+        },
+        "xlsx": {
+          "name": "fr-maladies-a-declaration-obligatoire_FR.xlsx",
+          "size": 7952
         }
       }
     },
