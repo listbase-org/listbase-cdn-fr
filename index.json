@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-03T02:18:15.947Z",
-  "total_datasets": 701,
-  "total_records": 1341634,
+  "generated": "2026-12-03T02:18:24.901Z",
+  "total_datasets": 702,
+  "total_records": 1341766,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -16227,6 +16227,34 @@
         "xlsx": {
           "name": "fr-presidents-du-senat_FR.xlsx",
           "size": 8433
+        }
+      }
+    },
+    {
+      "id": "fr-recours-article-49-3",
+      "name": "Recours à l'article 49 alinéa 3 de la Constitution (1959–2026)",
+      "category": "politics",
+      "record_count": 132,
+      "columns": [
+        "premier_ministre",
+        "legislature",
+        "texte",
+        "engagement",
+        "motion_censure_vote",
+        "majorite_requise",
+        "voix_pour_censure"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_usages_de_l'article_49_alinéa_3_de_la_Constitution_de_la_Cinquième_République_française",
+      "updated": "2026-12",
+      "size": 44527,
+      "files": {
+        "csv": {
+          "name": "fr-recours-article-49-3_FR.csv",
+          "size": 17843
+        },
+        "xlsx": {
+          "name": "fr-recours-article-49-3_FR.xlsx",
+          "size": 13447
         }
       }
     },
