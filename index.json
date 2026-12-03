@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-02T02:20:02.670Z",
-  "total_datasets": 700,
-  "total_records": 1341504,
+  "generated": "2026-12-03T02:18:15.947Z",
+  "total_datasets": 701,
+  "total_records": 1341634,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -15821,6 +15821,35 @@
         "xlsx": {
           "name": "fr-albums-numero-un_FR.xlsx",
           "size": 53448
+        }
+      }
+    },
+    {
+      "id": "fr-albums-plus-vendus-par-annee-2010-2017",
+      "name": "Albums les plus vendus en France par année (2010–2017)",
+      "category": "music",
+      "record_count": 130,
+      "columns": [
+        "annee",
+        "rang",
+        "artiste",
+        "album",
+        "pays",
+        "date_de_sortie",
+        "ventes_annee",
+        "remarque"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Classement_des_meilleures_ventes_de_disques_en_France",
+      "updated": "2026-12",
+      "size": 33143,
+      "files": {
+        "csv": {
+          "name": "fr-albums-plus-vendus-par-annee-2010-2017_FR.csv",
+          "size": 10989
+        },
+        "xlsx": {
+          "name": "fr-albums-plus-vendus-par-annee-2010-2017_FR.xlsx",
+          "size": 13952
         }
       }
     },
