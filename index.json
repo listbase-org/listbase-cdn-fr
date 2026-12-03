@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-03T02:18:24.901Z",
-  "total_datasets": 702,
-  "total_records": 1341766,
+  "generated": "2026-12-03T02:18:33.355Z",
+  "total_datasets": 703,
+  "total_records": 1341815,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -15311,6 +15311,32 @@
         "xlsx": {
           "name": "fr-regimes-politiques_FR.xlsx",
           "size": 8259
+        }
+      }
+    },
+    {
+      "id": "fr-rois-et-ducs-de-bretagne",
+      "name": "Rois et ducs de Bretagne",
+      "category": "history",
+      "record_count": 49,
+      "columns": [
+        "nom",
+        "nom_complet",
+        "debut_regne",
+        "fin_regne",
+        "periode"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_rois_puis_ducs_de_Bretagne",
+      "updated": "2026-12",
+      "size": 13239,
+      "files": {
+        "csv": {
+          "name": "fr-rois-et-ducs-de-bretagne_FR.csv",
+          "size": 6188
+        },
+        "xlsx": {
+          "name": "fr-rois-et-ducs-de-bretagne_FR.xlsx",
+          "size": 9555
         }
       }
     },
