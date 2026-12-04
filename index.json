@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-03T02:18:33.355Z",
-  "total_datasets": 703,
-  "total_records": 1341815,
+  "generated": "2026-12-04T02:16:23.225Z",
+  "total_datasets": 704,
+  "total_records": 1341916,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -20141,6 +20141,32 @@
         "xlsx": {
           "name": "fr-immigres-par-origine-1968-2021_FR.xlsx",
           "size": 7943
+        }
+      }
+    },
+    {
+      "id": "fr-logements-sociaux-par-departement-2025",
+      "name": "Logements sociaux par département (2025)",
+      "category": "society",
+      "record_count": 101,
+      "columns": [
+        "code_departement",
+        "departement",
+        "logements_sociaux_pour_10000_hab",
+        "part_logements_individuels_pct",
+        "loyer_moyen_eur_m2"
+      ],
+      "source": "https://www.insee.fr/fr/statistiques/2012709",
+      "updated": "2026-12",
+      "size": 22905,
+      "files": {
+        "csv": {
+          "name": "fr-logements-sociaux-par-departement-2025_FR.csv",
+          "size": 3859
+        },
+        "xlsx": {
+          "name": "fr-logements-sociaux-par-departement-2025_FR.xlsx",
+          "size": 10548
         }
       }
     },
