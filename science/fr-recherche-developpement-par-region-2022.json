@@ -1,0 +1,187 @@
+{
+  "id": "fr-recherche-developpement-par-region-2022",
+  "name": "Recherche et développement par région (2022)",
+  "title": "Recherche et développement par région (2022)",
+  "description": "Dépenses intérieures de recherche et développement (en millions d'euros) et effectifs de R&D en équivalent temps plein (total et chercheurs) des entreprises et des organismes publics dans chaque région française en 2022. Source : Insee, TCRED, d'après le ministère de l'Enseignement supérieur et de la Recherche (SIES).",
+  "category": "science",
+  "source": "https://www.insee.fr/fr/statistiques/2012709",
+  "source_url": "https://www.insee.fr/fr/statistiques/2012709",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "depenses_rd_entreprises_meur",
+      "label": "Depenses Rd Entreprises Meur",
+      "type": "number"
+    },
+    {
+      "key": "depenses_rd_organismes_publics_meur",
+      "label": "Depenses Rd Organismes Publics Meur",
+      "type": "number"
+    },
+    {
+      "key": "effectifs_rd_entreprises_etp",
+      "label": "Effectifs Rd Entreprises Etp",
+      "type": "number"
+    },
+    {
+      "key": "chercheurs_entreprises_etp",
+      "label": "Chercheurs Entreprises Etp",
+      "type": "number"
+    },
+    {
+      "key": "effectifs_rd_organismes_publics_etp",
+      "label": "Effectifs Rd Organismes Publics Etp",
+      "type": "number"
+    },
+    {
+      "key": "chercheurs_organismes_publics_etp",
+      "label": "Chercheurs Organismes Publics Etp",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Île-de-France",
+      "depenses_rd_entreprises_meur": 15907,
+      "depenses_rd_organismes_publics_meur": 6436,
+      "effectifs_rd_entreprises_etp": 118537,
+      "chercheurs_entreprises_etp": 90625,
+      "effectifs_rd_organismes_publics_etp": 67936,
+      "chercheurs_organismes_publics_etp": 45459
+    },
+    {
+      "region": "Auvergne-Rhône-Alpes",
+      "depenses_rd_entreprises_meur": 6758,
+      "depenses_rd_organismes_publics_meur": 2575,
+      "effectifs_rd_entreprises_etp": 49529,
+      "chercheurs_entreprises_etp": 32193,
+      "effectifs_rd_organismes_publics_etp": 25323,
+      "chercheurs_organismes_publics_etp": 17395
+    },
+    {
+      "region": "Occitanie",
+      "depenses_rd_entreprises_meur": 4051,
+      "depenses_rd_organismes_publics_meur": 3224,
+      "effectifs_rd_entreprises_etp": 32227,
+      "chercheurs_entreprises_etp": 23797,
+      "effectifs_rd_organismes_publics_etp": 25847,
+      "chercheurs_organismes_publics_etp": 16765
+    },
+    {
+      "region": "Provence-Alpes-Côte d'Azur",
+      "depenses_rd_entreprises_meur": 2302,
+      "depenses_rd_organismes_publics_meur": 1791,
+      "effectifs_rd_entreprises_etp": 18238,
+      "chercheurs_entreprises_etp": 13174,
+      "effectifs_rd_organismes_publics_etp": 15408,
+      "chercheurs_organismes_publics_etp": 9985
+    },
+    {
+      "region": "Nouvelle-Aquitaine",
+      "depenses_rd_entreprises_meur": 1878,
+      "depenses_rd_organismes_publics_meur": 1109,
+      "effectifs_rd_entreprises_etp": 14493,
+      "chercheurs_entreprises_etp": 9365,
+      "effectifs_rd_organismes_publics_etp": 11784,
+      "chercheurs_organismes_publics_etp": 7606
+    },
+    {
+      "region": "Hauts-de-France",
+      "depenses_rd_entreprises_meur": 1285,
+      "depenses_rd_organismes_publics_meur": 819,
+      "effectifs_rd_entreprises_etp": 10327,
+      "chercheurs_entreprises_etp": 6387,
+      "effectifs_rd_organismes_publics_etp": 8837,
+      "chercheurs_organismes_publics_etp": 6123
+    },
+    {
+      "region": "Bretagne",
+      "depenses_rd_entreprises_meur": 1258,
+      "depenses_rd_organismes_publics_meur": 854,
+      "effectifs_rd_entreprises_etp": 12258,
+      "chercheurs_entreprises_etp": 8232,
+      "effectifs_rd_organismes_publics_etp": 8794,
+      "chercheurs_organismes_publics_etp": 5474
+    },
+    {
+      "region": "Grand Est",
+      "depenses_rd_entreprises_meur": 1246,
+      "depenses_rd_organismes_publics_meur": 1168,
+      "effectifs_rd_entreprises_etp": 11016,
+      "chercheurs_entreprises_etp": 6362,
+      "effectifs_rd_organismes_publics_etp": 12111,
+      "chercheurs_organismes_publics_etp": 8303
+    },
+    {
+      "region": "Bourgogne-Franche-Comté",
+      "depenses_rd_entreprises_meur": 1178,
+      "depenses_rd_organismes_publics_meur": 304,
+      "effectifs_rd_entreprises_etp": 8727,
+      "chercheurs_entreprises_etp": 5369,
+      "effectifs_rd_organismes_publics_etp": 3695,
+      "chercheurs_organismes_publics_etp": 2506
+    },
+    {
+      "region": "Pays de la Loire",
+      "depenses_rd_entreprises_meur": 1141,
+      "depenses_rd_organismes_publics_meur": 607,
+      "effectifs_rd_entreprises_etp": 11832,
+      "chercheurs_entreprises_etp": 7379,
+      "effectifs_rd_organismes_publics_etp": 6707,
+      "chercheurs_organismes_publics_etp": 4278
+    },
+    {
+      "region": "Normandie",
+      "depenses_rd_entreprises_meur": 1040,
+      "depenses_rd_organismes_publics_meur": 432,
+      "effectifs_rd_entreprises_etp": 8801,
+      "chercheurs_entreprises_etp": 4884,
+      "effectifs_rd_organismes_publics_etp": 4379,
+      "chercheurs_organismes_publics_etp": 2792
+    },
+    {
+      "region": "Centre-Val de Loire",
+      "depenses_rd_entreprises_meur": 882,
+      "depenses_rd_organismes_publics_meur": 315,
+      "effectifs_rd_entreprises_etp": 6733,
+      "chercheurs_entreprises_etp": 3751,
+      "effectifs_rd_organismes_publics_etp": 3876,
+      "chercheurs_organismes_publics_etp": 2366
+    },
+    {
+      "region": "Ensemble des DOM",
+      "depenses_rd_entreprises_meur": 29,
+      "depenses_rd_organismes_publics_meur": 213,
+      "effectifs_rd_entreprises_etp": 364,
+      "chercheurs_entreprises_etp": 179,
+      "effectifs_rd_organismes_publics_etp": 2894,
+      "chercheurs_organismes_publics_etp": 1717
+    },
+    {
+      "region": "Corse",
+      "depenses_rd_entreprises_meur": 10,
+      "depenses_rd_organismes_publics_meur": 27,
+      "effectifs_rd_entreprises_etp": 123,
+      "chercheurs_entreprises_etp": 80,
+      "effectifs_rd_organismes_publics_etp": 418,
+      "chercheurs_organismes_publics_etp": 278
+    }
+  ],
+  "meta": {
+    "title": "Recherche et développement par région (2022) - Free Download",
+    "description": "Dépenses intérieures de recherche et développement (en millions d'euros) et effectifs de R&D en équivalent temps plein (total et chercheurs) des entreprises et des organismes publics dans chaque région française en 2022. Source : Insee, TCRED, d'après le ministère de l'Enseignement supérieur et de la Recherche (SIES). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Recherche et développement par région (2022) | ListBase",
+    "seo_description": "Download Recherche et développement par région (2022) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.insee.fr/fr/statistiques/2012709"
+    ]
+  }
+}

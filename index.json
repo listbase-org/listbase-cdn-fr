@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-04T02:16:23.225Z",
-  "total_datasets": 704,
-  "total_records": 1341916,
+  "generated": "2026-12-04T02:16:32.108Z",
+  "total_datasets": 705,
+  "total_records": 1341930,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -20047,6 +20047,34 @@
         "xlsx": {
           "name": "fr-reacteurs-nucleaires-recherche_FR.xlsx",
           "size": 9732
+        }
+      }
+    },
+    {
+      "id": "fr-recherche-developpement-par-region-2022",
+      "name": "Recherche et développement par région (2022)",
+      "category": "science",
+      "record_count": 14,
+      "columns": [
+        "region",
+        "depenses_rd_entreprises_meur",
+        "depenses_rd_organismes_publics_meur",
+        "effectifs_rd_entreprises_etp",
+        "chercheurs_entreprises_etp",
+        "effectifs_rd_organismes_publics_etp",
+        "chercheurs_organismes_publics_etp"
+      ],
+      "source": "https://www.insee.fr/fr/statistiques/2012709",
+      "updated": "2026-12",
+      "size": 7165,
+      "files": {
+        "csv": {
+          "name": "fr-recherche-developpement-par-region-2022_FR.csv",
+          "size": 1057
+        },
+        "xlsx": {
+          "name": "fr-recherche-developpement-par-region-2022_FR.xlsx",
+          "size": 7592
         }
       }
     },
