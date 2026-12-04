@@ -1,0 +1,853 @@
+{
+  "id": "fr-tunnels-les-plus-longs-de-france",
+  "name": "Tunnels les plus longs de France",
+  "title": "Tunnels les plus longs de France",
+  "description": "Plus longs tunnels routiers, ferroviaires et fluviaux de France (y compris transfrontaliers) avec type, longueur en mètres, année d'ouverture, axe, communes et départements ou pays concernés. Source : Wikipédia en français.",
+  "category": "transport",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_tunnels_les_plus_longs_de_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_tunnels_les_plus_longs_de_France",
+  "updated": "2026-12",
+  "record_count": 88,
+  "columns": [
+    {
+      "key": "tunnel",
+      "label": "Tunnel",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "longueur_m",
+      "label": "Longueur M",
+      "type": "number"
+    },
+    {
+      "key": "annee_ouverture",
+      "label": "Annee Ouverture",
+      "type": "number"
+    },
+    {
+      "key": "axe",
+      "label": "Axe",
+      "type": "string"
+    },
+    {
+      "key": "communes",
+      "label": "Communes",
+      "type": "string"
+    },
+    {
+      "key": "departements_pays",
+      "label": "Departements Pays",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tunnel": "Tunnel sous la Manche",
+      "type": "ferroviaire",
+      "longueur_m": 50300,
+      "annee_ouverture": "1994",
+      "axe": "",
+      "communes": "Coquelles - Folkestone",
+      "departements_pays": "Pas-de-Calais - Royaume-Uni"
+    },
+    {
+      "tunnel": "Ligne 15 du métro de Paris",
+      "type": "ferroviaire",
+      "longueur_m": 34800,
+      "annee_ouverture": "2023",
+      "axe": "",
+      "communes": "Noisy-le-Grand - Sèvres",
+      "departements_pays": "Seine-Saint-Denis - Hauts-de-Seine"
+    },
+    {
+      "tunnel": "Ligne 14 du métro de Paris",
+      "type": "ferroviaire",
+      "longueur_m": 27800,
+      "annee_ouverture": "2024",
+      "axe": "",
+      "communes": "Saint-Denis - Morangis",
+      "departements_pays": "Seine-Saint-Denis - Essonne"
+    },
+    {
+      "tunnel": "Tunnel du Fréjus",
+      "type": "ferroviaire",
+      "longueur_m": 13688,
+      "annee_ouverture": "1871",
+      "axe": "Ligne de Culoz à Modane (frontière)",
+      "communes": "Modane - Bardonnèche",
+      "departements_pays": "Savoie - Italie"
+    },
+    {
+      "tunnel": "Tunnel du Fréjus",
+      "type": "routier",
+      "longueur_m": 12895,
+      "annee_ouverture": "1980",
+      "axe": "RN 543",
+      "communes": "Modane",
+      "departements_pays": "Savoie - Italie"
+    },
+    {
+      "tunnel": "Tunnel du Mont-Blanc",
+      "type": "routier",
+      "longueur_m": 11600,
+      "annee_ouverture": "1965",
+      "axe": "RN 205",
+      "communes": "Chamonix",
+      "departements_pays": "Haute-Savoie - Italie"
+    },
+    {
+      "tunnel": "Duplex A86",
+      "type": "routier",
+      "longueur_m": 10000,
+      "annee_ouverture": "2011",
+      "axe": "A 86",
+      "communes": "entre Rueil-Malmaison et Jouy-en-Josas",
+      "departements_pays": "Hauts-de-Seine et Yvelines"
+    },
+    {
+      "tunnel": "Tunnel du Somport",
+      "type": "routier",
+      "longueur_m": 8602,
+      "annee_ouverture": "2003",
+      "axe": "RN 134",
+      "communes": "Urdos",
+      "departements_pays": "Pyrénées-Atlantiques - Espagne"
+    },
+    {
+      "tunnel": "Tunnel du Perthus",
+      "type": "ferroviaire",
+      "longueur_m": 8171,
+      "annee_ouverture": "2010",
+      "axe": "Ligne de Perpignan à Figueras (LGV)",
+      "communes": "Montesquieu-des-Albères - Le Boulou Les Cluses - La Jonquera",
+      "departements_pays": "Pyrénées-Orientales - Espagne"
+    },
+    {
+      "tunnel": "Tunnel du Col de Tende",
+      "type": "ferroviaire",
+      "longueur_m": 8099,
+      "annee_ouverture": "1898",
+      "axe": "Ligne de Coni à Vintimille",
+      "communes": "Limone - Tende",
+      "departements_pays": "Alpes-Maritimes - Italie"
+    },
+    {
+      "tunnel": "Tunnel du Somport",
+      "type": "ferroviaire",
+      "longueur_m": 7875,
+      "annee_ouverture": "1928",
+      "axe": "Ligne de Pau à Canfranc (frontière)",
+      "communes": "Borce - Urdos - Canfranc",
+      "departements_pays": "Pyrénées-Atlantiques - Espagne"
+    },
+    {
+      "tunnel": "Tunnel de Marseille",
+      "type": "ferroviaire",
+      "longueur_m": 7834,
+      "annee_ouverture": "2001",
+      "axe": "Ligne de Combs-la-Ville à Saint-Louis (LGV)",
+      "communes": "Marseille",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel du Rove",
+      "type": "fluvial",
+      "longueur_m": 7120,
+      "annee_ouverture": "1927",
+      "axe": "Canal de Marseille au Rhône",
+      "communes": "Gignac-la-Nerthe - Le Rove - Marseille",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel Maurice-Lemaire",
+      "type": "routier",
+      "longueur_m": 6950,
+      "annee_ouverture": "1976",
+      "axe": "RN 159",
+      "communes": "Saint-Dié",
+      "departements_pays": "Haut-Rhin et Vosges"
+    },
+    {
+      "tunnel": "Tunnel de Sainte-Marie-aux-Mines",
+      "type": "ferroviaire",
+      "longueur_m": 6872,
+      "annee_ouverture": "1937",
+      "axe": "Ligne de Sélestat à Lesseux-Frapelle",
+      "communes": "Sainte-Marie-aux-Mines Sainte-Croix-aux-Mines - Lusse",
+      "departements_pays": "Haut-Rhin - Vosges"
+    },
+    {
+      "tunnel": "Tunnel du Mont-d'Or",
+      "type": "ferroviaire",
+      "longueur_m": 6098,
+      "annee_ouverture": "1915",
+      "axe": "Ligne de Dijon-Ville à Vallorbe (frontière)",
+      "communes": "Longevilles-Mont-d'Or - Vallorbe",
+      "departements_pays": "Doubs - Suisse"
+    },
+    {
+      "tunnel": "Tunnel du col de Braus",
+      "type": "ferroviaire",
+      "longueur_m": 5939,
+      "annee_ouverture": "1928",
+      "axe": "Ligne de Nice à Breil-sur-Roya",
+      "communes": "Touët-de-l'Escarène - Lucéram - Sospel",
+      "departements_pays": "Alpes-Maritimes"
+    },
+    {
+      "tunnel": "Tunnel Sainte-Dévote",
+      "type": "ferroviaire",
+      "longueur_m": 5737,
+      "annee_ouverture": "1964",
+      "axe": "Ligne de Marseille-Saint-Charles à Vintimille (frontière)",
+      "communes": "Cap-d'Ail - Monaco Monte-Carlo - Roquebrune-Cap-Martin",
+      "departements_pays": "Alpes-Maritimes - Principauté de Monaco"
+    },
+    {
+      "tunnel": "Touage souterrain de Riqueval",
+      "type": "fluvial",
+      "longueur_m": 5670,
+      "annee_ouverture": "1810",
+      "axe": "Canal de Saint-Quentin",
+      "communes": "Bellicourt - Le Catelet",
+      "departements_pays": "Aisne"
+    },
+    {
+      "tunnel": "Tunnel ferroviaire du Puymorens",
+      "type": "ferroviaire",
+      "longueur_m": 5414,
+      "annee_ouverture": "1929",
+      "axe": "Ligne de Portet-Saint-Simon à Puigcerda (frontière)",
+      "communes": "L'Hospitalet-près-l'Andorre - Porta",
+      "departements_pays": "Ariège - Pyrénées-Orientales"
+    },
+    {
+      "tunnel": "Tunnel de Mauvages",
+      "type": "fluvial",
+      "longueur_m": 4877,
+      "annee_ouverture": "1946",
+      "axe": "Canal de la Marne au Rhin Ouest",
+      "communes": "Demange-aux-Eaux - Delouze-Rosieres - Mauvages",
+      "departements_pays": "Meuse"
+    },
+    {
+      "tunnel": "Tunnel routier du Puymorens",
+      "type": "routier",
+      "longueur_m": 4820,
+      "annee_ouverture": "1994",
+      "axe": "RN 20",
+      "communes": "entre Porté-Puymorens et L'Hospitalet-près-l'Andorre",
+      "departements_pays": "Pyrénées-Orientales - Ariège"
+    },
+    {
+      "tunnel": "Tunnel de Balesmes",
+      "type": "fluvial",
+      "longueur_m": 4820,
+      "annee_ouverture": "1907",
+      "axe": "Canal entre Champagne et Bourgogne",
+      "communes": "Balesmes-sur-Marne",
+      "departements_pays": "Haute-Marne"
+    },
+    {
+      "tunnel": "Tunnel de Villejust",
+      "type": "ferroviaire",
+      "longueur_m": 4805,
+      "annee_ouverture": "1989",
+      "axe": "Ligne de Paris-Montparnasse à Monts (LGV)",
+      "communes": "Villebon-sur-Yvette - Villejust Saint-Jean-de-Beauregard",
+      "departements_pays": "Essonne"
+    },
+    {
+      "tunnel": "Tunnel de la Nerthe",
+      "type": "ferroviaire",
+      "longueur_m": 4640,
+      "annee_ouverture": "1847",
+      "axe": "Ligne de Paris-Lyon à Marseille-Saint-Charles",
+      "communes": "Gignac-la-Nerthe - Les Pennes-Mirabeau - Marseille",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel du Col de Bussang",
+      "type": "ferroviaire",
+      "longueur_m": 4300,
+      "annee_ouverture": "-",
+      "axe": "Ligne de Saint-Maurice à Wesserling (inachevée)",
+      "communes": "Saint-Maurice-sur-Moselle - Bussang - Urbès",
+      "departements_pays": "Haut-Rhin - Vosges"
+    },
+    {
+      "tunnel": "Tunnel des Écharmeaux",
+      "type": "ferroviaire",
+      "longueur_m": 4153,
+      "annee_ouverture": "1900",
+      "axe": "Ligne de Paray-le-Monial à Givors-Canal",
+      "communes": "Belleroche - Poule-les-Écharmeaux",
+      "departements_pays": "Loire - Rhône"
+    },
+    {
+      "tunnel": "Tunnel de Nanterre-La Défense",
+      "type": "routier",
+      "longueur_m": 4150,
+      "annee_ouverture": "1996",
+      "axe": "A 14",
+      "communes": "Nanterre - Puteaux - Courbevoie",
+      "departements_pays": "Hauts-de-Seine"
+    },
+    {
+      "tunnel": "Tunnel de Blaisy-Bas",
+      "type": "ferroviaire",
+      "longueur_m": 4110,
+      "annee_ouverture": "1850",
+      "axe": "Ligne de Paris-Lyon à Marseille-Saint-Charles",
+      "communes": "Blaisy-Bas - Blaisy-Haut - Baulme-la-Roche",
+      "departements_pays": "Côte-d'Or"
+    },
+    {
+      "tunnel": "Tunnel de Saverne",
+      "type": "ferroviaire",
+      "longueur_m": 4019,
+      "annee_ouverture": "2016",
+      "axe": "LGV Est",
+      "communes": "Eckartswiller",
+      "departements_pays": "Bas-Rhin"
+    },
+    {
+      "tunnel": "Tunnel du Crêt-d'Eau",
+      "type": "ferroviaire",
+      "longueur_m": 4005,
+      "annee_ouverture": "1857",
+      "axe": "Ligne de Lyon-Perrache à Genève (frontière)",
+      "communes": "Bellegarde-sur-Valserine - Léaz",
+      "departements_pays": "Ain"
+    },
+    {
+      "tunnel": "Tunnel Prado (Carénage et Sud)",
+      "type": "routier",
+      "longueur_m": 3950,
+      "annee_ouverture": "1993 / 2013",
+      "axe": "Traversée de Marseille (Autoroute A50 - Autoroute A55)",
+      "communes": "Marseille (tunnel urbain Sud - Centre-Ville)",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel de Vizzavona",
+      "type": "ferroviaire",
+      "longueur_m": 3916,
+      "annee_ouverture": "1889",
+      "axe": "Ligne de Bastia à Ajaccio",
+      "communes": "Bocognano - Vivario",
+      "departements_pays": "Corse-du-Sud - Haute-Corse"
+    },
+    {
+      "tunnel": "Tunnel de Violay",
+      "type": "routier",
+      "longueur_m": 3900,
+      "annee_ouverture": "2012",
+      "axe": "A 89",
+      "communes": "Violay",
+      "departements_pays": "Loire"
+    },
+    {
+      "tunnel": "Tunnel du mont Grazian",
+      "type": "ferroviaire",
+      "longueur_m": 3891,
+      "annee_ouverture": "1928",
+      "axe": "Ligne de Nice à Breil-sur-Roya",
+      "communes": "Sospel - Breil-sur-Roya",
+      "departements_pays": "Alpes-Maritimes"
+    },
+    {
+      "tunnel": "Tunnel du Col de Cabre",
+      "type": "ferroviaire",
+      "longueur_m": 3770,
+      "annee_ouverture": "1894",
+      "axe": "Ligne de Livron à Aspres-sur-Buëch",
+      "communes": "Beaurières - La Beaume",
+      "departements_pays": "Drôme - Hautes-Alpes"
+    },
+    {
+      "tunnel": "Tunnel de Caluire",
+      "type": "routier",
+      "longueur_m": 3728,
+      "annee_ouverture": "1997",
+      "axe": "Boulevard périphérique de Lyon",
+      "communes": "Lyon",
+      "departements_pays": "Métropole de Lyon"
+    },
+    {
+      "tunnel": "Tunnel d'Orelle",
+      "type": "routier",
+      "longueur_m": 3684,
+      "annee_ouverture": "2000",
+      "axe": "A 43",
+      "communes": "Orelle",
+      "departements_pays": "Savoie"
+    },
+    {
+      "tunnel": "Tunnel de La Colle-Saint-Michel",
+      "type": "ferroviaire",
+      "longueur_m": 3456,
+      "annee_ouverture": "1911",
+      "axe": "Ligne de Nice à Digne",
+      "communes": "Thorame-Haute",
+      "departements_pays": "Alpes-de-Haute-Provence"
+    },
+    {
+      "tunnel": "Tunnel de Rilly-la-Montagne",
+      "type": "ferroviaire",
+      "longueur_m": 3441,
+      "annee_ouverture": "1854",
+      "axe": "Ligne d'Épernay à Reims",
+      "communes": "Germaine - Rilly-la-Montagne",
+      "departements_pays": "Marne"
+    },
+    {
+      "tunnel": "Tunnel de Toulon (tube sud)",
+      "type": "routier",
+      "longueur_m": 3395,
+      "annee_ouverture": "2014",
+      "axe": "A 50",
+      "communes": "Toulon",
+      "departements_pays": "Var"
+    },
+    {
+      "tunnel": "Tunnel de Meudon",
+      "type": "ferroviaire",
+      "longueur_m": 3363,
+      "annee_ouverture": "1901",
+      "axe": "Ligne des Invalides à Versailles-Rive-Gauche",
+      "communes": "Meudon - Chaville",
+      "departements_pays": "Hauts-de-Seine"
+    },
+    {
+      "tunnel": "Tunnel du Roux",
+      "type": "routier",
+      "longueur_m": 3336,
+      "annee_ouverture": "1930",
+      "axe": "RD 160",
+      "communes": "Saint-Cirgues-en-Montagne",
+      "departements_pays": "Ardèche"
+    },
+    {
+      "tunnel": "Tunnel de Saint-Cirgues",
+      "type": "ferroviaire",
+      "longueur_m": 3336,
+      "annee_ouverture": "1929",
+      "axe": "Ligne de Brives-Charensac au Monastier",
+      "communes": "Mazan-l'Abbaye - Le Roux",
+      "departements_pays": "Ardèche"
+    },
+    {
+      "tunnel": "Tunnel de Toulon (tube nord)",
+      "type": "routier",
+      "longueur_m": 3333,
+      "annee_ouverture": "2002",
+      "axe": "A 50",
+      "communes": "Toulon",
+      "departements_pays": "Var"
+    },
+    {
+      "tunnel": "Voûte du canal de Bourgogne",
+      "type": "fluvial",
+      "longueur_m": 3333,
+      "annee_ouverture": "1832",
+      "axe": "Canal de Bourgogne",
+      "communes": "Pouilly-en-Auxois",
+      "departements_pays": "Côte-d'Or"
+    },
+    {
+      "tunnel": "Tunnel de Chamoise",
+      "type": "routier",
+      "longueur_m": 3300,
+      "annee_ouverture": "1986",
+      "axe": "A 40",
+      "communes": "Nantua",
+      "departements_pays": "Ain"
+    },
+    {
+      "tunnel": "Tunnel routier du col de Tende",
+      "type": "routier",
+      "longueur_m": 3186,
+      "annee_ouverture": "1882",
+      "axe": "RD 6204",
+      "communes": "Tende",
+      "departements_pays": "Alpes-Maritimes"
+    },
+    {
+      "tunnel": "Tunnel de l'Épine",
+      "type": "routier",
+      "longueur_m": 3182,
+      "annee_ouverture": "1974",
+      "axe": "A 43",
+      "communes": "Novalaise",
+      "departements_pays": "Savoie"
+    },
+    {
+      "tunnel": "Tunnel du Mont-Sion",
+      "type": "routier",
+      "longueur_m": 3100,
+      "annee_ouverture": "2008",
+      "axe": "A41",
+      "communes": "Cruseilles",
+      "departements_pays": "Haute-Savoie"
+    },
+    {
+      "tunnel": "Tunnel ferroviaire de l'Épine",
+      "type": "ferroviaire",
+      "longueur_m": 3075,
+      "annee_ouverture": "1884",
+      "axe": "Ligne de Saint-André-le-Gaz à Chambéry",
+      "communes": "Aiguebelette-le-Lac - Vimines",
+      "departements_pays": "Savoie"
+    },
+    {
+      "tunnel": "Tunnel d'Aragnouet-Bielsa",
+      "type": "routier",
+      "longueur_m": 3070,
+      "annee_ouverture": "1976",
+      "axe": "RD 173",
+      "communes": "Saint-Lary-Soulan",
+      "departements_pays": "Hautes-Pyrénées - Espagne"
+    },
+    {
+      "tunnel": "Tunnel des Sauvages",
+      "type": "ferroviaire",
+      "longueur_m": 2939,
+      "annee_ouverture": "1868",
+      "axe": "Ligne du Coteau à Saint-Germain-au-Mont-d'Or",
+      "communes": "Les Sauvages",
+      "departements_pays": "Rhône"
+    },
+    {
+      "tunnel": "Tunnel de Saint-André-d'Hébertot",
+      "type": "ferroviaire",
+      "longueur_m": 2929,
+      "annee_ouverture": "1862",
+      "axe": "Ligne de Pont-l'Évêque à Honfleur",
+      "communes": "Saint-André-d'Hébertot Saint-Benoît-d'Hébertot - Quetteville",
+      "departements_pays": "Calvados"
+    },
+    {
+      "tunnel": "Tunnel de Roissy",
+      "type": "ferroviaire",
+      "longueur_m": 2926,
+      "annee_ouverture": "1976 / 1994",
+      "axe": "Ligne d'Aulnay-sous-Bois à Roissy 2-RER",
+      "communes": "Roissy-en-France - Tremblay-en-France - Le Mesnil-Amelot",
+      "departements_pays": "Val-d'Oise - Seine-Saint-Denis - Seine-et-Marne"
+    },
+    {
+      "tunnel": "Tunnel de Saint-Germain",
+      "type": "routier",
+      "longueur_m": 2810,
+      "annee_ouverture": "1996",
+      "axe": "A 14",
+      "communes": "Saint-Germain-en-Laye",
+      "departements_pays": "Yvelines"
+    },
+    {
+      "tunnel": "Tunnel de Fontenay-sous-Bois",
+      "type": "ferroviaire",
+      "longueur_m": 2800,
+      "annee_ouverture": "1977",
+      "axe": "Ligne de Fontenay-sous-Bois à Marne-la-Vallée Chessy (RER A)",
+      "communes": "Fontenay-sous-Bois",
+      "departements_pays": "Val-de-Marne"
+    },
+    {
+      "tunnel": "Tranchée couverte de Villecresnes",
+      "type": "ferroviaire",
+      "longueur_m": 2793,
+      "annee_ouverture": "1996",
+      "axe": "Ligne de Villeneuve-St-Georges à la bif. de Moisenay (LGV)",
+      "communes": "Limeil-Brévannes - Yerres - Villecresnes",
+      "departements_pays": "Val-de-Marne"
+    },
+    {
+      "tunnel": "Tunnel du Paillon",
+      "type": "routier",
+      "longueur_m": 2770,
+      "annee_ouverture": "1997",
+      "axe": "A 8",
+      "communes": "Nice",
+      "departements_pays": "Alpes-Maritimes"
+    },
+    {
+      "tunnel": "Tunnel d'Arzviller",
+      "type": "ferroviaire",
+      "longueur_m": 2690,
+      "annee_ouverture": "1851",
+      "axe": "Ligne de Noisy-le-Sec à Strasbourg-Ville",
+      "communes": "Arzviller - Saint-Louis",
+      "departements_pays": "Moselle"
+    },
+    {
+      "tunnel": "Tunnel de La Galaure",
+      "type": "ferroviaire",
+      "longueur_m": 2686,
+      "annee_ouverture": "1994",
+      "axe": "Ligne de Combs-la-Ville à Saint-Louis (LGV)",
+      "communes": "Châteauneuf-de-Galaure",
+      "departements_pays": "Drôme"
+    },
+    {
+      "tunnel": "Tunnel de Présailles",
+      "type": "ferroviaire",
+      "longueur_m": 2626,
+      "annee_ouverture": "1929",
+      "axe": "Ligne transcévenole",
+      "communes": "Présailles",
+      "departements_pays": "Haute-Loire"
+    },
+    {
+      "tunnel": "Tunnel du Mussuguet",
+      "type": "ferroviaire",
+      "longueur_m": 2624,
+      "annee_ouverture": "1859",
+      "axe": "Ligne de Marseille-Saint-Charles à Vintimille (frontière)",
+      "communes": "Carnoux-en-Provence - Cassis",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel de Rolleboise",
+      "type": "ferroviaire",
+      "longueur_m": 2613,
+      "annee_ouverture": "1843",
+      "axe": "Ligne de Paris-Saint-Lazare au Havre",
+      "communes": "Rolleboise - Freneuse - Bonnières-sur-Seine",
+      "departements_pays": "Yvelines"
+    },
+    {
+      "tunnel": "Tranchée couverte de Lille",
+      "type": "ferroviaire",
+      "longueur_m": 2600,
+      "annee_ouverture": "1994",
+      "axe": "LGV Nord",
+      "communes": "Lille",
+      "departements_pays": "Nord"
+    },
+    {
+      "tunnel": "Tunnel de Mornay",
+      "type": "ferroviaire",
+      "longueur_m": 2589,
+      "annee_ouverture": "1882",
+      "axe": "Ligne de Bourg-en-Bresse à Bellegarde",
+      "communes": "Bolozon - Nurieux-Volognat",
+      "departements_pays": "Ain"
+    },
+    {
+      "tunnel": "Tunnel de La Motte",
+      "type": "ferroviaire",
+      "longueur_m": 2560,
+      "annee_ouverture": "1855",
+      "axe": "Ligne de Mantes-la-Jolie à Cherbourg",
+      "communes": "Saint-Pierre-des-Ifs - Les Monceaux - La Houblonnière",
+      "departements_pays": "Calvados"
+    },
+    {
+      "tunnel": "Tranchée couverte de Cergy-Préfecture",
+      "type": "ferroviaire",
+      "longueur_m": 2550,
+      "annee_ouverture": "1979 / 1985",
+      "axe": "Ligne de la bifurcation de Neuville à Cergy-Préfecture",
+      "communes": "Cergy - Pontoise",
+      "departements_pays": "Val-d'Oise"
+    },
+    {
+      "tunnel": "Tunnel du Vieux-Port",
+      "type": "ferroviaire",
+      "longueur_m": 2483,
+      "annee_ouverture": "1878",
+      "axe": "Ligne de Marseille-Prado à Marseille-Vieux-Port",
+      "communes": "Marseille",
+      "departements_pays": "Bouches-du-Rhône"
+    },
+    {
+      "tunnel": "Tunnel ferroviaire de Caluire",
+      "type": "ferroviaire",
+      "longueur_m": 2403,
+      "annee_ouverture": "1890",
+      "axe": "Ligne de Collonges-Fontaines à Lyon-Guillotière",
+      "communes": "Caluire-et-Cuire",
+      "departements_pays": "Métropole de Lyon"
+    },
+    {
+      "tunnel": "Tunnel de Tracol",
+      "type": "ferroviaire",
+      "longueur_m": 2390,
+      "annee_ouverture": "1885",
+      "axe": "Ligne de Firminy à Saint-Rambert-d'Albon",
+      "communes": "Riotord - Saint-Sauveur-en-Rue",
+      "departements_pays": "Haute-Loire - Loire"
+    },
+    {
+      "tunnel": "Tunnel de Monplaisir",
+      "type": "ferroviaire",
+      "longueur_m": 2385,
+      "annee_ouverture": "1862",
+      "axe": "Ligne de Brive-la-Gaillarde à Toulouse-Matabiau via Capdenac",
+      "communes": "Cosnac - Jugeals-Nazareth",
+      "departements_pays": "Corrèze"
+    },
+    {
+      "tunnel": "Tunnel Canal d'Arzviller",
+      "type": "fluvial",
+      "longueur_m": 2306,
+      "annee_ouverture": "1849",
+      "axe": "Canal de la Marne au Rhin",
+      "communes": "Arzviller",
+      "departements_pays": "Moselle"
+    },
+    {
+      "tunnel": "Tunnel de la voûte de Billy",
+      "type": "fluvial",
+      "longueur_m": 2302,
+      "annee_ouverture": "1866",
+      "axe": "Canal de l'Aisne à la Marne",
+      "communes": "Sept - Saulx / Billy le Grand",
+      "departements_pays": "Marne"
+    },
+    {
+      "tunnel": "Tunnel de Tartaiguille",
+      "type": "ferroviaire",
+      "longueur_m": 2230,
+      "annee_ouverture": "2001",
+      "axe": "Ligne de Combs-la-Ville à Saint-Louis (LGV)",
+      "communes": "La Roche-sur-Grane - Roynac",
+      "departements_pays": "Drôme"
+    },
+    {
+      "tunnel": "Tunnel de Bobigny-Drancy",
+      "type": "routier",
+      "longueur_m": 2220,
+      "annee_ouverture": "1998",
+      "axe": "A 86",
+      "communes": "Bobigny - Drancy",
+      "departements_pays": "Seine-Saint-Denis"
+    },
+    {
+      "tunnel": "Tunnel de Grand-Pissy-Pôville",
+      "type": "ferroviaire",
+      "longueur_m": 2209,
+      "annee_ouverture": "1847",
+      "axe": "Ligne de Paris-Saint-Lazare au Havre",
+      "communes": "Pissy-Pôville",
+      "departements_pays": "Seine-Maritime"
+    },
+    {
+      "tunnel": "Tunnel de Foix",
+      "type": "routier",
+      "longueur_m": 2159,
+      "annee_ouverture": "2001",
+      "axe": "RN 20",
+      "communes": "Foix",
+      "departements_pays": "Ariège"
+    },
+    {
+      "tunnel": "Tunnel de Fix-Saint-Geneys",
+      "type": "ferroviaire",
+      "longueur_m": 2120,
+      "annee_ouverture": "1874",
+      "axe": "Ligne de Saint-Georges-d'Aurac à Saint-Étienne-Châteaucreux",
+      "communes": "Fix-Saint-Geneys - Vernassal",
+      "departements_pays": "Haute-Loire"
+    },
+    {
+      "tunnel": "Tunnel de Saint-Irénée",
+      "type": "ferroviaire",
+      "longueur_m": 2109,
+      "annee_ouverture": "1856",
+      "axe": "Ligne de Paris-Lyon à Marseille-Saint-Charles",
+      "communes": "Lyon",
+      "departements_pays": "Métropole de Lyon"
+    },
+    {
+      "tunnel": "Couverture urbaine de Cannes",
+      "type": "ferroviaire",
+      "longueur_m": 2087,
+      "annee_ouverture": "1975",
+      "axe": "Ligne de Marseille-Saint-Charles à Vintimille (frontière)",
+      "communes": "Cannes",
+      "departements_pays": "Alpes-Maritimes"
+    },
+    {
+      "tunnel": "Tunnel de La Croix-de-l'Orme",
+      "type": "ferroviaire",
+      "longueur_m": 2081,
+      "annee_ouverture": "1859",
+      "axe": "Ligne de Saint-Georges-d'Aurac à Saint-Étienne-Châteaucreux",
+      "communes": "La Ricamarie - Saint-Étienne",
+      "departements_pays": "Loire"
+    },
+    {
+      "tunnel": "Tunnel de La Savine",
+      "type": "ferroviaire",
+      "longueur_m": 2081,
+      "annee_ouverture": "1899",
+      "axe": "Ligne d'Andelot-en-Montagne à La Cluse",
+      "communes": "Saint-Laurent-en-Grandvaux - Morbier",
+      "departements_pays": "Jura"
+    },
+    {
+      "tunnel": "Tranchée couverte d'Aulnay",
+      "type": "ferroviaire",
+      "longueur_m": 2075,
+      "annee_ouverture": "1976",
+      "axe": "Ligne d'Aulnay-sous-Bois à Roissy 2-RER",
+      "communes": "Sevran",
+      "departements_pays": "Seine-Saint-Denis"
+    },
+    {
+      "tunnel": "Tunnel de La Fourcherie",
+      "type": "ferroviaire",
+      "longueur_m": 1750,
+      "annee_ouverture": "-",
+      "axe": "Ligne d'Ussel à Bort-les-Orgues (inachevée)",
+      "communes": "Sarroux - Bort-les-Orgues",
+      "departements_pays": "Corrèze"
+    },
+    {
+      "tunnel": "Tunnel du Chérimont",
+      "type": "fluvial",
+      "longueur_m": 1330,
+      "annee_ouverture": "-",
+      "axe": "Canal de la Haute-Saône",
+      "communes": "Champagney",
+      "departements_pays": "Haute-Saône"
+    },
+    {
+      "tunnel": "Tunnel Saint-Léonard",
+      "type": "fluvial",
+      "longueur_m": 842,
+      "annee_ouverture": "1850",
+      "axe": "Canal de Marans à La Rochelle",
+      "communes": "Dompierre-sur-Mer",
+      "departements_pays": "Charente-Maritime"
+    },
+    {
+      "tunnel": "Tunnel-canal de Saint-Albin",
+      "type": "fluvial",
+      "longueur_m": 681,
+      "annee_ouverture": "1880",
+      "axe": "Saône",
+      "communes": "Ovanches",
+      "departements_pays": "Haute-Saône"
+    }
+  ],
+  "meta": {
+    "title": "Tunnels les plus longs de France - Free Download",
+    "description": "Plus longs tunnels routiers, ferroviaires et fluviaux de France (y compris transfrontaliers) avec type, longueur en mètres, année d'ouverture, axe, communes et départements ou pays concernés. Source : Wikipédia en français. Contains 88 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tunnels les plus longs de France | ListBase",
+    "seo_description": "Download Tunnels les plus longs de France — 88 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 88 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_tunnels_les_plus_longs_de_France"
+    ]
+  }
+}

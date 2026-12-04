@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-04T02:16:32.108Z",
-  "total_datasets": 705,
-  "total_records": 1341930,
+  "generated": "2026-12-04T02:16:41.769Z",
+  "total_datasets": 706,
+  "total_records": 1342018,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "units",
@@ -21657,6 +21657,34 @@
         "xlsx": {
           "name": "fr-stations-metro-paris_FR.xlsx",
           "size": 17189
+        }
+      }
+    },
+    {
+      "id": "fr-tunnels-les-plus-longs-de-france",
+      "name": "Tunnels les plus longs de France",
+      "category": "transport",
+      "record_count": 88,
+      "columns": [
+        "tunnel",
+        "type",
+        "longueur_m",
+        "annee_ouverture",
+        "axe",
+        "communes",
+        "departements_pays"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_tunnels_les_plus_longs_de_France",
+      "updated": "2026-12",
+      "size": 26653,
+      "files": {
+        "csv": {
+          "name": "fr-tunnels-les-plus-longs-de-france_FR.csv",
+          "size": 11414
+        },
+        "xlsx": {
+          "name": "fr-tunnels-les-plus-longs-de-france_FR.xlsx",
+          "size": 13408
         }
       }
     },
