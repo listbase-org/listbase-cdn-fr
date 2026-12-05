@@ -1,0 +1,1784 @@
+{
+  "id": "fr-villes-et-pays-d-art-et-d-histoire",
+  "name": "Villes et Pays d'art et d'histoire",
+  "title": "Villes et Pays d'art et d'histoire",
+  "description": "Liste des collectivités labellisées « Ville d'art et d'histoire » ou « Pays d'art et d'histoire » par le ministère de la Culture, avec département(s), région(s), nombre de communes et année d'obtention du label. Source : Wikipédia en français.",
+  "category": "tourism",
+  "source": "https://fr.wikipedia.org/wiki/Villes_et_Pays_d'art_et_d'histoire",
+  "source_url": "https://fr.wikipedia.org/wiki/Villes_et_Pays_d'art_et_d'histoire",
+  "updated": "2026-12",
+  "record_count": 216,
+  "columns": [
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "nom",
+      "label": "Nom",
+      "type": "string"
+    },
+    {
+      "key": "departements",
+      "label": "Departements",
+      "type": "string"
+    },
+    {
+      "key": "regions",
+      "label": "Regions",
+      "type": "string"
+    },
+    {
+      "key": "nombre_communes",
+      "label": "Nombre Communes",
+      "type": "number"
+    },
+    {
+      "key": "annee_creation",
+      "label": "Annee Creation",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "type": "Pays",
+      "nom": "Pays Dombes Saône Vallée",
+      "departements": "Ain",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 19,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Vivarais méridional",
+      "departements": "Ardèche",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 37,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Saint-Flour Communauté",
+      "departements": "Cantal",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 31,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Pays",
+      "nom": "Valence Romans Agglo",
+      "departements": "Drôme",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 54,
+      "annee_creation": 2016
+    },
+    {
+      "type": "Ville",
+      "nom": "Vienne",
+      "departements": "Isère",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 1990
+    },
+    {
+      "type": "Ville",
+      "nom": "Grenoble",
+      "departements": "Isère",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 2017
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays Voironnais",
+      "departements": "Isère",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 31,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Forez",
+      "departements": "Loire",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 126,
+      "annee_creation": 1999
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Étienne",
+      "departements": "Loire",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Haut-Allier",
+      "departements": "Haute-Loire",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 118,
+      "annee_creation": 1998
+    },
+    {
+      "type": "Pays",
+      "nom": "Agglomération du Puy-en-Velay",
+      "departements": "Haute-Loire",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 72,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Billom Communauté",
+      "departements": "Puy-de-Dôme",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 25,
+      "annee_creation": 2009
+    },
+    {
+      "type": "Pays",
+      "nom": "Clermont Auvergne Métropole",
+      "departements": "Puy-de-Dôme",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 21,
+      "annee_creation": 2024
+    },
+    {
+      "type": "Pays",
+      "nom": "Agglo Pays d'Issoire",
+      "departements": "Puy-de-Dôme",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 87,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Riom Limagne et Volcans",
+      "departements": "Puy-de-Dôme",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 11,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Beaujolais (Villefranche Beaujolais Saône et Beaujolais Pierres Dorées)",
+      "departements": "Rhône",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 50,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Ville",
+      "nom": "Albertville",
+      "departements": "Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Ville",
+      "nom": "Aix-les-Bains",
+      "departements": "Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Chambéry",
+      "departements": "Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 1,
+      "annee_creation": 1985
+    },
+    {
+      "type": "Pays",
+      "nom": "Hautes vallées de la Savoie",
+      "departements": "Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 94,
+      "annee_creation": 1991
+    },
+    {
+      "type": "Pays",
+      "nom": "Agglomération d'Annecy",
+      "departements": "Haute-Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 12,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays d'Évian - Vallée d'Abondance",
+      "departements": "Haute-Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 22,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Mont-Blanc et Vallée de Chamonix Mont-Blanc",
+      "departements": "Haute-Savoie",
+      "regions": "Auvergne-Rhône-Alpes",
+      "nombre_communes": 14,
+      "annee_creation": 2023
+    },
+    {
+      "type": "Pays",
+      "nom": "Moulins Communauté",
+      "departements": "Allier & Nièvre",
+      "regions": "Auvergne-Rhône-Alpes & Bourgogne-Franche-Comté",
+      "nombre_communes": 44,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Ville",
+      "nom": "Dijon",
+      "departements": "Côte-d'Or",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Auxois Morvan",
+      "departements": "Côte-d'Or",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 258,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Ville",
+      "nom": "Besançon",
+      "departements": "Doubs",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Montbéliard",
+      "departements": "Doubs",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 29,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Ville",
+      "nom": "Dole",
+      "departements": "Jura",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Ville",
+      "nom": "La Charité-sur-Loire",
+      "departements": "Nièvre",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Nevers",
+      "departements": "Nièvre",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 1989
+    },
+    {
+      "type": "Ville",
+      "nom": "Autun",
+      "departements": "Saône-et-Loire",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Ville",
+      "nom": "Chalon-sur-Saône",
+      "departements": "Saône-et-Loire",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 1995
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays Charolais-Brionnais",
+      "departements": "Saône-et-Loire",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 129,
+      "annee_creation": 2007
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays « Entre Cluny et Tournus »",
+      "departements": "Saône-et-Loire",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 82,
+      "annee_creation": 2010
+    },
+    {
+      "type": "Pays",
+      "nom": "L'Auxerrois",
+      "departements": "Yonne",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 29,
+      "annee_creation": 2020
+    },
+    {
+      "type": "Pays",
+      "nom": "Communauté de communes du Jovinien",
+      "departements": "Yonne",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 19,
+      "annee_creation": 2021
+    },
+    {
+      "type": "Ville",
+      "nom": "Belfort",
+      "departements": "Territoire de Belfort",
+      "regions": "Bourgogne-Franche-Comté",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Dinan",
+      "departements": "Côtes-d'Armor",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 1985
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Trégor",
+      "departements": "Côtes-d'Armor",
+      "regions": "Bretagne",
+      "nombre_communes": 57,
+      "annee_creation": 2023
+    },
+    {
+      "type": "Ville",
+      "nom": "Brest",
+      "departements": "Finistère",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 2017
+    },
+    {
+      "type": "Ville",
+      "nom": "Concarneau",
+      "departements": "Finistère",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 2002
+    },
+    {
+      "type": "Ville",
+      "nom": "Quimper",
+      "departements": "Finistère",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 1989
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Morlaix",
+      "departements": "Finistère",
+      "regions": "Bretagne",
+      "nombre_communes": 59,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Quimperlé",
+      "departements": "Finistère",
+      "regions": "Bretagne",
+      "nombre_communes": 16,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Ville",
+      "nom": "Dinard",
+      "departements": "Ille-et-Vilaine",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 2002
+    },
+    {
+      "type": "Ville",
+      "nom": "Fougères",
+      "departements": "Ille-et-Vilaine",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 1985
+    },
+    {
+      "type": "Pays",
+      "nom": "Couesnon Marches de Bretagne",
+      "departements": "Ille-et-Vilaine",
+      "regions": "Bretagne",
+      "nombre_communes": 15,
+      "annee_creation": 2026
+    },
+    {
+      "type": "Pays",
+      "nom": "Rennes Métropole",
+      "departements": "Ille-et-Vilaine",
+      "regions": "Bretagne",
+      "nombre_communes": 43,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Vitré",
+      "departements": "Ille-et-Vilaine",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 1999
+    },
+    {
+      "type": "Ville",
+      "nom": "Lorient",
+      "departements": "Morbihan",
+      "regions": "Bretagne",
+      "nombre_communes": 1,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Golfe du Morbihan - Vannes Agglomération",
+      "departements": "Morbihan",
+      "regions": "Bretagne",
+      "nombre_communes": 34,
+      "annee_creation": 2023
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Rohan",
+      "departements": "Morbihan",
+      "regions": "Bretagne",
+      "nombre_communes": 35,
+      "annee_creation": 2020
+    },
+    {
+      "type": "Pays",
+      "nom": "Auray Quiberon Terre Atlantique",
+      "departements": "Morbihan",
+      "regions": "Bretagne",
+      "nombre_communes": 24,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Bourges",
+      "departements": "Cher",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays Loire Val d' Aubois",
+      "departements": "Cher",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 50,
+      "annee_creation": 2010
+    },
+    {
+      "type": "Ville",
+      "nom": "Chinon",
+      "departements": "Indre-et-Loire",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Ville",
+      "nom": "Loches",
+      "departements": "Indre-et-Loire",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays Loire Touraine",
+      "departements": "Indre-et-Loire",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 55,
+      "annee_creation": 2009
+    },
+    {
+      "type": "Ville",
+      "nom": "Tours",
+      "departements": "Indre-et-Loire",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1988
+    },
+    {
+      "type": "Ville",
+      "nom": "Blois",
+      "departements": "Loir-et-Cher",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de la Vallée du Cher et du Romorantinais",
+      "departements": "Loir-et-Cher",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 48,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Vendôme",
+      "departements": "Loir-et-Cher",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Orléans",
+      "departements": "Loiret",
+      "regions": "Centre-Val de Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2009
+    },
+    {
+      "type": "Ville",
+      "nom": "Ajaccio",
+      "departements": "Corse-du-Sud",
+      "regions": "Corse",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Bonifacio",
+      "departements": "Corse-du-Sud",
+      "regions": "Corse",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Ville",
+      "nom": "Sartène",
+      "departements": "Corse-du-Sud",
+      "regions": "Corse",
+      "nombre_communes": 1,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Ville",
+      "nom": "Bastia",
+      "departements": "Haute-Corse",
+      "regions": "Corse",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Ville",
+      "nom": "Charleville-Mézières",
+      "departements": "Ardennes",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Sedan",
+      "departements": "Ardennes",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Ville",
+      "nom": "Troyes",
+      "departements": "Aube",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2010
+    },
+    {
+      "type": "Ville",
+      "nom": "Châlons-en-Champagne",
+      "departements": "Marne",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2007
+    },
+    {
+      "type": "Ville",
+      "nom": "Épernay",
+      "departements": "Marne",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2026
+    },
+    {
+      "type": "Ville",
+      "nom": "Reims",
+      "departements": "Marne",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 1987
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Langres",
+      "departements": "Haute-Marne",
+      "regions": "Grand Est",
+      "nombre_communes": 168,
+      "annee_creation": 2021
+    },
+    {
+      "type": "Ville",
+      "nom": "Lunéville",
+      "departements": "Meurthe-et-Moselle",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Ville",
+      "nom": "Bar-le-Duc",
+      "departements": "Meuse",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Pays",
+      "nom": "Grand Verdun",
+      "departements": "Meuse",
+      "regions": "Grand Est",
+      "nombre_communes": 25,
+      "annee_creation": 2024
+    },
+    {
+      "type": "Ville",
+      "nom": "Metz",
+      "departements": "Moselle",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Eurométropole de Strasbourg",
+      "departements": "Bas-Rhin",
+      "regions": "Grand Est",
+      "nombre_communes": 33,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Sélestat",
+      "departements": "Bas-Rhin",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2016
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Guebwiller",
+      "departements": "Haut-Rhin",
+      "regions": "Grand Est",
+      "nombre_communes": 19,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Ville",
+      "nom": "Mulhouse",
+      "departements": "Haut-Rhin",
+      "regions": "Grand Est",
+      "nombre_communes": 1,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Val d'Argent",
+      "departements": "Haut-Rhin",
+      "regions": "Grand Est",
+      "nombre_communes": 4,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays d' Épinal Cœur des Vosges",
+      "departements": "Vosges",
+      "regions": "Grand Est",
+      "nombre_communes": 172,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Basse-Terre",
+      "departements": "Guadeloupe",
+      "regions": "Guadeloupe",
+      "nombre_communes": 1,
+      "annee_creation": 1995
+    },
+    {
+      "type": "Ville",
+      "nom": "Pointe-à-Pitre",
+      "departements": "Guadeloupe",
+      "regions": "Guadeloupe",
+      "nombre_communes": 1,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Ville",
+      "nom": "Le Moule",
+      "departements": "Guadeloupe",
+      "regions": "Guadeloupe",
+      "nombre_communes": 1,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Laurent-du-Maroni",
+      "departements": "Guyane",
+      "regions": "Guyane",
+      "nombre_communes": 1,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Estuaires Maroni - Mana",
+      "departements": "Guyane",
+      "regions": "Guyane",
+      "nombre_communes": 2,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Laon",
+      "departements": "Aisne",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1990
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Quentin",
+      "departements": "Aisne",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Ville",
+      "nom": "Soissons",
+      "departements": "Aisne",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1988
+    },
+    {
+      "type": "Ville",
+      "nom": "Cambrai",
+      "departements": "Nord",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Ville",
+      "nom": "Lille",
+      "departements": "Nord",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Ville",
+      "nom": "Roubaix",
+      "departements": "Nord",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Ville",
+      "nom": "Tourcoing",
+      "departements": "Nord",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2017
+    },
+    {
+      "type": "Ville",
+      "nom": "Beauvais",
+      "departements": "Oise",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Chantilly",
+      "departements": "Oise",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2007
+    },
+    {
+      "type": "Ville",
+      "nom": "Noyon",
+      "departements": "Oise",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1998
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Senlis à Ermenonville",
+      "departements": "Oise",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 4,
+      "annee_creation": 2015
+    },
+    {
+      "type": "Ville",
+      "nom": "Boulogne-sur-Mer",
+      "departements": "Pas-de-Calais",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Calais",
+      "departements": "Pas-de-Calais",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Lens-Liévin",
+      "departements": "Pas-de-Calais",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 36,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Saint-Omer",
+      "departements": "Pas-de-Calais",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 32,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Pays",
+      "nom": "Amiens Métropole",
+      "departements": "Somme",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 33,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Pays",
+      "nom": "Ponthieu - baie de Somme",
+      "departements": "Somme",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 48,
+      "annee_creation": 2023
+    },
+    {
+      "type": "Pays",
+      "nom": "Santerre Haute Somme",
+      "departements": "Somme",
+      "regions": "Hauts-de-France",
+      "nombre_communes": 144,
+      "annee_creation": 2021
+    },
+    {
+      "type": "Ville",
+      "nom": "Meaux",
+      "departements": "Seine-et-Marne",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 1988
+    },
+    {
+      "type": "Ville",
+      "nom": "Noisiel",
+      "departements": "Seine-et-Marne",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Ville",
+      "nom": "Rambouillet",
+      "departements": "Yvelines",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Saint-Quentin-en-Yvelines",
+      "departements": "Yvelines",
+      "regions": "Île-de-France",
+      "nombre_communes": 12,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Étampois",
+      "departements": "Essonne",
+      "regions": "Île-de-France",
+      "nombre_communes": 37,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Boulogne-Billancourt",
+      "departements": "Hauts-de-Seine",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Ville",
+      "nom": "Courbevoie",
+      "departements": "Hauts-de-Seine",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2026
+    },
+    {
+      "type": "Pays",
+      "nom": "Communauté d’agglomération Plaine Commune",
+      "departements": "Seine-Saint-Denis",
+      "regions": "Île-de-France",
+      "nombre_communes": 9,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Vincennes",
+      "departements": "Val-de-Marne",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Pontoise",
+      "departements": "Val-d'Oise",
+      "regions": "Île-de-France",
+      "nombre_communes": 1,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Parc naturel régional du Vexin français",
+      "departements": "Val-d'Oise & Yvelines",
+      "regions": "Île-de-France",
+      "nombre_communes": 98,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Denis",
+      "departements": "La Réunion",
+      "regions": "La Réunion",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Paul",
+      "departements": "La Réunion",
+      "regions": "La Réunion",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Portes du Sud (Saint-Louis et Saint-Pierre)",
+      "departements": "La Réunion",
+      "regions": "La Réunion",
+      "nombre_communes": 2,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Territoire de la Côte Ouest",
+      "departements": "La Réunion",
+      "regions": "La Réunion",
+      "nombre_communes": 5,
+      "annee_creation": 2026
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Pierre",
+      "departements": "Martinique",
+      "regions": "Martinique",
+      "nombre_communes": 1,
+      "annee_creation": 1990
+    },
+    {
+      "type": "Ville",
+      "nom": "Bernay",
+      "departements": "Eure",
+      "regions": "Normandie",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Évreux",
+      "departements": "Eure",
+      "regions": "Normandie",
+      "nombre_communes": 1,
+      "annee_creation": 2024
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Clos du Cotentin",
+      "departements": "Manche",
+      "regions": "Normandie",
+      "nombre_communes": 35,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Pays",
+      "nom": "Coutances Mer et Bocage",
+      "departements": "Manche",
+      "regions": "Normandie",
+      "nombre_communes": 48,
+      "annee_creation": 1989
+    },
+    {
+      "type": "Pays",
+      "nom": "Mont-Saint-Michel Normandie",
+      "departements": "Manche",
+      "regions": "Normandie",
+      "nombre_communes": 95,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Dieppe",
+      "departements": "Seine-Maritime",
+      "regions": "Normandie",
+      "nombre_communes": 1,
+      "annee_creation": 1985
+    },
+    {
+      "type": "Ville",
+      "nom": "Fécamp",
+      "departements": "Seine-Maritime",
+      "regions": "Normandie",
+      "nombre_communes": 1,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Pays",
+      "nom": "Le Havre Seine Métropole",
+      "departements": "Seine-Maritime",
+      "regions": "Normandie",
+      "nombre_communes": 54,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Métropole Rouen Normandie",
+      "departements": "Seine-Maritime",
+      "regions": "Normandie",
+      "nombre_communes": 71,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Pays",
+      "nom": "GrandAngoulême",
+      "departements": "Charente",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 38,
+      "annee_creation": 1997
+    },
+    {
+      "type": "Ville",
+      "nom": "Cognac",
+      "departements": "Charente",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Pays",
+      "nom": "Charente Limousine",
+      "departements": "Charente",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 58,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Île de Ré",
+      "departements": "Charente-Maritime",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 10,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Rochefort",
+      "departements": "Charente-Maritime",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 1987
+    },
+    {
+      "type": "Ville",
+      "nom": "Royan",
+      "departements": "Charente-Maritime",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Saintes",
+      "departements": "Charente-Maritime",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 1989
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Hautes terres corréziennes et Ventadour",
+      "departements": "Corrèze",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 51,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Vézère Ardoise",
+      "departements": "Corrèze",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 47,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Ville",
+      "nom": "Bergerac",
+      "departements": "Dordogne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Périgueux",
+      "departements": "Dordogne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 1987
+    },
+    {
+      "type": "Ville",
+      "nom": "Sarlat-la-Canéda",
+      "departements": "Dordogne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2002
+    },
+    {
+      "type": "Ville",
+      "nom": "Bordeaux",
+      "departements": "Gironde",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2009
+    },
+    {
+      "type": "Ville",
+      "nom": "La Réole",
+      "departements": "Gironde",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Ville",
+      "nom": "Dax",
+      "departements": "Landes",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Grand Villeneuvois",
+      "departements": "Lot-et-Garonne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 19,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Bayonne",
+      "departements": "Pyrénées-Atlantiques",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Pau",
+      "departements": "Pyrénées-Atlantiques",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Pyrénées Béarnaises",
+      "departements": "Pyrénées-Atlantiques",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 66,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Saint-Jean de Luz et Ciboure",
+      "departements": "Pyrénées-Atlantiques",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 2,
+      "annee_creation": 2016
+    },
+    {
+      "type": "Pays",
+      "nom": "Mellois en Poitou",
+      "departements": "Deux-Sèvres",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 58,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Parthenay - Gâtine",
+      "departements": "Deux-Sèvres",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 39,
+      "annee_creation": 1993
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Thouarsais",
+      "departements": "Deux-Sèvres",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 24,
+      "annee_creation": 2026
+    },
+    {
+      "type": "Pays",
+      "nom": "Châtelleraudais",
+      "departements": "Vienne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 13,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Pays",
+      "nom": "Vienne et Gartempe",
+      "departements": "Vienne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 55,
+      "annee_creation": 1987
+    },
+    {
+      "type": "Pays",
+      "nom": "Grand Poitiers",
+      "departements": "Vienne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 13,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Ville",
+      "nom": "Limoges",
+      "departements": "Haute-Vienne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 1,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Monts et Barrages",
+      "departements": "Haute-Vienne",
+      "regions": "Nouvelle-Aquitaine",
+      "nombre_communes": 34,
+      "annee_creation": 1999
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Pyrénées cathares",
+      "departements": "Ariège",
+      "regions": "Occitanie",
+      "nombre_communes": 57,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Ville",
+      "nom": "Carcassonne",
+      "departements": "Aude",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2015
+    },
+    {
+      "type": "Ville",
+      "nom": "Narbonne",
+      "departements": "Aude",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2006
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des Bastides du Rouergue",
+      "departements": "Aveyron",
+      "regions": "Occitanie",
+      "nombre_communes": 6,
+      "annee_creation": 1992
+    },
+    {
+      "type": "Ville",
+      "nom": "Millau",
+      "departements": "Aveyron",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2010
+    },
+    {
+      "type": "Pays",
+      "nom": "Rodez agglomération",
+      "departements": "Aveyron",
+      "regions": "Occitanie",
+      "nombre_communes": 8,
+      "annee_creation": 2014
+    },
+    {
+      "type": "Ville",
+      "nom": "Beaucaire",
+      "departements": "Gard",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Ville",
+      "nom": "Nîmes",
+      "departements": "Gard",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Uzès",
+      "departements": "Gard",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Ville",
+      "nom": "Toulouse",
+      "departements": "Haute-Garonne",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Grand Auch",
+      "departements": "Gers",
+      "regions": "Occitanie",
+      "nombre_communes": 15,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Béziers",
+      "departements": "Hérault",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Lodévois et Larzac",
+      "departements": "Hérault",
+      "regions": "Occitanie",
+      "nombre_communes": 28,
+      "annee_creation": 2024
+    },
+    {
+      "type": "Pays",
+      "nom": "Montpellier Méditerranée Métropole",
+      "departements": "Hérault",
+      "regions": "Occitanie",
+      "nombre_communes": 31,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Pézenas",
+      "departements": "Hérault",
+      "regions": "Occitanie",
+      "nombre_communes": 8,
+      "annee_creation": 2002
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Haut Languedoc et Vignobles",
+      "departements": "Hérault",
+      "regions": "Occitanie",
+      "nombre_communes": 101,
+      "annee_creation": 2016
+    },
+    {
+      "type": "Ville",
+      "nom": "Cahors",
+      "departements": "Lot",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Grand-Figeac, Vallées du Lot et du Célé",
+      "departements": "Lot",
+      "regions": "Occitanie",
+      "nombre_communes": 92,
+      "annee_creation": 2017
+    },
+    {
+      "type": "Pays",
+      "nom": "Causses et Vallée de la Dordogne",
+      "departements": "Lot",
+      "regions": "Occitanie",
+      "nombre_communes": 77,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Mende et Lot en Gévaudan",
+      "departements": "Lozère",
+      "regions": "Occitanie",
+      "nombre_communes": 22,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays des vallées d'Aure et du Louron",
+      "departements": "Hautes-Pyrénées",
+      "regions": "Occitanie",
+      "nombre_communes": 46,
+      "annee_creation": 2008
+    },
+    {
+      "type": "Pays",
+      "nom": "Conflent Canigó",
+      "departements": "Pyrénées-Orientales",
+      "regions": "Occitanie",
+      "nombre_communes": 45,
+      "annee_creation": 2022
+    },
+    {
+      "type": "Ville",
+      "nom": "Perpignan",
+      "departements": "Pyrénées-Orientales",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Pays",
+      "nom": "Vallées catalanes du Tech et du Ter",
+      "departements": "Pyrénées-Orientales",
+      "regions": "Occitanie",
+      "nombre_communes": 31,
+      "annee_creation": 2010
+    },
+    {
+      "type": "Ville",
+      "nom": "Castres",
+      "departements": "Tarn",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2022
+    },
+    {
+      "type": "Ville",
+      "nom": "Gaillac",
+      "departements": "Tarn",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2017
+    },
+    {
+      "type": "Pays",
+      "nom": "Midi-Quercy",
+      "departements": "Tarn-et-Garonne",
+      "regions": "Occitanie",
+      "nombre_communes": 48,
+      "annee_creation": 2022
+    },
+    {
+      "type": "Ville",
+      "nom": "Moissac",
+      "departements": "Tarn-et-Garonne",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Ville",
+      "nom": "Montauban",
+      "departements": "Tarn-et-Garonne",
+      "regions": "Occitanie",
+      "nombre_communes": 1,
+      "annee_creation": 1998
+    },
+    {
+      "type": "Ville",
+      "nom": "Nantes",
+      "departements": "Loire-Atlantique",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2000
+    },
+    {
+      "type": "Ville",
+      "nom": "Guérande",
+      "departements": "Loire-Atlantique",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2004
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Vignoble nantais",
+      "departements": "Loire-Atlantique",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 29,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Saint-Nazaire",
+      "departements": "Loire-Atlantique",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2020
+    },
+    {
+      "type": "Ville",
+      "nom": "Angers",
+      "departements": "Maine-et-Loire",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Saumur",
+      "departements": "Maine-et-Loire",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2007
+    },
+    {
+      "type": "Ville",
+      "nom": "Laval",
+      "departements": "Mayenne",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 1993
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays Coëvrons - Mayenne",
+      "departements": "Mayenne",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 62,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Ville",
+      "nom": "Le Mans",
+      "departements": "Sarthe",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays du Perche sarthois",
+      "departements": "Sarthe",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 83,
+      "annee_creation": 1998
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de la vallée du Loir",
+      "departements": "Sarthe",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 57,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Ville",
+      "nom": "Fontenay-le-Comte",
+      "departements": "Vendée",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2001
+    },
+    {
+      "type": "Ville",
+      "nom": "Les Sables-d'Olonne",
+      "departements": "Vendée",
+      "regions": "Pays de la Loire",
+      "nombre_communes": 1,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Arles",
+      "departements": "Bouches-du-Rhône",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 1986
+    },
+    {
+      "type": "Ville",
+      "nom": "Martigues",
+      "departements": "Bouches-du-Rhône",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 2012
+    },
+    {
+      "type": "Pays",
+      "nom": "Alpes Provence Verdon",
+      "departements": "Alpes-de-Haute-Provence",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 41,
+      "annee_creation": 2023
+    },
+    {
+      "type": "Pays",
+      "nom": "Serre-Ponçon Guillestrois-Queyras",
+      "departements": "Hautes-Alpes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 32,
+      "annee_creation": 2011
+    },
+    {
+      "type": "Ville",
+      "nom": "Briançon",
+      "departements": "Hautes-Alpes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 1990
+    },
+    {
+      "type": "Ville",
+      "nom": "Grasse",
+      "departements": "Alpes-Maritimes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 2003
+    },
+    {
+      "type": "Ville",
+      "nom": "Menton",
+      "departements": "Alpes-Maritimes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 1991
+    },
+    {
+      "type": "Ville",
+      "nom": "Nice",
+      "departements": "Alpes-Maritimes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 2019
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de Vence",
+      "departements": "Alpes-Maritimes",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 7,
+      "annee_creation": 2025
+    },
+    {
+      "type": "Ville",
+      "nom": "Fréjus",
+      "departements": "Var",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 1987
+    },
+    {
+      "type": "Ville",
+      "nom": "Hyères",
+      "departements": "Var",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 1,
+      "annee_creation": 2013
+    },
+    {
+      "type": "Pays",
+      "nom": "Pays de la Provence verte Verdon",
+      "departements": "Var",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 43,
+      "annee_creation": 2005
+    },
+    {
+      "type": "Pays",
+      "nom": "Ventoux Comtat Venaissin",
+      "departements": "Vaucluse",
+      "regions": "Provence-Alpes-Côte d'Azur",
+      "nombre_communes": 25,
+      "annee_creation": 1998
+    }
+  ],
+  "meta": {
+    "title": "Villes et Pays d'art et d'histoire - Free Download",
+    "description": "Liste des collectivités labellisées « Ville d'art et d'histoire » ou « Pays d'art et d'histoire » par le ministère de la Culture, avec département(s), région(s), nombre de communes et année d'obtention du label. Source : Wikipédia en français. Contains 216 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Villes et Pays d'art et d'histoire | ListBase",
+    "seo_description": "Download Villes et Pays d'art et d'histoire — 216 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 216 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Villes_et_Pays_d'art_et_d'histoire"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-05T02:18:37.871Z",
-  "total_datasets": 708,
-  "total_records": 1342196,
+  "generated": "2026-12-05T02:18:46.481Z",
+  "total_datasets": 709,
+  "total_records": 1342412,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -21532,6 +21532,33 @@
         "xlsx": {
           "name": "fr-stations-ski-pyrenees-francaises_FR.xlsx",
           "size": 8818
+        }
+      }
+    },
+    {
+      "id": "fr-villes-et-pays-d-art-et-d-histoire",
+      "name": "Villes et Pays d'art et d'histoire",
+      "category": "tourism",
+      "record_count": 216,
+      "columns": [
+        "type",
+        "nom",
+        "departements",
+        "regions",
+        "nombre_communes",
+        "annee_creation"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Villes_et_Pays_d'art_et_d'histoire",
+      "updated": "2026-12",
+      "size": 44857,
+      "files": {
+        "csv": {
+          "name": "fr-villes-et-pays-d-art-et-d-histoire_FR.csv",
+          "size": 14989
+        },
+        "xlsx": {
+          "name": "fr-villes-et-pays-d-art-et-d-histoire_FR.xlsx",
+          "size": 15254
         }
       }
     },
