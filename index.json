@@ -1,12 +1,12 @@
 {
   "lang": "fr",
-  "generated": "2026-12-05T02:18:29.062Z",
-  "total_datasets": 707,
-  "total_records": 1342188,
+  "generated": "2026-12-05T02:18:37.871Z",
+  "total_datasets": 708,
+  "total_records": 1342196,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -155,6 +155,34 @@
         "xlsx": {
           "name": "fr-ministres-agriculture_FR.xlsx",
           "size": 9684
+        }
+      }
+    },
+    {
+      "id": "fr-races-asines",
+      "name": "Races d'ânes françaises",
+      "category": "agriculture",
+      "record_count": 8,
+      "columns": [
+        "race",
+        "statut",
+        "annee_reconnaissance",
+        "association",
+        "naissances_2010",
+        "region_elevage",
+        "description"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_races_asines_de_France",
+      "updated": "2026-12",
+      "size": 6260,
+      "files": {
+        "csv": {
+          "name": "fr-races-asines_FR.csv",
+          "size": 2954
+        },
+        "xlsx": {
+          "name": "fr-races-asines_FR.xlsx",
+          "size": 8117
         }
       }
     },
