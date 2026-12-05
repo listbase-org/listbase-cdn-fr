@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-04T02:16:41.769Z",
-  "total_datasets": 706,
-  "total_records": 1342018,
+  "generated": "2026-12-05T02:18:29.062Z",
+  "total_datasets": 707,
+  "total_records": 1342188,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -20673,6 +20673,33 @@
         "xlsx": {
           "name": "fr-stades-football_FR.xlsx",
           "size": 7503
+        }
+      }
+    },
+    {
+      "id": "fr-centres-de-donnees-neutres",
+      "name": "Centres de données neutres en France métropolitaine",
+      "category": "tech",
+      "record_count": 170,
+      "columns": [
+        "commune",
+        "gestionnaire",
+        "nom",
+        "mise_en_service",
+        "adresse",
+        "certifications"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_centres_de_données_neutres_de_France_métropolitaine",
+      "updated": "2026-12",
+      "size": 42602,
+      "files": {
+        "csv": {
+          "name": "fr-centres-de-donnees-neutres_FR.csv",
+          "size": 17346
+        },
+        "xlsx": {
+          "name": "fr-centres-de-donnees-neutres_FR.xlsx",
+          "size": 16928
         }
       }
     },

@@ -1,0 +1,1416 @@
+{
+  "id": "fr-centres-de-donnees-neutres",
+  "name": "Centres de données neutres en France métropolitaine",
+  "title": "Centres de données neutres en France métropolitaine",
+  "description": "Liste des centres de données (datacenters) neutres vis-à-vis des opérateurs en France métropolitaine, avec commune, gestionnaire, nom du site, année de mise en service, adresse et certifications. Source : Wikipédia en français.",
+  "category": "tech",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_centres_de_données_neutres_de_France_métropolitaine",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_centres_de_données_neutres_de_France_métropolitaine",
+  "updated": "2026-12",
+  "record_count": 170,
+  "columns": [
+    {
+      "key": "commune",
+      "label": "Commune",
+      "type": "string"
+    },
+    {
+      "key": "gestionnaire",
+      "label": "Gestionnaire",
+      "type": "string"
+    },
+    {
+      "key": "nom",
+      "label": "Nom",
+      "type": "string"
+    },
+    {
+      "key": "mise_en_service",
+      "label": "Mise En Service",
+      "type": "number"
+    },
+    {
+      "key": "adresse",
+      "label": "Adresse",
+      "type": "string"
+    },
+    {
+      "key": "certifications",
+      "label": "Certifications",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "commune": "Albi",
+      "gestionnaire": "Céleste",
+      "nom": "Fil d'Ariane",
+      "mise_en_service": "2018",
+      "adresse": "1 av Pierre Gilles de Gennes, 81000 Albi",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Angers",
+      "gestionnaire": "Unimédia",
+      "nom": "Salle blanche Mélisa",
+      "mise_en_service": "2014",
+      "adresse": "14 boulevard Lavoisier, 49000 Angers",
+      "certifications": ""
+    },
+    {
+      "commune": "Annecy",
+      "gestionnaire": "Alpes Networks",
+      "nom": "",
+      "mise_en_service": "2021",
+      "adresse": "17 rue Mira, 74650 Chavanod",
+      "certifications": ""
+    },
+    {
+      "commune": "Arras",
+      "gestionnaire": "Décima",
+      "nom": "Entrepôt numérique, poudrière numérique",
+      "mise_en_service": "2014",
+      "adresse": "Rue François Hennebique, 62052 Saint Laurent Blangy",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Aubergenville",
+      "gestionnaire": "Thésée Datacenter",
+      "nom": "Thésée Datacenter",
+      "mise_en_service": "2021",
+      "adresse": "32 rue du Clos Reine 78410 Aubergenville",
+      "certifications": ""
+    },
+    {
+      "commune": "Aubervilliers",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "PAR2",
+      "mise_en_service": "",
+      "adresse": "34 Rue des Gardinoux, 93300 Aubervilliers",
+      "certifications": "ISO 27001 HDS PCI-DSS"
+    },
+    {
+      "commune": "Aubervilliers",
+      "gestionnaire": "Interxion (Digital Realty Trust, Inc.)",
+      "nom": "PAR1 PAR2",
+      "mise_en_service": "",
+      "adresse": "45 Av. Victor Hugo Bâtiment 260, 93300 Aubervilliers Parc des Portes de Paris, 20-22 Rue des Gardinoux, 93300 Aubervilliers",
+      "certifications": "ISO 14001 OHSAS 18001"
+    },
+    {
+      "commune": "Aubervilliers",
+      "gestionnaire": "Equinix",
+      "nom": "PA5 PA6",
+      "mise_en_service": "",
+      "adresse": "45 Avenue Victor Hugo, Aubervilliers 10 Rue Waldeck Rochet, Aubervilliers",
+      "certifications": "SOC 1 Type 2 ISO 9001 SOC 2 Type 2 PCI-DSS ISO/CEI 27001 SOC 1 Type 2 ISO 9001 SOC 2 Type 2 PCI-DSS ISO 14001 ISO 22301 ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Aubervilliers",
+      "gestionnaire": "GTT Communications",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Aubervilliers",
+      "gestionnaire": "UltraEdge",
+      "nom": "X Edge Datacenter UltraEdge",
+      "mise_en_service": "",
+      "adresse": "35 Rue de la Motte, 93300 Aubervilliers",
+      "certifications": ""
+    },
+    {
+      "commune": "Belfort",
+      "gestionnaire": "Extendo Datacenter",
+      "nom": "Extendo",
+      "mise_en_service": "2019",
+      "adresse": "31 rue Becquerel, 90000 Belfort",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Besançon",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "MLH1",
+      "mise_en_service": "2012",
+      "adresse": "2 rue Albert Einstein, 25000 Besançon",
+      "certifications": "ISO 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Biarritz",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Biarritz",
+      "gestionnaire": "Groupe Izarralde (izarLink / izarHost)",
+      "nom": "izarHost",
+      "mise_en_service": "2020",
+      "adresse": "45 allée Théodore Monod Technopole Izarbel 64210 Bidart",
+      "certifications": "ISO 27001 HDS"
+    },
+    {
+      "commune": "Boissy-Mauvoisin",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Bordeaux",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "2018",
+      "adresse": "Bâtiment G2, Bassin à flots, 33000 Bordeaux",
+      "certifications": ""
+    },
+    {
+      "commune": "Bordeaux",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Bordeaux",
+      "gestionnaire": "TDF",
+      "nom": "",
+      "mise_en_service": "2013",
+      "adresse": "Avenue du Domaine de Vialle, 33270 Bouliac",
+      "certifications": "ISO/CEI 27001 Code of Conduct"
+    },
+    {
+      "commune": "Bordeaux",
+      "gestionnaire": "SFR (Altice France)",
+      "nom": "",
+      "mise_en_service": "2010",
+      "adresse": "Technolac Rue Dr G Peri, 33000 Bordeaux",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Bordeaux",
+      "gestionnaire": "Equinix",
+      "nom": "BX1",
+      "mise_en_service": "2021",
+      "adresse": "Rue de Strasbourg, 33520 Bruges",
+      "certifications": "ISO 9001 ISO 22301 ISO/CEI 27001"
+    },
+    {
+      "commune": "Bourges",
+      "gestionnaire": "Adista",
+      "nom": "",
+      "mise_en_service": "2016",
+      "adresse": "14 rue Didier Daurat Esplanade de l’aéroport 18000 Bourges",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Brest",
+      "gestionnaire": "Groupe Asten",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "26 Rue Gaston Planté, 29850 Gouesnou",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Caen",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Caen",
+      "gestionnaire": "WebAxys",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "ZAC Les portes de la Suisse Normande, Allée des Cindais, 14320 Saint-André-sur-Orne",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Carquefou",
+      "gestionnaire": "Etix Everywhere",
+      "nom": "Etix Nantes 2",
+      "mise_en_service": "2019",
+      "adresse": "Zac Haute Foret 14 rue Véga, 44470 Carquefou",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Castres",
+      "gestionnaire": "IMS Networks",
+      "nom": "",
+      "mise_en_service": "2015",
+      "adresse": "9 avenue Montagne Noire, 81100 Castres",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Cébazat",
+      "gestionnaire": "IBO (Groupe XEFI)",
+      "nom": "",
+      "mise_en_service": "2009",
+      "adresse": "95 Rue Pierre Gilles de Gennes, 63118 Cébazat??",
+      "certifications": "ISO/CEI 27001 ISO 14001 HDS"
+    },
+    {
+      "commune": "Cergy",
+      "gestionnaire": "Comarch",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Champ-sur-Marne",
+      "gestionnaire": "Céleste",
+      "nom": "Marilyn",
+      "mise_en_service": "2011",
+      "adresse": "20 Rue Albert Einstein, 77420 Champs-sur-Marne",
+      "certifications": ""
+    },
+    {
+      "commune": "Chartres",
+      "gestionnaire": "CM'IN",
+      "nom": "",
+      "mise_en_service": "2019",
+      "adresse": "Le 101 - La Cité de l'Innovation, 28630 Le Coudray",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Chartres",
+      "gestionnaire": "Orange",
+      "nom": "Chartres 1",
+      "mise_en_service": "2020",
+      "adresse": "Zac des Pôles O, 28300 Amilly",
+      "certifications": "ISO 14001 ISO 50001"
+    },
+    {
+      "commune": "Châteaubourg",
+      "gestionnaire": "Blue",
+      "nom": "Blue chateaubourg",
+      "mise_en_service": "",
+      "adresse": "32 rue Blaise Pascal, 35220, Chateaubourg",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Chênedollé",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Chevilly-Larue",
+      "gestionnaire": "Orange",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "72 rue de la République, 94550, Chevilly-Larue",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Civrieux-en-Dombes",
+      "gestionnaire": "Nexeren",
+      "nom": "",
+      "mise_en_service": "2013 2019",
+      "adresse": "Technoparc Saône Vallée, D66, 01390 Civrieux",
+      "certifications": "ISO/CEI 27001 ISO 14001 HDS PCI/DSS"
+    },
+    {
+      "commune": "Clermont-Ferrand",
+      "gestionnaire": "Nexeren (ex IBO)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": "HDS"
+    },
+    {
+      "commune": "Clermont-Ferrand",
+      "gestionnaire": "IBM",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Clermont-Ferrand",
+      "gestionnaire": "Be Ys",
+      "nom": "Citadelle Datacenter",
+      "mise_en_service": "2014",
+      "adresse": "46, rue du ressort 63000 Clermont-Ferrand",
+      "certifications": "ISO/CEI 27001 HDS PCI/DSS"
+    },
+    {
+      "commune": "Clichy",
+      "gestionnaire": "Global Switch",
+      "nom": "Paris Est Paris Ouest",
+      "mise_en_service": "2010",
+      "adresse": "7-9 rue du petit, 92500 Clichy",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 ISO 45001 ISO 50001"
+    },
+    {
+      "commune": "Collégien",
+      "gestionnaire": "IBM",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Courbevoie",
+      "gestionnaire": "Equinix",
+      "nom": "PA7",
+      "mise_en_service": "2016",
+      "adresse": "130-136 boulevard de Verdun Bat 9, Energy Park, Building 9, Courbevoie, 92400",
+      "certifications": "ISO 9001 ISO 14001 ISO 22301 ISO/CEI 27001 ISO 50001 PCI/DSS HDA OHSAS 18001"
+    },
+    {
+      "commune": "Courbevoie",
+      "gestionnaire": "UltraEdge",
+      "nom": "X Edge Datacenter UltraEdge",
+      "mise_en_service": "2010",
+      "adresse": "124 boulevard de Verdun, Courbevoie, 92400",
+      "certifications": "ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Courbevoie",
+      "gestionnaire": "Alphalink",
+      "nom": "",
+      "mise_en_service": "2011",
+      "adresse": "35 rue du Moulin des Bruyères, Courbevoie, 92400",
+      "certifications": ""
+    },
+    {
+      "commune": "Dijon",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "2018",
+      "adresse": "41 Quai Gauthey, Dijon, 21000",
+      "certifications": ""
+    },
+    {
+      "commune": "Douai",
+      "gestionnaire": "Eura DC",
+      "nom": "",
+      "mise_en_service": "2020",
+      "adresse": "2 rue Ludwig van Beethoven, Douai, 59500",
+      "certifications": ""
+    },
+    {
+      "commune": "Eppes",
+      "gestionnaire": "Ikoula",
+      "nom": "IKDC02",
+      "mise_en_service": "2014",
+      "adresse": "Le bois grisette, Eppes, 02840",
+      "certifications": ""
+    },
+    {
+      "commune": "Gravelines",
+      "gestionnaire": "OVHcloud",
+      "nom": "GRA 1 à GRA 4",
+      "mise_en_service": "2012",
+      "adresse": "ZI les Huttes, Route de la ferme Masson",
+      "certifications": "SOC 2 Type 2 SSAE-16 Type 1 ISAE-3402 ISO/CEI 27001 SOC 1 PCI/DSS"
+    },
+    {
+      "commune": "Grenoble",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "33 Rue Joseph Chanrion, Grenoble, 38000",
+      "certifications": ""
+    },
+    {
+      "commune": "Grenoble",
+      "gestionnaire": "Eolas",
+      "nom": "Mangin 1 Mangin 2",
+      "mise_en_service": "2011",
+      "adresse": "73 Rue Général Mangin, Grenoble, 38100",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Grenoble",
+      "gestionnaire": "XSALTO",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "6 Av. Pierre de Coubertin, 38170 Seyssinet-Pariset",
+      "certifications": ""
+    },
+    {
+      "commune": "Ivry-sur-Seine",
+      "gestionnaire": "Aqua Ray",
+      "nom": "Aurora",
+      "mise_en_service": "2012",
+      "adresse": "14 rue Jules Vanzuppe, 94200 Ivry-sur-Seine",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Ivry-sur-Seine",
+      "gestionnaire": "Interxion (Digital Realty Trust, Inc.)",
+      "nom": "PAR06",
+      "mise_en_service": "2009",
+      "adresse": "11 rue Galilée, Ivry sur Seine, 94200",
+      "certifications": ""
+    },
+    {
+      "commune": "Labège",
+      "gestionnaire": "FullSave",
+      "nom": "LBG01",
+      "mise_en_service": "2004",
+      "adresse": "40 rue du village d'entreprise",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "La Chapelle-sur-Erdre",
+      "gestionnaire": "Oceanet Technology",
+      "nom": "",
+      "mise_en_service": "2014",
+      "adresse": "6 Rue Kepler, La Chapelle-sur-Erdre, 44240",
+      "certifications": ""
+    },
+    {
+      "commune": "La Ciotat",
+      "gestionnaire": "ASP Serveur",
+      "nom": "",
+      "mise_en_service": "2004",
+      "adresse": "785 voie Antiope, La Ciotat, 13600",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "La Copechagnière",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "La Courneuve",
+      "gestionnaire": "Interxion (Digital Realty Trust, Inc.)",
+      "nom": "Paris Digital Park",
+      "mise_en_service": "",
+      "adresse": "1-3 rue râteau, La Courneuve, 93120",
+      "certifications": ""
+    },
+    {
+      "commune": "La Garenne-Colombes",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "2000",
+      "adresse": "77 boulevard de la République, La Garenne-Colombes, 92250",
+      "certifications": ""
+    },
+    {
+      "commune": "Larcay",
+      "gestionnaire": "Castle IT",
+      "nom": "",
+      "mise_en_service": "2016",
+      "adresse": "ZA Les Brosses 3, 1 - 3 Rue des Pies-Grièches, Larcay, 37270",
+      "certifications": "Certification APSAD"
+    },
+    {
+      "commune": "La Roche-sur-Yon",
+      "gestionnaire": "Etix Everywhere",
+      "nom": "Etix Vendée #1",
+      "mise_en_service": "2014",
+      "adresse": "4 Imp. Philippe Gozola, 85000 La Roche-sur-Yon",
+      "certifications": ""
+    },
+    {
+      "commune": "Le Havre",
+      "gestionnaire": "WebAxys",
+      "nom": "",
+      "mise_en_service": "2016",
+      "adresse": "Parc Éco Normandie, 76430 Saint-Romain-de-Colbosc",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Léon",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Les Ulis",
+      "gestionnaire": "Colt DCS",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "Colt Technology Services, 91940 Les Ulis",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "CIV",
+      "nom": "",
+      "mise_en_service": "2010",
+      "adresse": "Parc d'activités du Mélantois, 1681 Rue des Saules, 59262 Sainghin-en-Mélantois",
+      "certifications": "Certification APSAD"
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "Cogent",
+      "nom": "Cogent Lil01",
+      "mise_en_service": "",
+      "adresse": "Cogent Communications, Inc. 72 rue Jenner, 59000 Lille",
+      "certifications": ""
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "IBM",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "99 Rue des Templiers, 59000 Lille",
+      "certifications": ""
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "TDF",
+      "nom": "",
+      "mise_en_service": "2013",
+      "adresse": "35 Rue Gambetta, 59130 Lambersart",
+      "certifications": ""
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "Comarch",
+      "nom": "",
+      "mise_en_service": "2018",
+      "adresse": "17 Rue Paul Langevin ZI du Hellu, 59260 Lezennes",
+      "certifications": ""
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "Eura DC/Etix Everywhere",
+      "nom": "Etix Lille #1",
+      "mise_en_service": "",
+      "adresse": "21 Av. de la Créativité, 59650 Villeneuve-d'Ascq",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Lille",
+      "gestionnaire": "DC2SCALE",
+      "nom": "LIL1",
+      "mise_en_service": "2026",
+      "adresse": "59370 Mons-en-Barœul",
+      "certifications": "ISO 27001 ISO 50001"
+    },
+    {
+      "commune": "Lisieux L'Hotellerie",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Lisses",
+      "gestionnaire": "CloudHQ",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Lognes",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "PAR1",
+      "mise_en_service": "",
+      "adresse": "3 Mail Barthélémy Thimonnier, 77185 Lognes",
+      "certifications": "ISO 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Lognes",
+      "gestionnaire": "Sungard Availability Services",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "93 Cr des Petites Écuries, 77185 Lognes",
+      "certifications": "ISO/CEI 20000 ISO/CEI 27001 SSAE18 / ISAE 3402 GDPR PCI/DSS HDH"
+    },
+    {
+      "commune": "Lyon",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "LYS1",
+      "mise_en_service": "2017",
+      "adresse": "45 Rue Francis de Pressensé, 69100 Villeurbanne",
+      "certifications": "ISO 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Lyon",
+      "gestionnaire": "SynAApS",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "49 Av. Albert Einstein, 69100 Villeurbanne",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Lyon",
+      "gestionnaire": "Jaguar Network",
+      "nom": "Rock",
+      "mise_en_service": "2019",
+      "adresse": "60 Av. Rockefeller, 69008 Lyon",
+      "certifications": "ISO/CEI 27001 HDS PCI/DSS"
+    },
+    {
+      "commune": "Lyon",
+      "gestionnaire": "Hostelyon SAS",
+      "nom": "",
+      "mise_en_service": "2018",
+      "adresse": "81 Bd du Parc d'Artillerie, 69007 Lyon",
+      "certifications": ""
+    },
+    {
+      "commune": "Magny-les-Hameaux",
+      "gestionnaire": "Telehouse",
+      "nom": "TH3",
+      "mise_en_service": "2009",
+      "adresse": "1 Rue Pablo Picasso, 78114 Magny-les-Hameaux",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Marcoussis",
+      "gestionnaire": "DATA4",
+      "nom": "PAR 1 PAR 2",
+      "mise_en_service": "",
+      "adresse": "3 Route de Nozay - 91460 Marcoussis, France 15 rue Angiboust - 91460 Marcoussis, France",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 ISO 45001 ISO 50001 Code of Conduct PCI/DSS ISAE 3402 HDS"
+    },
+    {
+      "commune": "Marseille",
+      "gestionnaire": "Jaguar Network",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "70 Chem. du Passet, 13016 Marseille",
+      "certifications": "ISO/CEI 27001 HDS PCI/DSS"
+    },
+    {
+      "commune": "Marseille",
+      "gestionnaire": "TDF",
+      "nom": "",
+      "mise_en_service": "2014",
+      "adresse": "8 route de la Tour d’Arbois, 13290 Les Milles",
+      "certifications": "ISO/CEI 27001 Code of conduct"
+    },
+    {
+      "commune": "Marseille",
+      "gestionnaire": "Interxion (Digital Realty Trust, Inc.)",
+      "nom": "MRS1 MRS2 MRS3 MRS4",
+      "mise_en_service": "2015 2018 2020",
+      "adresse": "40 Avenue Roger Salengro, 13003 Marseille Enceinte Portuaire, Porte 4 13015, Marseille",
+      "certifications": "ISO 14001 ISO 22301 ISO/CEI 27001 ISO 45001 HDS"
+    },
+    {
+      "commune": "Marseille",
+      "gestionnaire": "DC2SCALE",
+      "nom": "MRS1",
+      "mise_en_service": "2025",
+      "adresse": "15 rue Jacques Réattu, 13009 Marseille",
+      "certifications": "ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Marssac-sur-Tarn",
+      "gestionnaire": "Crypteo",
+      "nom": "Crypteo DC",
+      "mise_en_service": "2019",
+      "adresse": "3 avenue de la Pélatié, 81150 Marssac-sur-Tarn",
+      "certifications": ""
+    },
+    {
+      "commune": "Maxéville",
+      "gestionnaire": "Adista",
+      "nom": "Saint Jacques 1 Saint Jacques 2",
+      "mise_en_service": "2008 2014",
+      "adresse": "1 rue Blaise Pascal, 54320 Maxéville",
+      "certifications": ""
+    },
+    {
+      "commune": "Metz",
+      "gestionnaire": "Advanced Mediomatrix",
+      "nom": "",
+      "mise_en_service": "2018",
+      "adresse": "1 rue du jardin d'Ecosse, 57530 Peltre",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 ISO 50001 Code of Conduct HDS"
+    },
+    {
+      "commune": "Moinsdon-la-Rivière",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Mons-en-Baroeul",
+      "gestionnaire": "Ogreen DataCenter by MSI",
+      "nom": "",
+      "mise_en_service": "2011",
+      "adresse": "15 rue Jules Lammens, 59370 Mons en Baroeul",
+      "certifications": ""
+    },
+    {
+      "commune": "Montpellier",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "189 Rue du 56ÈME Régiment d'Artillerie, 34070 Montpellier",
+      "certifications": ""
+    },
+    {
+      "commune": "Montpellier",
+      "gestionnaire": "zColo (Databank)",
+      "nom": "MPL1",
+      "mise_en_service": "2008",
+      "adresse": "143 rue Emile Julien, 34070 Montpellier",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 Code of Conduct"
+    },
+    {
+      "commune": "Montpellier",
+      "gestionnaire": "HDC 34",
+      "nom": "",
+      "mise_en_service": "2017",
+      "adresse": "125 rue de la Sariette, 34130 Saint-Aunès",
+      "certifications": ""
+    },
+    {
+      "commune": "Mougins",
+      "gestionnaire": "Titan Datacenters France",
+      "nom": "",
+      "mise_en_service": "2021",
+      "adresse": "1210 Chemin de la Plaine, 06250 Mougins",
+      "certifications": ""
+    },
+    {
+      "commune": "Mouzeuil-Saint-Martin",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Nanterre",
+      "gestionnaire": "Interxion",
+      "nom": "PAR4",
+      "mise_en_service": "",
+      "adresse": "21 rue du port, 92000 Nanterre",
+      "certifications": "ISO 14001 ISO 22301 ISO/CEI 27001 ISO 50001 Code of Conduct"
+    },
+    {
+      "commune": "Nanterre",
+      "gestionnaire": "Defense Datacenter",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "3 Bd des Bouvets, 92000 Nanterre",
+      "certifications": ""
+    },
+    {
+      "commune": "Nanterre",
+      "gestionnaire": "Green Computing",
+      "nom": "FR-1 Nanterre",
+      "mise_en_service": "",
+      "adresse": "55 av des Champs Pierreux, 92000 Nanterre",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Nantes",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "32 Bd Victor Hugo, 44000 Nantes",
+      "certifications": ""
+    },
+    {
+      "commune": "Nantes",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "1 Rue Viau, 44400 Rezé",
+      "certifications": ""
+    },
+    {
+      "commune": "Nantes",
+      "gestionnaire": "Sigm / Etix Everywhere",
+      "nom": "Etix Nantes #2",
+      "mise_en_service": "2014",
+      "adresse": "14 Rue Véga, 44470 Carquefou",
+      "certifications": "ISO 9001 ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Nice",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "16 av Thiers, 06000 Nice",
+      "certifications": ""
+    },
+    {
+      "commune": "Nîmes",
+      "gestionnaire": "NETIWAN",
+      "nom": "Neticenter de Nîmes",
+      "mise_en_service": "2018",
+      "adresse": "13/15 Rue Etienne Velay, 30230 Bouillargues",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Olonne-sur-Mer",
+      "gestionnaire": "Etix Everywhere Oceanet Technology",
+      "nom": "Etix Olona",
+      "mise_en_service": "2014",
+      "adresse": "Imp. Albert Einstein, 85340 Les Sables-d'Olonne",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Pantin",
+      "gestionnaire": "Equinix",
+      "nom": "PA4",
+      "mise_en_service": "2012",
+      "adresse": "110 Bis Av. du Général Leclerc, 93500 Pantin",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 HDA ISO 22301 ISO 50001 PCI/DSS OHSAS 18001"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Foliateam",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "5-9 Rue Mousset-Robert, 75012 Paris",
+      "certifications": ""
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Telehouse",
+      "nom": "Telehouse Paris Voltaire",
+      "mise_en_service": "",
+      "adresse": "38 Rue des Jeuneurs, 75002 Paris",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "zColo (Databank)",
+      "nom": "",
+      "mise_en_service": "2012",
+      "adresse": "19-21 Rue Poissonnière, 75002 Paris",
+      "certifications": ""
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Claranet",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "19 Rue Michel le Comte, 75003 Paris",
+      "certifications": "ISO/CEI 27001 PCI/DSS HDS HIPAA ITIL"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Colt DCS",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": "ISO 9001 ISO 14001 ISO 22301 ISO/CEI 27001"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Global SP",
+      "nom": "",
+      "mise_en_service": "2001",
+      "adresse": "78 Rue la Condamine, 75017 Paris",
+      "certifications": "ISO 14001 ISO 50001 TRUXT HCF"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Scaleway Datacenter (Iliad - Free)",
+      "nom": "DC4",
+      "mise_en_service": "2017",
+      "adresse": "58 boulevard Lefebvre, 75015 Paris",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS Code of Conduct Certification APSAD"
+    },
+    {
+      "commune": "Paris",
+      "gestionnaire": "Online SAS",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Poitiers",
+      "gestionnaire": "Cogent",
+      "nom": "Cogent PIS01",
+      "mise_en_service": "",
+      "adresse": "18/22 Rue Jeanne d'Arc, 86000 Poitiers",
+      "certifications": ""
+    },
+    {
+      "commune": "Puy-du-Lac",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Reims",
+      "gestionnaire": "Ikoula",
+      "nom": "IKDC01",
+      "mise_en_service": "2004",
+      "adresse": "32 rue Pont Assy, 51100 Reims",
+      "certifications": ""
+    },
+    {
+      "commune": "Reims",
+      "gestionnaire": "Sanef Télécoms",
+      "nom": "",
+      "mise_en_service": "2008",
+      "adresse": "ZAC Reims-Thillois, 51370 Thillois",
+      "certifications": ""
+    },
+    {
+      "commune": "Reims",
+      "gestionnaire": "Hexanet",
+      "nom": "",
+      "mise_en_service": "2015",
+      "adresse": "3 Allée Albert Caquot, 51100Reims 3 allée Thierry Sabine, 51100 Reims",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Rennes",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "Parc Lorans, Av. Chardonnet, 35000 Rennes",
+      "certifications": ""
+    },
+    {
+      "commune": "Rennes",
+      "gestionnaire": "TDF",
+      "nom": "ProxiCenter Rennes Cesson",
+      "mise_en_service": "2014",
+      "adresse": "2 Rue du Clos Courtel, 35510 Cesson-Sévigné",
+      "certifications": "ISO/CEI 27001 Code of Conduct"
+    },
+    {
+      "commune": "Rennes",
+      "gestionnaire": "UltraEdge",
+      "nom": "X Edge Datacenter UltraEdge",
+      "mise_en_service": "2020",
+      "adresse": "La Baraque, 35510 Cesson-Sévigné",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Reventin Vaugris",
+      "gestionnaire": "Nexeren",
+      "nom": "",
+      "mise_en_service": "2022",
+      "adresse": "",
+      "certifications": "ISO 27001 HDS"
+    },
+    {
+      "commune": "Rillieux-la-Pape",
+      "gestionnaire": "Nexeren",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Roissy-en-France",
+      "gestionnaire": "Equinix",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "167 Rue de la Belle Étoile, 95948 Roissy-en-France",
+      "certifications": ""
+    },
+    {
+      "commune": "Romans-sur-Isère",
+      "gestionnaire": "Adista",
+      "nom": "",
+      "mise_en_service": "2008",
+      "adresse": "5 Rue Jean Charcot, 26100 Romans-sur-Isère",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Roubaix",
+      "gestionnaire": "OVHcloud",
+      "nom": "RBX-1 à RBX-8",
+      "mise_en_service": "",
+      "adresse": "2 Rue Kellermann, 59100 Roubaix",
+      "certifications": ""
+    },
+    {
+      "commune": "Rouen",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Rouen",
+      "gestionnaire": "WebAxys",
+      "nom": "",
+      "mise_en_service": "2010",
+      "adresse": "355 Rue Victor Hugo, 76300 Sotteville-lès-Rouen",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Rueil-Malmaison",
+      "gestionnaire": "Orange",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "90 rue Pierre Brossolette, 92500 Rueil Malmaison",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Saint-Denis",
+      "gestionnaire": "Interxion",
+      "nom": "PAR3 PAR5",
+      "mise_en_service": "2009",
+      "adresse": "11-13 Av. Arts et Métiers, 93200 Saint-Denis",
+      "certifications": "ISO 14001 ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Saint-Denis",
+      "gestionnaire": "Equinix",
+      "nom": "PA2 PA3 PA9x",
+      "mise_en_service": "",
+      "adresse": "114 Rue Ambroise Croizat, 93200 Saint-Denis",
+      "certifications": "ISO 9001 ISO/CEI 27001 ISO 50001 PCI/DSS HDA"
+    },
+    {
+      "commune": "Saint-Etienne",
+      "gestionnaire": "Adista",
+      "nom": "",
+      "mise_en_service": "2013",
+      "adresse": "1 Rue de la Presse 42000 Saint-Étienne",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint-Gaudens",
+      "gestionnaire": "Prosoluce",
+      "nom": "Prosoluce SG-1",
+      "mise_en_service": "2024",
+      "adresse": "13 rue du Chêne Besson, 31800 Saint-Gaudens",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint-Herblain",
+      "gestionnaire": "Etix Everywhere / Celeste",
+      "nom": "Etix Nantes #1",
+      "mise_en_service": "",
+      "adresse": "2 Imp. Joséphine Baker, 44800 Saint-Herblain",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Saint-Hilaire-du-Bois",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint-Jean-d'Angély",
+      "gestionnaire": "Data 17 SAS",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint-Laurent-Blangy",
+      "gestionnaire": "Decima",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "Rue François Hennebique, 62223 Saint-Laurent-Blangy",
+      "certifications": "ISO/CEI 27001 ISO/CEI 27002"
+    },
+    {
+      "commune": "Saint-Maurice-la-Souterraine",
+      "gestionnaire": "WebAxys",
+      "nom": "",
+      "mise_en_service": "2019",
+      "adresse": "Parc d'Activités de la Croisière, 23300 Saint-Maurice-La-Souterraine",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Saint-Ouen l'Aumône",
+      "gestionnaire": "Scaleway Datacenter (Iliad - Free)",
+      "nom": "DC5",
+      "mise_en_service": "2016",
+      "adresse": "ZI du vert galant, 25 Av. de l'Eguillette, 95310 Saint-Ouen-l'Aumône",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS Code of Conduct Certification APSAD"
+    },
+    {
+      "commune": "Saint-Saturnin",
+      "gestionnaire": "Datagrex",
+      "nom": "",
+      "mise_en_service": "2010",
+      "adresse": "28 Rue de Villeneuve, 72650 Saint-Saturnin",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint-Senier-de-Beuvron",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Saint Trivier sur Moignans",
+      "gestionnaire": "MAXNOD by Adeli",
+      "nom": "",
+      "mise_en_service": "2009",
+      "adresse": "1411 Rte de Sandrans, 01990 Saint-Trivier-sur-Moignans",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Saugnacq-et-Muret",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Sophia-Antipolis",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "NCE1 NCE2",
+      "mise_en_service": "",
+      "adresse": "49 Rue Emile Hugues, 06600 Antibes 930, route des Dolines 06560, Valbonne",
+      "certifications": "ISO 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Sophia-Antipolis (à vérifier)",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Sophia-Antipolis",
+      "gestionnaire": "TAS group",
+      "nom": "",
+      "mise_en_service": "2003",
+      "adresse": "15 Trav. des Brucs, 06560 Valbonne",
+      "certifications": "ISO 9001 ISO/CEI 27001 PCI/DSS HDS"
+    },
+    {
+      "commune": "Sophia-Antipolis",
+      "gestionnaire": "Green Computing",
+      "nom": "FR2",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Strasbourg",
+      "gestionnaire": "nLighten (anciennement Euclyde Datacenters)",
+      "nom": "SXB1",
+      "mise_en_service": "",
+      "adresse": "25 Rue Marguerite Perey 67400, Illkirch-Graffenstaden",
+      "certifications": "ISO 27001 ISO 50001 HDS"
+    },
+    {
+      "commune": "Strasbourg",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "46 route de Bischwiller 67300 Schiltigheim",
+      "certifications": ""
+    },
+    {
+      "commune": "Strasbourg",
+      "gestionnaire": "CTI Strasbourg",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Strasbourg",
+      "gestionnaire": "OVHcloud",
+      "nom": "SBG1 SBG2 SBG3 SBG4",
+      "mise_en_service": "2012",
+      "adresse": "9 Rue du Bass. de l'Industrie, 67000 Strasbourg",
+      "certifications": ""
+    },
+    {
+      "commune": "Strasbourg",
+      "gestionnaire": "UltraEdge",
+      "nom": "X Edge datacenter UltraEdge",
+      "mise_en_service": "",
+      "adresse": "1 Rue du Havre, 67100 Strasbourg",
+      "certifications": ""
+    },
+    {
+      "commune": "Toulouse",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "125B Chem. du Sang de Serp, 31200 Toulouse",
+      "certifications": ""
+    },
+    {
+      "commune": "Toulouse",
+      "gestionnaire": "zColo (Databank)",
+      "nom": "FR5",
+      "mise_en_service": "",
+      "adresse": "10 Rue des Frères Peugeot, Balma, France",
+      "certifications": ""
+    },
+    {
+      "commune": "Toulouse",
+      "gestionnaire": "FullSave",
+      "nom": "TLS00",
+      "mise_en_service": "2014",
+      "adresse": "40 Rue du Village d'Entreprises, 31670 Labège",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Toulouse",
+      "gestionnaire": "NFrance",
+      "nom": "",
+      "mise_en_service": "2015",
+      "adresse": "Rue Marie Curie, 31520 Ramonville-St-Agne",
+      "certifications": "ISO/CEI 27001"
+    },
+    {
+      "commune": "Tours",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Tours",
+      "gestionnaire": "Cyrès Groupe",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Val de Reuil",
+      "gestionnaire": "Orange",
+      "nom": "Normandie 1 Normandie 2",
+      "mise_en_service": "2012 2020",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Val de Reuil",
+      "gestionnaire": "UltraEdge",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "Voie Clouets, 27100 Val de Reuil",
+      "certifications": "ISO 9001 ISO/CEI 27001"
+    },
+    {
+      "commune": "Valenciennes",
+      "gestionnaire": "CIV",
+      "nom": "",
+      "mise_en_service": "2016",
+      "adresse": "486 Avenue Augusta Ada-King, 59410 Anzin",
+      "certifications": ""
+    },
+    {
+      "commune": "Vélizy-Villacoublay",
+      "gestionnaire": "Cogent",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "16 rue grange dame rose, 78140 Vélizy-Villacoublay",
+      "certifications": ""
+    },
+    {
+      "commune": "Vélizy-Villacoublay",
+      "gestionnaire": "DC2SCALE",
+      "nom": "PAR2",
+      "mise_en_service": "2020",
+      "adresse": "16 rue Grange Dame Rose 78140 Vélizy-Villacoublay",
+      "certifications": "ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Vélizy-Villacoublay",
+      "gestionnaire": "DC2SCALE",
+      "nom": "PAR3",
+      "mise_en_service": "",
+      "adresse": "10 allée Latécoère 78140 Vélizy-Villacoublay",
+      "certifications": "ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Vélizy-Villacoublay",
+      "gestionnaire": "DC2SCALE",
+      "nom": "PAR5",
+      "mise_en_service": "",
+      "adresse": "45 Avenue de l'Europe, 78140 Velizy-Villacoublay",
+      "certifications": "ISO/CEI 27001 ISO 50001"
+    },
+    {
+      "commune": "Vélizy-Villacoublay",
+      "gestionnaire": "zColo (Databank)",
+      "nom": "PAR3",
+      "mise_en_service": "",
+      "adresse": "16 Avenue de l'Europe, 78140 Vélizy-Villacoublay",
+      "certifications": "ISO 9001 ISO 14001 ISO/CEI 2700 Code of conduct"
+    },
+    {
+      "commune": "Vénissieux",
+      "gestionnaire": "UltraEdge",
+      "nom": "X Edge Datacenter Ultraedge",
+      "mise_en_service": "",
+      "adresse": "6-8 rue Georges Marannes 69200 Vénissieux",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS PCI/DSS"
+    },
+    {
+      "commune": "Venon",
+      "gestionnaire": "Covage (Altitude Infrastructure)",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "",
+      "certifications": ""
+    },
+    {
+      "commune": "Villeneuve d'Ascq",
+      "gestionnaire": "ATE",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "21 Av. de la Créativité, 59650 Villeneuve-d'Ascq",
+      "certifications": "ISO/CEI 27001 HDS"
+    },
+    {
+      "commune": "Vitry-sur-Seine",
+      "gestionnaire": "Scaleway Datacenter (Iliad - Free)",
+      "nom": "DS2 DS3",
+      "mise_en_service": "1989 (rénové entre 2009 et 2012) 2012 (extension réalisée entre 2016 et 2017)",
+      "adresse": "29 Rue Edith Cavell, 94400 Vitry-sur-Seine 59 Rue Julian Grimau, 94400 Vitry-sur-Seine",
+      "certifications": "ISO/CEI 27001 ISO 50001 HDS Code of Conduct Certification APSAD"
+    },
+    {
+      "commune": "Wissous",
+      "gestionnaire": "CyrusOne",
+      "nom": "",
+      "mise_en_service": "",
+      "adresse": "1, Boulevard Arago – 91320 Wissous",
+      "certifications": ""
+    }
+  ],
+  "meta": {
+    "title": "Centres de données neutres en France métropolitaine - Free Download",
+    "description": "Liste des centres de données (datacenters) neutres vis-à-vis des opérateurs en France métropolitaine, avec commune, gestionnaire, nom du site, année de mise en service, adresse et certifications. Source : Wikipédia en français. Contains 170 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Centres de données neutres en France métropolitaine | ListBase",
+    "seo_description": "Download Centres de données neutres en France métropolitaine — 170 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 170 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_centres_de_données_neutres_de_France_métropolitaine"
+    ]
+  }
+}
