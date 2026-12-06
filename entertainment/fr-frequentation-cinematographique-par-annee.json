@@ -1,0 +1,790 @@
+{
+  "id": "fr-frequentation-cinematographique-par-annee",
+  "name": "Fréquentation cinématographique en France par année (1945–2025)",
+  "title": "Fréquentation cinématographique en France par année (1945–2025)",
+  "description": "Nombre annuel d'entrées en salles de cinéma en France (en millions), entrées par habitant, nombre de films inédits, de films millionnaires et demi-millionnaires en entrées, et part de marché des films français, de 1945 à 2025. Source : Wikipédia (d'après le CNC).",
+  "category": "entertainment",
+  "source": "https://fr.wikipedia.org/wiki/Fréquentation_cinématographique",
+  "source_url": "https://fr.wikipedia.org/wiki/Fréquentation_cinématographique",
+  "updated": "2026-12",
+  "record_count": 81,
+  "columns": [
+    {
+      "key": "année",
+      "label": "AnnéE",
+      "type": "number"
+    },
+    {
+      "key": "entrées_millions",
+      "label": "EntréEs Millions",
+      "type": "number"
+    },
+    {
+      "key": "entrées_par_habitant",
+      "label": "EntréEs Par Habitant",
+      "type": "number"
+    },
+    {
+      "key": "films_inédits",
+      "label": "Films InéDits",
+      "type": "number"
+    },
+    {
+      "key": "films_millionnaires",
+      "label": "Films Millionnaires",
+      "type": "number"
+    },
+    {
+      "key": "films_demi_millionnaires",
+      "label": "Films Demi Millionnaires",
+      "type": "number"
+    },
+    {
+      "key": "part_films_français_pct",
+      "label": "Part Films FrançAis Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "année": 1945,
+      "entrées_millions": 402,
+      "entrées_par_habitant": 9,
+      "films_inédits": 131,
+      "films_millionnaires": 52,
+      "films_demi_millionnaires": 65,
+      "part_films_français_pct": 55
+    },
+    {
+      "année": 1946,
+      "entrées_millions": 369,
+      "entrées_par_habitant": 9.2,
+      "films_inédits": 196,
+      "films_millionnaires": 121,
+      "films_demi_millionnaires": 157,
+      "part_films_français_pct": 46.2
+    },
+    {
+      "année": 1947,
+      "entrées_millions": 423.7,
+      "entrées_par_habitant": 10.4,
+      "films_inédits": 375,
+      "films_millionnaires": 146,
+      "films_demi_millionnaires": 239,
+      "part_films_français_pct": 43.5
+    },
+    {
+      "année": 1948,
+      "entrées_millions": 402,
+      "entrées_par_habitant": 9.8,
+      "films_inédits": 412,
+      "films_millionnaires": 140,
+      "films_demi_millionnaires": 238,
+      "part_films_français_pct": 44.1
+    },
+    {
+      "année": 1949,
+      "entrées_millions": 387.7,
+      "entrées_par_habitant": 9.3,
+      "films_inédits": 421,
+      "films_millionnaires": 147,
+      "films_demi_millionnaires": 226,
+      "part_films_français_pct": 42.4
+    },
+    {
+      "année": 1950,
+      "entrées_millions": 370.7,
+      "entrées_par_habitant": 8.9,
+      "films_inédits": 401,
+      "films_millionnaires": 149,
+      "films_demi_millionnaires": 228,
+      "part_films_français_pct": 45.1
+    },
+    {
+      "année": 1951,
+      "entrées_millions": 372.8,
+      "entrées_par_habitant": 8.9,
+      "films_inédits": 426,
+      "films_millionnaires": 151,
+      "films_demi_millionnaires": 241,
+      "part_films_français_pct": 47.2
+    },
+    {
+      "année": 1952,
+      "entrées_millions": 359.6,
+      "entrées_par_habitant": 8.5,
+      "films_inédits": 390,
+      "films_millionnaires": 124,
+      "films_demi_millionnaires": 211,
+      "part_films_français_pct": 48.7
+    },
+    {
+      "année": 1953,
+      "entrées_millions": 370.6,
+      "entrées_par_habitant": 8.7,
+      "films_inédits": 437,
+      "films_millionnaires": 132,
+      "films_demi_millionnaires": 245,
+      "part_films_français_pct": 47
+    },
+    {
+      "année": 1954,
+      "entrées_millions": 382.8,
+      "entrées_par_habitant": 8.9,
+      "films_inédits": 384,
+      "films_millionnaires": 137,
+      "films_demi_millionnaires": 219,
+      "part_films_français_pct": 46.8
+    },
+    {
+      "année": 1955,
+      "entrées_millions": 394.8,
+      "entrées_par_habitant": 9.1,
+      "films_inédits": 356,
+      "films_millionnaires": 155,
+      "films_demi_millionnaires": 240,
+      "part_films_français_pct": 46.7
+    },
+    {
+      "année": 1956,
+      "entrées_millions": 398.8,
+      "entrées_par_habitant": 9.1,
+      "films_inédits": 376,
+      "films_millionnaires": 153,
+      "films_demi_millionnaires": 262,
+      "part_films_français_pct": 48
+    },
+    {
+      "année": 1957,
+      "entrées_millions": 411.6,
+      "entrées_par_habitant": 9.3,
+      "films_inédits": 393,
+      "films_millionnaires": 132,
+      "films_demi_millionnaires": 212,
+      "part_films_français_pct": 50
+    },
+    {
+      "année": 1958,
+      "entrées_millions": 371,
+      "entrées_par_habitant": 8.3,
+      "films_inédits": 368,
+      "films_millionnaires": 110,
+      "films_demi_millionnaires": 217,
+      "part_films_français_pct": 48.6
+    },
+    {
+      "année": 1959,
+      "entrées_millions": 353.7,
+      "entrées_par_habitant": 7.9,
+      "films_inédits": 377,
+      "films_millionnaires": 122,
+      "films_demi_millionnaires": 221,
+      "part_films_français_pct": 49.5
+    },
+    {
+      "année": 1960,
+      "entrées_millions": 354.6,
+      "entrées_par_habitant": 7.8,
+      "films_inédits": 398,
+      "films_millionnaires": 97,
+      "films_demi_millionnaires": 204,
+      "part_films_français_pct": 51.2
+    },
+    {
+      "année": 1961,
+      "entrées_millions": 328.3,
+      "entrées_par_habitant": 7.2,
+      "films_inédits": 363,
+      "films_millionnaires": 91,
+      "films_demi_millionnaires": 179,
+      "part_films_français_pct": 51.2
+    },
+    {
+      "année": 1962,
+      "entrées_millions": 311.7,
+      "entrées_par_habitant": 6.7,
+      "films_inédits": 379,
+      "films_millionnaires": 84,
+      "films_demi_millionnaires": 183,
+      "part_films_français_pct": 50.9
+    },
+    {
+      "année": 1963,
+      "entrées_millions": 291.2,
+      "entrées_par_habitant": 6.1,
+      "films_inédits": 357,
+      "films_millionnaires": 69,
+      "films_demi_millionnaires": 159,
+      "part_films_français_pct": 48.9
+    },
+    {
+      "année": 1964,
+      "entrées_millions": 275.8,
+      "entrées_par_habitant": 5.7,
+      "films_inédits": 378,
+      "films_millionnaires": 62,
+      "films_demi_millionnaires": 135,
+      "part_films_français_pct": 48.8
+    },
+    {
+      "année": 1965,
+      "entrées_millions": 259.1,
+      "entrées_par_habitant": 5.3,
+      "films_inédits": 389,
+      "films_millionnaires": 55,
+      "films_demi_millionnaires": 114,
+      "part_films_français_pct": 52.5
+    },
+    {
+      "année": 1966,
+      "entrées_millions": 234.2,
+      "entrées_par_habitant": 4.8,
+      "films_inédits": 392,
+      "films_millionnaires": 49,
+      "films_demi_millionnaires": 102,
+      "part_films_français_pct": 51
+    },
+    {
+      "année": 1967,
+      "entrées_millions": 211.5,
+      "entrées_par_habitant": 4.3,
+      "films_inédits": 384,
+      "films_millionnaires": 37,
+      "films_demi_millionnaires": 100,
+      "part_films_français_pct": 52.1
+    },
+    {
+      "année": 1968,
+      "entrées_millions": 203.2,
+      "entrées_par_habitant": 4.1,
+      "films_inédits": 409,
+      "films_millionnaires": 49,
+      "films_demi_millionnaires": 92,
+      "part_films_français_pct": 50
+    },
+    {
+      "année": 1969,
+      "entrées_millions": 183.9,
+      "entrées_par_habitant": 3.7,
+      "films_inédits": 408,
+      "films_millionnaires": 43,
+      "films_demi_millionnaires": 90,
+      "part_films_français_pct": 46.3
+    },
+    {
+      "année": 1970,
+      "entrées_millions": 184.4,
+      "entrées_par_habitant": 3.6,
+      "films_inédits": 388,
+      "films_millionnaires": 40,
+      "films_demi_millionnaires": 82,
+      "part_films_français_pct": 49
+    },
+    {
+      "année": 1971,
+      "entrées_millions": 177,
+      "entrées_par_habitant": 3.5,
+      "films_inédits": 422,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 82,
+      "part_films_français_pct": 53
+    },
+    {
+      "année": 1972,
+      "entrées_millions": 184.4,
+      "entrées_par_habitant": 3.6,
+      "films_inédits": 452,
+      "films_millionnaires": 42,
+      "films_demi_millionnaires": 87,
+      "part_films_français_pct": 53.5
+    },
+    {
+      "année": 1973,
+      "entrées_millions": 176,
+      "entrées_par_habitant": 3.4,
+      "films_inédits": 521,
+      "films_millionnaires": 38,
+      "films_demi_millionnaires": 85,
+      "part_films_français_pct": 58.5
+    },
+    {
+      "année": 1974,
+      "entrées_millions": 179.4,
+      "entrées_par_habitant": 3.4,
+      "films_inédits": 376,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 80,
+      "part_films_français_pct": 53.9
+    },
+    {
+      "année": 1975,
+      "entrées_millions": 181.7,
+      "entrées_par_habitant": 3.5,
+      "films_inédits": 501,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 84,
+      "part_films_français_pct": 50.4
+    },
+    {
+      "année": 1976,
+      "entrées_millions": 177.3,
+      "entrées_par_habitant": 3.4,
+      "films_inédits": 470,
+      "films_millionnaires": 34,
+      "films_demi_millionnaires": 79,
+      "part_films_français_pct": 51.1
+    },
+    {
+      "année": 1977,
+      "entrées_millions": 170.3,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 477,
+      "films_millionnaires": 30,
+      "films_demi_millionnaires": 82,
+      "part_films_français_pct": 46.5
+    },
+    {
+      "année": 1978,
+      "entrées_millions": 178.5,
+      "entrées_par_habitant": 3.4,
+      "films_inédits": 385,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 73,
+      "part_films_français_pct": 46.1
+    },
+    {
+      "année": 1979,
+      "entrées_millions": 178.1,
+      "entrées_par_habitant": 3.3,
+      "films_inédits": 466,
+      "films_millionnaires": 30,
+      "films_demi_millionnaires": 65,
+      "part_films_français_pct": 50.1
+    },
+    {
+      "année": 1980,
+      "entrées_millions": 175.4,
+      "entrées_par_habitant": 3.3,
+      "films_inédits": 454,
+      "films_millionnaires": 36,
+      "films_demi_millionnaires": 75,
+      "part_films_français_pct": 47.1
+    },
+    {
+      "année": 1981,
+      "entrées_millions": 189.2,
+      "entrées_par_habitant": 3.5,
+      "films_inédits": 438,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 88,
+      "part_films_français_pct": 49.7
+    },
+    {
+      "année": 1982,
+      "entrées_millions": 201.9,
+      "entrées_par_habitant": 3.7,
+      "films_inédits": 356,
+      "films_millionnaires": 43,
+      "films_demi_millionnaires": 89,
+      "part_films_français_pct": 53.4
+    },
+    {
+      "année": 1983,
+      "entrées_millions": 198.9,
+      "entrées_par_habitant": 3.6,
+      "films_inédits": 388,
+      "films_millionnaires": 49,
+      "films_demi_millionnaires": 80,
+      "part_films_français_pct": 46.8
+    },
+    {
+      "année": 1984,
+      "entrées_millions": 190.9,
+      "entrées_par_habitant": 3.5,
+      "films_inédits": 363,
+      "films_millionnaires": 46,
+      "films_demi_millionnaires": 89,
+      "part_films_français_pct": 49.3
+    },
+    {
+      "année": 1985,
+      "entrées_millions": 175.1,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 336,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 85,
+      "part_films_français_pct": 44.5
+    },
+    {
+      "année": 1986,
+      "entrées_millions": 168.1,
+      "entrées_par_habitant": 3,
+      "films_inédits": 372,
+      "films_millionnaires": 37,
+      "films_demi_millionnaires": 70,
+      "part_films_français_pct": 43.7
+    },
+    {
+      "année": 1987,
+      "entrées_millions": 136.9,
+      "entrées_par_habitant": 2.5,
+      "films_inédits": 363,
+      "films_millionnaires": 30,
+      "films_demi_millionnaires": 64,
+      "part_films_français_pct": 36.1
+    },
+    {
+      "année": 1988,
+      "entrées_millions": 124.7,
+      "entrées_par_habitant": 2.2,
+      "films_inédits": 406,
+      "films_millionnaires": 25,
+      "films_demi_millionnaires": 54,
+      "part_films_français_pct": 39.1
+    },
+    {
+      "année": 1989,
+      "entrées_millions": 120.9,
+      "entrées_par_habitant": 2.1,
+      "films_inédits": 358,
+      "films_millionnaires": 28,
+      "films_demi_millionnaires": 57,
+      "part_films_français_pct": 34.3
+    },
+    {
+      "année": 1990,
+      "entrées_millions": 121.9,
+      "entrées_par_habitant": 2.2,
+      "films_inédits": 324,
+      "films_millionnaires": 30,
+      "films_demi_millionnaires": 52,
+      "part_films_français_pct": 37.5
+    },
+    {
+      "année": 1991,
+      "entrées_millions": 117.5,
+      "entrées_par_habitant": 2.1,
+      "films_inédits": 361,
+      "films_millionnaires": 30,
+      "films_demi_millionnaires": 58,
+      "part_films_français_pct": 30.6
+    },
+    {
+      "année": 1992,
+      "entrées_millions": 116,
+      "entrées_par_habitant": 2,
+      "films_inédits": 326,
+      "films_millionnaires": 29,
+      "films_demi_millionnaires": 66,
+      "part_films_français_pct": 35
+    },
+    {
+      "année": 1993,
+      "entrées_millions": 132.7,
+      "entrées_par_habitant": 2.3,
+      "films_inédits": 346,
+      "films_millionnaires": 32,
+      "films_demi_millionnaires": 62,
+      "part_films_français_pct": 35.1
+    },
+    {
+      "année": 1994,
+      "entrées_millions": 124.4,
+      "entrées_par_habitant": 2.2,
+      "films_inédits": 357,
+      "films_millionnaires": 32,
+      "films_demi_millionnaires": 53,
+      "part_films_français_pct": 28.3
+    },
+    {
+      "année": 1995,
+      "entrées_millions": 130.2,
+      "entrées_par_habitant": 2.3,
+      "films_inédits": 350,
+      "films_millionnaires": 35,
+      "films_demi_millionnaires": 64,
+      "part_films_français_pct": 35.2
+    },
+    {
+      "année": 1996,
+      "entrées_millions": 136.7,
+      "entrées_par_habitant": 2.4,
+      "films_inédits": 366,
+      "films_millionnaires": 32,
+      "films_demi_millionnaires": 63,
+      "part_films_français_pct": 37.5
+    },
+    {
+      "année": 1997,
+      "entrées_millions": 149.3,
+      "entrées_par_habitant": 2.6,
+      "films_inédits": 397,
+      "films_millionnaires": 39,
+      "films_demi_millionnaires": 67,
+      "part_films_français_pct": 34.8
+    },
+    {
+      "année": 1998,
+      "entrées_millions": 170.6,
+      "entrées_par_habitant": 2.9,
+      "films_inédits": 442,
+      "films_millionnaires": 39,
+      "films_demi_millionnaires": 67,
+      "part_films_français_pct": 27.8
+    },
+    {
+      "année": 1999,
+      "entrées_millions": 153.6,
+      "entrées_par_habitant": 2.7,
+      "films_inédits": 531,
+      "films_millionnaires": 41,
+      "films_demi_millionnaires": 78,
+      "part_films_français_pct": 32.8
+    },
+    {
+      "année": 2000,
+      "entrées_millions": 165.8,
+      "entrées_par_habitant": 2.8,
+      "films_inédits": 539,
+      "films_millionnaires": 38,
+      "films_demi_millionnaires": 74,
+      "part_films_français_pct": 28.5
+    },
+    {
+      "année": 2001,
+      "entrées_millions": 187.5,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 534,
+      "films_millionnaires": 48,
+      "films_demi_millionnaires": 76,
+      "part_films_français_pct": 41.2
+    },
+    {
+      "année": 2002,
+      "entrées_millions": 184.4,
+      "entrées_par_habitant": 3.1,
+      "films_inédits": 488,
+      "films_millionnaires": 44,
+      "films_demi_millionnaires": 76,
+      "part_films_français_pct": 34.9
+    },
+    {
+      "année": 2003,
+      "entrées_millions": 173.5,
+      "entrées_par_habitant": 2.9,
+      "films_inédits": 524,
+      "films_millionnaires": 47,
+      "films_demi_millionnaires": 83,
+      "part_films_français_pct": 34.9
+    },
+    {
+      "année": 2004,
+      "entrées_millions": 195.8,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 560,
+      "films_millionnaires": 51,
+      "films_demi_millionnaires": 92,
+      "part_films_français_pct": 38.5
+    },
+    {
+      "année": 2005,
+      "entrées_millions": 175.6,
+      "entrées_par_habitant": 2.9,
+      "films_inédits": 550,
+      "films_millionnaires": 46,
+      "films_demi_millionnaires": 89,
+      "part_films_français_pct": 36.6
+    },
+    {
+      "année": 2006,
+      "entrées_millions": 188.8,
+      "entrées_par_habitant": 3.1,
+      "films_inédits": 599,
+      "films_millionnaires": 45,
+      "films_demi_millionnaires": 96,
+      "part_films_français_pct": 44.6
+    },
+    {
+      "année": 2007,
+      "entrées_millions": 178.5,
+      "entrées_par_habitant": 2.8,
+      "films_inédits": 582,
+      "films_millionnaires": 42,
+      "films_demi_millionnaires": 75,
+      "part_films_français_pct": 36.5
+    },
+    {
+      "année": 2008,
+      "entrées_millions": 190.3,
+      "entrées_par_habitant": 3,
+      "films_inédits": 576,
+      "films_millionnaires": 48,
+      "films_demi_millionnaires": 96,
+      "part_films_français_pct": 45.5
+    },
+    {
+      "année": 2009,
+      "entrées_millions": 201.6,
+      "entrées_par_habitant": 3.1,
+      "films_inédits": 588,
+      "films_millionnaires": 54,
+      "films_demi_millionnaires": 99,
+      "part_films_français_pct": 36.9
+    },
+    {
+      "année": 2010,
+      "entrées_millions": 207.1,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 579,
+      "films_millionnaires": 54,
+      "films_demi_millionnaires": 98,
+      "part_films_français_pct": 35.9
+    },
+    {
+      "année": 2011,
+      "entrées_millions": 217.2,
+      "entrées_par_habitant": 3.3,
+      "films_inédits": 588,
+      "films_millionnaires": 54,
+      "films_demi_millionnaires": 110,
+      "part_films_français_pct": 41
+    },
+    {
+      "année": 2012,
+      "entrées_millions": 203.6,
+      "entrées_par_habitant": 3.1,
+      "films_inédits": 614,
+      "films_millionnaires": 55,
+      "films_demi_millionnaires": 92,
+      "part_films_français_pct": 40.5
+    },
+    {
+      "année": 2013,
+      "entrées_millions": 193.7,
+      "entrées_par_habitant": 2.9,
+      "films_inédits": 654,
+      "films_millionnaires": 55,
+      "films_demi_millionnaires": 93,
+      "part_films_français_pct": 33.8
+    },
+    {
+      "année": 2014,
+      "entrées_millions": 209.1,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 663,
+      "films_millionnaires": 56,
+      "films_demi_millionnaires": 91,
+      "part_films_français_pct": 44.5
+    },
+    {
+      "année": 2015,
+      "entrées_millions": 205.4,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 652,
+      "films_millionnaires": 49,
+      "films_demi_millionnaires": 96,
+      "part_films_français_pct": 35.7
+    },
+    {
+      "année": 2016,
+      "entrées_millions": 213.2,
+      "entrées_par_habitant": 3.3,
+      "films_inédits": 716,
+      "films_millionnaires": 53,
+      "films_demi_millionnaires": 105,
+      "part_films_français_pct": 36
+    },
+    {
+      "année": 2017,
+      "entrées_millions": 209.4,
+      "entrées_par_habitant": 3.2,
+      "films_inédits": 693,
+      "films_millionnaires": 55,
+      "films_demi_millionnaires": 92,
+      "part_films_français_pct": 37.5
+    },
+    {
+      "année": 2018,
+      "entrées_millions": 201.2,
+      "entrées_par_habitant": 3.1,
+      "films_inédits": 683,
+      "films_millionnaires": 42,
+      "films_demi_millionnaires": 93,
+      "part_films_français_pct": 39.5
+    },
+    {
+      "année": 2019,
+      "entrées_millions": 213.2,
+      "entrées_par_habitant": 3.3,
+      "films_inédits": 746,
+      "films_millionnaires": 51,
+      "films_demi_millionnaires": 96,
+      "part_films_français_pct": 34.8
+    },
+    {
+      "année": 2020,
+      "entrées_millions": 65.3,
+      "entrées_par_habitant": 1,
+      "films_inédits": 365,
+      "films_millionnaires": 13,
+      "films_demi_millionnaires": 29,
+      "part_films_français_pct": 45
+    },
+    {
+      "année": 2021,
+      "entrées_millions": 95.5,
+      "entrées_par_habitant": 1.5,
+      "films_inédits": 455,
+      "films_millionnaires": 25,
+      "films_demi_millionnaires": 46,
+      "part_films_français_pct": 40.6
+    },
+    {
+      "année": 2022,
+      "entrées_millions": 152.1,
+      "entrées_par_habitant": 2.3,
+      "films_inédits": 681,
+      "films_millionnaires": 28,
+      "films_demi_millionnaires": 62,
+      "part_films_français_pct": 41
+    },
+    {
+      "année": 2023,
+      "entrées_millions": 180.5,
+      "entrées_par_habitant": 2.7,
+      "films_inédits": 716,
+      "films_millionnaires": 45,
+      "films_demi_millionnaires": 83,
+      "part_films_français_pct": 40
+    },
+    {
+      "année": 2024,
+      "entrées_millions": 181.6,
+      "entrées_par_habitant": 2.7,
+      "films_inédits": 743,
+      "films_millionnaires": 35,
+      "films_demi_millionnaires": 68,
+      "part_films_français_pct": 44.8
+    },
+    {
+      "année": 2025,
+      "entrées_millions": 156.2,
+      "entrées_par_habitant": 2.4,
+      "films_inédits": 812,
+      "films_millionnaires": 34,
+      "films_demi_millionnaires": 67,
+      "part_films_français_pct": 37.9
+    }
+  ],
+  "meta": {
+    "title": "Fréquentation cinématographique en France par année (1945–2025) - Free Download",
+    "description": "Nombre annuel d'entrées en salles de cinéma en France (en millions), entrées par habitant, nombre de films inédits, de films millionnaires et demi-millionnaires en entrées, et part de marché des films français, de 1945 à 2025. Source : Wikipédia (d'après le CNC). Contains 81 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fréquentation cinématographique en France par année (1945–2025) | ListBase",
+    "seo_description": "Download Fréquentation cinématographique en France par année (1945–2025) — 81 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 81 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Fréquentation_cinématographique"
+    ]
+  }
+}
