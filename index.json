@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-06T02:23:32.326Z",
-  "total_datasets": 710,
-  "total_records": 1342493,
+  "generated": "2026-12-06T02:23:41.793Z",
+  "total_datasets": 711,
+  "total_records": 1342520,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "food",
@@ -2546,6 +2546,32 @@
         "xlsx": {
           "name": "fr-pieces-commemoratives-2-euros_FR.xlsx",
           "size": 9250
+        }
+      }
+    },
+    {
+      "id": "fr-plafond-securite-sociale-historique",
+      "name": "Plafond de la Sécurité sociale (2000–2026)",
+      "category": "finance",
+      "record_count": 27,
+      "columns": [
+        "année",
+        "plafond_annuel_eur",
+        "plafond_mensuel_eur",
+        "plafond_journalier_eur",
+        "plafond_horaire_eur"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Plafond_de_la_Sécurité_sociale",
+      "updated": "2026-12",
+      "size": 6786,
+      "files": {
+        "csv": {
+          "name": "fr-plafond-securite-sociale-historique_FR.csv",
+          "size": 1004
+        },
+        "xlsx": {
+          "name": "fr-plafond-securite-sociale-historique_FR.xlsx",
+          "size": 7537
         }
       }
     },
