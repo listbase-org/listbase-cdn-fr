@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-06T02:23:41.793Z",
-  "total_datasets": 711,
-  "total_records": 1342520,
+  "generated": "2026-12-06T02:23:51.840Z",
+  "total_datasets": 712,
+  "total_records": 1342598,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -580,6 +580,31 @@
         "xlsx": {
           "name": "fr-prix-renaudot-laureats_FR.xlsx",
           "size": 11909
+        }
+      }
+    },
+    {
+      "id": "fr-scenes-nationales",
+      "name": "Scènes nationales en France",
+      "category": "culture",
+      "record_count": 78,
+      "columns": [
+        "dénomination",
+        "région",
+        "départements",
+        "villes"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Scène_nationale",
+      "updated": "2026-12",
+      "size": 14195,
+      "files": {
+        "csv": {
+          "name": "fr-scenes-nationales_FR.csv",
+          "size": 5184
+        },
+        "xlsx": {
+          "name": "fr-scenes-nationales_FR.xlsx",
+          "size": 10108
         }
       }
     },
