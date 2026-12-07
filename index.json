@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-06T02:23:51.840Z",
-  "total_datasets": 712,
-  "total_records": 1342598,
+  "generated": "2026-12-07T02:20:27.650Z",
+  "total_datasets": 713,
+  "total_records": 1342699,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -632,6 +632,36 @@
         "xlsx": {
           "name": "fr-theatres-operas-paris_FR.xlsx",
           "size": 19525
+        }
+      }
+    },
+    {
+      "id": "fr-creations-entreprises-par-departement-2025",
+      "name": "Créations d'entreprises par département (2024–2025)",
+      "category": "economy",
+      "record_count": 101,
+      "columns": [
+        "code_departement",
+        "departement",
+        "region",
+        "creations_2024",
+        "creations_2025",
+        "entrepreneurs_individuels_2025",
+        "sarl_2025",
+        "sas_2025",
+        "autres_formes_2025"
+      ],
+      "source": "https://catalogue-donnees.insee.fr/fr/catalogue/recherche/DS_SIDE_CREA_DEP_REG_NAT",
+      "updated": "2026-12",
+      "size": 32964,
+      "files": {
+        "csv": {
+          "name": "fr-creations-entreprises-par-departement-2025_FR.csv",
+          "size": 7780
+        },
+        "xlsx": {
+          "name": "fr-creations-entreprises-par-departement-2025_FR.xlsx",
+          "size": 12682
         }
       }
     },
