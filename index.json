@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-07T02:20:27.650Z",
-  "total_datasets": 713,
-  "total_records": 1342699,
+  "generated": "2026-12-07T02:20:37.326Z",
+  "total_datasets": 714,
+  "total_records": 1342717,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2391,6 +2391,35 @@
         "xlsx": {
           "name": "fr-principales-forets-de-france-par-superficie_FR.xlsx",
           "size": 8247
+        }
+      }
+    },
+    {
+      "id": "fr-reserves-de-biosphere",
+      "name": "Réserves de biosphère de l'UNESCO en France",
+      "category": "environment",
+      "record_count": 18,
+      "columns": [
+        "reserve_de_biosphere",
+        "region",
+        "annee_creation",
+        "superficie_totale_km2",
+        "aire_centrale_km2",
+        "zone_tampon_km2",
+        "zone_transition_km2",
+        "gestion"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Réserves_de_biosphère_en_France",
+      "updated": "2026-12",
+      "size": 9090,
+      "files": {
+        "csv": {
+          "name": "fr-reserves-de-biosphere_FR.csv",
+          "size": 3073
+        },
+        "xlsx": {
+          "name": "fr-reserves-de-biosphere_FR.xlsx",
+          "size": 8584
         }
       }
     },

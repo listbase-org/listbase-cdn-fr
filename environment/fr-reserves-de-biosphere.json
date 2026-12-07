@@ -1,0 +1,246 @@
+{
+  "id": "fr-reserves-de-biosphere",
+  "name": "Réserves de biosphère de l'UNESCO en France",
+  "title": "Réserves de biosphère de l'UNESCO en France",
+  "description": "Réserves de biosphère du programme MAB de l'UNESCO en France (métropole et outre-mer) avec région, année de création, superficie totale et par zone (aire centrale, zone tampon, zone de transition) en km² et structure de gestion. Source : Wikipédia.",
+  "category": "environment",
+  "source": "https://fr.wikipedia.org/wiki/Réserves_de_biosphère_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Réserves_de_biosphère_en_France",
+  "updated": "2026-12",
+  "record_count": 18,
+  "columns": [
+    {
+      "key": "reserve_de_biosphere",
+      "label": "Reserve De Biosphere",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "annee_creation",
+      "label": "Annee Creation",
+      "type": "number"
+    },
+    {
+      "key": "superficie_totale_km2",
+      "label": "Superficie Totale Km2",
+      "type": "number"
+    },
+    {
+      "key": "aire_centrale_km2",
+      "label": "Aire Centrale Km2",
+      "type": "number"
+    },
+    {
+      "key": "zone_tampon_km2",
+      "label": "Zone Tampon Km2",
+      "type": "number"
+    },
+    {
+      "key": "zone_transition_km2",
+      "label": "Zone Transition Km2",
+      "type": "number"
+    },
+    {
+      "key": "gestion",
+      "label": "Gestion",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "reserve_de_biosphere": "Archipel de la Guadeloupe",
+      "region": "Guadeloupe",
+      "annee_creation": 1992,
+      "superficie_totale_km2": 1190,
+      "aire_centrale_km2": 221,
+      "zone_tampon_km2": 304,
+      "zone_transition_km2": 664,
+      "gestion": "Parc national de la Guadeloupe"
+    },
+    {
+      "reserve_de_biosphere": "Bassin de la Dordogne",
+      "region": "Auvergne-Rhône-Alpes Nouvelle-Aquitaine Occitanie",
+      "annee_creation": 2012,
+      "superficie_totale_km2": 23870,
+      "aire_centrale_km2": 527,
+      "zone_tampon_km2": 2515,
+      "zone_transition_km2": 20828,
+      "gestion": "Établissement public territorial de bassin EPIDOR"
+    },
+    {
+      "reserve_de_biosphere": "Camargue / Delta du Rhône",
+      "region": "Occitanie Provence-Alpes-Côte d'Azur",
+      "annee_creation": 1977,
+      "superficie_totale_km2": 1930,
+      "aire_centrale_km2": 250,
+      "zone_tampon_km2": 1060,
+      "zone_transition_km2": 620,
+      "gestion": "Parc naturel régional de Camargue; Syndicat mixte pour la protection et la gestion de la Camargue gardoise Initialement nommée simplement « Camargue », la réserve est étendue et renommée en 2006."
+    },
+    {
+      "reserve_de_biosphere": "Cévennes",
+      "region": "Auvergne-Rhône-Alpes Occitanie",
+      "annee_creation": 1984,
+      "superficie_totale_km2": 3050,
+      "aire_centrale_km2": 150,
+      "zone_tampon_km2": 900,
+      "zone_transition_km2": 2000,
+      "gestion": "Parc national des Cévennes"
+    },
+    {
+      "reserve_de_biosphere": "Commune de Fakarava",
+      "region": "Polynésie française",
+      "annee_creation": 1977,
+      "superficie_totale_km2": 2669,
+      "aire_centrale_km2": 530,
+      "zone_tampon_km2": 938,
+      "zone_transition_km2": 1201,
+      "gestion": "Fakarava Initialement nommée « Atoll de Taiaro », étendue et renommée en 2006"
+    },
+    {
+      "reserve_de_biosphere": "Falasorma-Dui Sevi",
+      "region": "Corse",
+      "annee_creation": 1977,
+      "superficie_totale_km2": 865,
+      "aire_centrale_km2": 62,
+      "zone_tampon_km2": 545,
+      "zone_transition_km2": 258,
+      "gestion": "Parc naturel régional de Corse Anciennement nommée « Vallée du Fango », étendue et renommée en 2020"
+    },
+    {
+      "reserve_de_biosphere": "Fontainebleau et Gâtinais",
+      "region": "Île-de-France",
+      "annee_creation": 1998,
+      "superficie_totale_km2": 1505,
+      "aire_centrale_km2": 342,
+      "zone_tampon_km2": 231,
+      "zone_transition_km2": 932,
+      "gestion": "Association de la biosphère de Fontainebleau et du Gâtinais Ancienne nommée « Pays de Fontainebleau », étendue et renommée en 2010"
+    },
+    {
+      "reserve_de_biosphere": "Gorges du Gardon",
+      "region": "Occitanie",
+      "annee_creation": 2015,
+      "superficie_totale_km2": 455,
+      "aire_centrale_km2": 78,
+      "zone_tampon_km2": 139,
+      "zone_transition_km2": 238,
+      "gestion": "Syndicat mixte des gorges du Gardon"
+    },
+    {
+      "reserve_de_biosphere": "Îles et mer d'Iroise",
+      "region": "Bretagne",
+      "annee_creation": 1988,
+      "superficie_totale_km2": 991,
+      "aire_centrale_km2": 450,
+      "zone_tampon_km2": 541,
+      "zone_transition_km2": "",
+      "gestion": "Parc naturel marin d'Iroise Anciennement nommée « Iroise », la réserve est étendue et renommée en 2012"
+    },
+    {
+      "reserve_de_biosphere": "Lac du Bourget",
+      "region": "Auvergne-Rhône-Alpes",
+      "annee_creation": 2025,
+      "superficie_totale_km2": 350,
+      "aire_centrale_km2": 20,
+      "zone_tampon_km2": 222,
+      "zone_transition_km2": 111,
+      "gestion": "Communauté d'agglomération Grand Lac"
+    },
+    {
+      "reserve_de_biosphere": "Luberon-Lure",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "annee_creation": 1997,
+      "superficie_totale_km2": 2408,
+      "aire_centrale_km2": 262,
+      "zone_tampon_km2": 813,
+      "zone_transition_km2": 133,
+      "gestion": "Parc naturel régional du Luberon"
+    },
+    {
+      "reserve_de_biosphere": "Marais audomarois",
+      "region": "Hauts-de-France",
+      "annee_creation": 2013,
+      "superficie_totale_km2": 225,
+      "aire_centrale_km2": 12,
+      "zone_tampon_km2": 31,
+      "zone_transition_km2": 183,
+      "gestion": "Parc naturel régional des Caps et Marais d'Opale"
+    },
+    {
+      "reserve_de_biosphere": "Marais et marées entre la Loire et la Vilaine",
+      "region": "Bretagne, Pays de la Loire",
+      "annee_creation": 2025,
+      "superficie_totale_km2": 2000,
+      "aire_centrale_km2": "",
+      "zone_tampon_km2": "",
+      "zone_transition_km2": "",
+      "gestion": "Syndicat mixte du Parc naturel régional de Brière"
+    },
+    {
+      "reserve_de_biosphere": "Martinique",
+      "region": "Martinique",
+      "annee_creation": 2021,
+      "superficie_totale_km2": 49248,
+      "aire_centrale_km2": 83,
+      "zone_tampon_km2": 2835,
+      "zone_transition_km2": 46330,
+      "gestion": "Association Martinique Biosphère"
+    },
+    {
+      "reserve_de_biosphere": "Mont Ventoux",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "annee_creation": 1990,
+      "superficie_totale_km2": 956,
+      "aire_centrale_km2": 50,
+      "zone_tampon_km2": 266,
+      "zone_transition_km2": 639,
+      "gestion": "Syndicat mixte d'aménagement et d'équipement du Mont-Ventoux"
+    },
+    {
+      "reserve_de_biosphere": "Mont Viso",
+      "region": "Piémont Provence-Alpes-Côte d'Azur",
+      "annee_creation": 2013,
+      "superficie_totale_km2": 4271,
+      "aire_centrale_km2": 179,
+      "zone_tampon_km2": 1354,
+      "zone_transition_km2": 2738,
+      "gestion": "Parc naturel régional du Queyras Ente di Gestione delle Aree Protette del Monviso Transfrontière: France / Italie; la réserve s'étend au tiers en France et aux deux-tiers en Italie"
+    },
+    {
+      "reserve_de_biosphere": "Moselle-Sud",
+      "region": "Grand Est",
+      "annee_creation": 2021,
+      "superficie_totale_km2": 1392,
+      "aire_centrale_km2": 416,
+      "zone_tampon_km2": 940,
+      "zone_transition_km2": 36,
+      "gestion": "Pôle d'équilibre territorial et rural Pays de Sarrebourg"
+    },
+    {
+      "reserve_de_biosphere": "Vosges du Nord/Pfälzerwald",
+      "region": "Grand Est Rhénanie-Palatinat",
+      "annee_creation": 1988,
+      "superficie_totale_km2": 3108,
+      "aire_centrale_km2": 19,
+      "zone_tampon_km2": 700,
+      "zone_transition_km2": 2999,
+      "gestion": "Parc naturel régional des Vosges du Nord Transfrontière: Allemagne / France La partie française est créée en 1988, la partie allemande en 1992, l'ensemble transfrontière est créé en 1998"
+    }
+  ],
+  "meta": {
+    "title": "Réserves de biosphère de l'UNESCO en France - Free Download",
+    "description": "Réserves de biosphère du programme MAB de l'UNESCO en France (métropole et outre-mer) avec région, année de création, superficie totale et par zone (aire centrale, zone tampon, zone de transition) en km² et structure de gestion. Source : Wikipédia. Contains 18 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Réserves de biosphère de l'UNESCO en France | ListBase",
+    "seo_description": "Download Réserves de biosphère de l'UNESCO en France — 18 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 18 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Réserves_de_biosphère_en_France"
+    ]
+  }
+}
