@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-07T02:20:47.582Z",
-  "total_datasets": 715,
-  "total_records": 1343220,
+  "generated": "2026-12-08T02:12:00.721Z",
+  "total_datasets": 716,
+  "total_records": 1343261,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -15168,6 +15168,31 @@
         "xlsx": {
           "name": "fr-deces-esperance-de-vie_FR.xlsx",
           "size": 10839
+        }
+      }
+    },
+    {
+      "id": "fr-hopitaux-ap-hp",
+      "name": "Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris)",
+      "category": "health",
+      "record_count": 41,
+      "columns": [
+        "hopital",
+        "commune",
+        "departement",
+        "groupe_hospitalo_universitaire"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Assistance_publique_-_Hôpitaux_de_Paris",
+      "updated": "2026-12",
+      "size": 9684,
+      "files": {
+        "csv": {
+          "name": "fr-hopitaux-ap-hp_FR.csv",
+          "size": 3297
+        },
+        "xlsx": {
+          "name": "fr-hopitaux-ap-hp_FR.xlsx",
+          "size": 8284
         }
       }
     },

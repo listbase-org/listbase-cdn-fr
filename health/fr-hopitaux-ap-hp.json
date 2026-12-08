@@ -1,0 +1,292 @@
+{
+  "id": "fr-hopitaux-ap-hp",
+  "name": "Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris)",
+  "title": "Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris)",
+  "description": "Liste des hôpitaux de l'Assistance publique – Hôpitaux de Paris avec leur commune, leur département et leur groupe hospitalo-universitaire (GHU) de rattachement.",
+  "category": "health",
+  "source": "https://fr.wikipedia.org/wiki/Assistance_publique_-_Hôpitaux_de_Paris",
+  "source_url": "https://fr.wikipedia.org/wiki/Assistance_publique_-_Hôpitaux_de_Paris",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "hopital",
+      "label": "Hopital",
+      "type": "string"
+    },
+    {
+      "key": "commune",
+      "label": "Commune",
+      "type": "string"
+    },
+    {
+      "key": "departement",
+      "label": "Departement",
+      "type": "string"
+    },
+    {
+      "key": "groupe_hospitalo_universitaire",
+      "label": "Groupe Hospitalo Universitaire",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "hopital": "Hôtel-Dieu",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Bichat/Claude-Bernard",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Pierre Bretonneau",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Broca",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Cochin",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "La Collégiale",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": ""
+    },
+    {
+      "hopital": "Robert-Debré",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Lariboisière",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Necker-Enfants malades",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Pitié-Salpétrière",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Hôpital européen Georges-Pompidou",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Rothschild",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Saint-Antoine",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Saint-Louis",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Sainte-Périne",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Tenon",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Trousseau",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Hôpital Vaugirard - Gabriel-Pallez",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Fernand-Widal",
+      "commune": "Paris",
+      "departement": "Paris",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Ambroise-Paré",
+      "commune": "Boulogne-Billancourt",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Antoine-Béclère",
+      "commune": "Clamart",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Beaujon",
+      "commune": "Clichy",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Louis-Mourier",
+      "commune": "Colombes",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Nord - Université Paris Cité"
+    },
+    {
+      "hopital": "Raymond-Poincaré",
+      "commune": "Garches",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Corentin-Celton",
+      "commune": "Issy-les-Moulineaux",
+      "departement": "Hauts-de-Seine",
+      "groupe_hospitalo_universitaire": "AP-HP. Centre - Université Paris Cité"
+    },
+    {
+      "hopital": "Avicenne",
+      "commune": "Bobigny",
+      "departement": "Seine-Saint-Denis",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Paris Seine-Saint-Denis"
+    },
+    {
+      "hopital": "Jean-Verdier",
+      "commune": "Bondy",
+      "departement": "Seine-Saint-Denis",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Paris Seine-Saint-Denis"
+    },
+    {
+      "hopital": "René-Muret/Bigottini",
+      "commune": "Sevran",
+      "departement": "Seine-Saint-Denis",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Paris Seine-Saint-Denis"
+    },
+    {
+      "hopital": "Albert-Chenevier",
+      "commune": "Créteil",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Henri Mondor"
+    },
+    {
+      "hopital": "Henri-Mondor",
+      "commune": "Créteil",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Henri Mondor"
+    },
+    {
+      "hopital": "Charles-Foix/Jean-Rostand",
+      "commune": "Ivry-sur-Seine",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Hôpital Bicêtre",
+      "commune": "Le Kremlin-Bicêtre",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Émile-Roux",
+      "commune": "Limeil-Brévannes",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Henri Mondor"
+    },
+    {
+      "hopital": "Paul-Brousse",
+      "commune": "Villejuif",
+      "departement": "Val-de-Marne",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Georges-Clemenceau",
+      "commune": "Champcueil",
+      "departement": "Essonne",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Henri Mondor"
+    },
+    {
+      "hopital": "Joffre-Dupuytren",
+      "commune": "Draveil",
+      "departement": "Essonne",
+      "groupe_hospitalo_universitaire": "AP-HP. Hôpitaux Universitaires Henri Mondor"
+    },
+    {
+      "hopital": "Hôpital de La Roche-Guyon",
+      "commune": "La Roche-Guyon",
+      "departement": "Val-d'Oise",
+      "groupe_hospitalo_universitaire": "AP-HP. Sorbonne Université"
+    },
+    {
+      "hopital": "Hôpital Villemin-Paul-Doumer de Liancourt",
+      "commune": "Liancourt",
+      "departement": "Oise",
+      "groupe_hospitalo_universitaire": ""
+    },
+    {
+      "hopital": "Hôpital maritime de Berck",
+      "commune": "Berck",
+      "departement": "Pas-de-Calais",
+      "groupe_hospitalo_universitaire": "AP-HP. Université Paris Saclay"
+    },
+    {
+      "hopital": "Hôpital héliomarin d'Hendaye",
+      "commune": "Hendaye",
+      "departement": "Pyrénées-Atlantiques",
+      "groupe_hospitalo_universitaire": ""
+    },
+    {
+      "hopital": "Hôpital San Salvadour d'Hyères",
+      "commune": "Hyères",
+      "departement": "Var",
+      "groupe_hospitalo_universitaire": ""
+    }
+  ],
+  "meta": {
+    "title": "Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris) - Free Download",
+    "description": "Liste des hôpitaux de l'Assistance publique – Hôpitaux de Paris avec leur commune, leur département et leur groupe hospitalo-universitaire (GHU) de rattachement. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris) | ListBase",
+    "seo_description": "Download Hôpitaux de l'AP-HP (Assistance publique – Hôpitaux de Paris) — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Assistance_publique_-_Hôpitaux_de_Paris"
+    ]
+  }
+}
