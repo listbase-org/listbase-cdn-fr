@@ -1,0 +1,142 @@
+{
+  "id": "fr-unites-masse-poids-de-marc",
+  "name": "Unités de masse de l'Ancien Régime (poids de marc)",
+  "title": "Unités de masse de l'Ancien Régime (poids de marc)",
+  "description": "Unités de masse du système de la livre (poids de marc) en usage en France sous l'Ancien Régime – livre de marchand, livre de médecine, marc, once, gros, scrupule, grain – avec leurs équivalences en grains, onces et livres.",
+  "category": "units",
+  "source": "https://fr.wikipedia.org/wiki/Livre_(unité)",
+  "source_url": "https://fr.wikipedia.org/wiki/Livre_(unité)",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "unite",
+      "label": "Unite",
+      "type": "string"
+    },
+    {
+      "key": "en_grains",
+      "label": "En Grains",
+      "type": "number"
+    },
+    {
+      "key": "en_onces",
+      "label": "En Onces",
+      "type": "number"
+    },
+    {
+      "key": "en_livres_de_marchand",
+      "label": "En Livres De Marchand",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "unite": "Livre de Marchand",
+      "en_grains": 9216,
+      "en_onces": 16,
+      "en_livres_de_marchand": 1
+    },
+    {
+      "unite": "Livre de Médecine",
+      "en_grains": 6912,
+      "en_onces": 12,
+      "en_livres_de_marchand": 0.75
+    },
+    {
+      "unite": "Marc des Orphèvres",
+      "en_grains": 4608,
+      "en_onces": 8,
+      "en_livres_de_marchand": 0.5
+    },
+    {
+      "unite": "Quarteron de Marchand",
+      "en_grains": 2304,
+      "en_onces": 4,
+      "en_livres_de_marchand": 0.25
+    },
+    {
+      "unite": "Quarteron de Médecine",
+      "en_grains": 1728,
+      "en_onces": 3,
+      "en_livres_de_marchand": 0.1875
+    },
+    {
+      "unite": "1/2 Quarteron de Marchand",
+      "en_grains": 1152,
+      "en_onces": 2,
+      "en_livres_de_marchand": 0.125
+    },
+    {
+      "unite": "1/2 Quarteron de Médecine",
+      "en_grains": 864,
+      "en_onces": 1.5,
+      "en_livres_de_marchand": 0.09375
+    },
+    {
+      "unite": "Once",
+      "en_grains": 576,
+      "en_onces": 1,
+      "en_livres_de_marchand": 0.0625
+    },
+    {
+      "unite": "1/2 Once",
+      "en_grains": 288,
+      "en_onces": 0.5,
+      "en_livres_de_marchand": 0.03125
+    },
+    {
+      "unite": "1/4 Once",
+      "en_grains": 144,
+      "en_onces": 0.25,
+      "en_livres_de_marchand": 0.015625
+    },
+    {
+      "unite": "Gros (ou dragme)",
+      "en_grains": 72,
+      "en_onces": 0.125,
+      "en_livres_de_marchand": 0.0078125
+    },
+    {
+      "unite": "1/2 Gros",
+      "en_grains": 36,
+      "en_onces": 0.0625,
+      "en_livres_de_marchand": 0.00390625
+    },
+    {
+      "unite": "Scrupule",
+      "en_grains": 24,
+      "en_onces": 0.041667,
+      "en_livres_de_marchand": 0.00260417
+    },
+    {
+      "unite": "1/4 Gros",
+      "en_grains": 18,
+      "en_onces": 0.03125,
+      "en_livres_de_marchand": 0.00195312
+    },
+    {
+      "unite": "1/2 Scrupule",
+      "en_grains": 12,
+      "en_onces": 0.020833,
+      "en_livres_de_marchand": 0.00130208
+    },
+    {
+      "unite": "Grain",
+      "en_grains": 1,
+      "en_onces": 0.001736,
+      "en_livres_de_marchand": 0.00010851
+    }
+  ],
+  "meta": {
+    "title": "Unités de masse de l'Ancien Régime (poids de marc) - Free Download",
+    "description": "Unités de masse du système de la livre (poids de marc) en usage en France sous l'Ancien Régime – livre de marchand, livre de médecine, marc, once, gros, scrupule, grain – avec leurs équivalences en grains, onces et livres. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Unités de masse de l'Ancien Régime (poids de marc) | ListBase",
+    "seo_description": "Download Unités de masse de l'Ancien Régime (poids de marc) — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Livre_(unité)"
+    ]
+  }
+}

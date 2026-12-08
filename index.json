@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-08T02:12:11.839Z",
-  "total_datasets": 717,
-  "total_records": 1343285,
+  "generated": "2026-12-08T02:12:21.267Z",
+  "total_datasets": 718,
+  "total_records": 1343301,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 8
+      "dataset_count": 9
     }
   ],
   "datasets": [
@@ -22179,6 +22179,31 @@
         "xlsx": {
           "name": "fr-unites-longueur-ancien-regime_FR.xlsx",
           "size": 7511
+        }
+      }
+    },
+    {
+      "id": "fr-unites-masse-poids-de-marc",
+      "name": "Unités de masse de l'Ancien Régime (poids de marc)",
+      "category": "units",
+      "record_count": 16,
+      "columns": [
+        "unite",
+        "en_grains",
+        "en_onces",
+        "en_livres_de_marchand"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Livre_(unité)",
+      "updated": "2026-12",
+      "size": 4002,
+      "files": {
+        "csv": {
+          "name": "fr-unites-masse-poids-de-marc_FR.csv",
+          "size": 692
+        },
+        "xlsx": {
+          "name": "fr-unites-masse-poids-de-marc_FR.xlsx",
+          "size": 7246
         }
       }
     },
