@@ -1,0 +1,190 @@
+{
+  "id": "fr-taux-interet-legal-semestriel",
+  "name": "Taux de l'intérêt légal en France depuis 2015 (par semestre)",
+  "title": "Taux de l'intérêt légal en France depuis 2015 (par semestre)",
+  "description": "Taux de l'intérêt légal fixés chaque semestre par arrêté depuis 2015 : taux applicable lorsque le créancier est un particulier et taux pour les autres cas (professionnels).",
+  "category": "finance",
+  "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20688",
+  "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20688",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "annee",
+      "label": "Annee",
+      "type": "number"
+    },
+    {
+      "key": "semestre",
+      "label": "Semestre",
+      "type": "string"
+    },
+    {
+      "key": "taux_creancier_particulier_pct",
+      "label": "Taux Creancier Particulier Pct",
+      "type": "number"
+    },
+    {
+      "key": "taux_autres_cas_pct",
+      "label": "Taux Autres Cas Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "annee": 2015,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 4.06,
+      "taux_autres_cas_pct": 0.93
+    },
+    {
+      "annee": 2015,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 4.29,
+      "taux_autres_cas_pct": 0.99
+    },
+    {
+      "annee": 2016,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 4.54,
+      "taux_autres_cas_pct": 1.01
+    },
+    {
+      "annee": 2016,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 4.35,
+      "taux_autres_cas_pct": 0.93
+    },
+    {
+      "annee": 2017,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 4.16,
+      "taux_autres_cas_pct": 0.9
+    },
+    {
+      "annee": 2017,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.94,
+      "taux_autres_cas_pct": 0.9
+    },
+    {
+      "annee": 2018,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 3.73,
+      "taux_autres_cas_pct": 0.89
+    },
+    {
+      "annee": 2018,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.6,
+      "taux_autres_cas_pct": 0.88
+    },
+    {
+      "annee": 2019,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 3.4,
+      "taux_autres_cas_pct": 0.86
+    },
+    {
+      "annee": 2019,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.26,
+      "taux_autres_cas_pct": 0.87
+    },
+    {
+      "annee": 2020,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 3.15,
+      "taux_autres_cas_pct": 0.87
+    },
+    {
+      "annee": 2020,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.11,
+      "taux_autres_cas_pct": 0.84
+    },
+    {
+      "annee": 2021,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 3.14,
+      "taux_autres_cas_pct": 0.79
+    },
+    {
+      "annee": 2021,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.12,
+      "taux_autres_cas_pct": 0.76
+    },
+    {
+      "annee": 2022,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 3.13,
+      "taux_autres_cas_pct": 0.76
+    },
+    {
+      "annee": 2022,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 3.15,
+      "taux_autres_cas_pct": 0.77
+    },
+    {
+      "annee": 2023,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 4.47,
+      "taux_autres_cas_pct": 2.06
+    },
+    {
+      "annee": 2023,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 6.82,
+      "taux_autres_cas_pct": 4.22
+    },
+    {
+      "annee": 2024,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 8.01,
+      "taux_autres_cas_pct": 5.07
+    },
+    {
+      "annee": 2024,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 8.16,
+      "taux_autres_cas_pct": 4.92
+    },
+    {
+      "annee": 2025,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 7.21,
+      "taux_autres_cas_pct": 3.71
+    },
+    {
+      "annee": 2025,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 6.65,
+      "taux_autres_cas_pct": 2.76
+    },
+    {
+      "annee": 2026,
+      "semestre": "1er semestre",
+      "taux_creancier_particulier_pct": 6.67,
+      "taux_autres_cas_pct": 2.62
+    },
+    {
+      "annee": 2026,
+      "semestre": "2e semestre",
+      "taux_creancier_particulier_pct": 6.84,
+      "taux_autres_cas_pct": 2.75
+    }
+  ],
+  "meta": {
+    "title": "Taux de l'intérêt légal en France depuis 2015 (par semestre) - Free Download",
+    "description": "Taux de l'intérêt légal fixés chaque semestre par arrêté depuis 2015 : taux applicable lorsque le créancier est un particulier et taux pour les autres cas (professionnels). Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Taux de l'intérêt légal en France depuis 2015 (par semestre) | ListBase",
+    "seo_description": "Download Taux de l'intérêt légal en France depuis 2015 (par semestre) — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.service-public.gouv.fr/particuliers/vosdroits/F20688"
+    ]
+  }
+}

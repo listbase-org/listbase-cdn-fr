@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-08T02:12:00.721Z",
-  "total_datasets": 716,
-  "total_records": 1343261,
+  "generated": "2026-12-08T02:12:11.839Z",
+  "total_datasets": 717,
+  "total_records": 1343285,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2682,6 +2682,31 @@
         "xlsx": {
           "name": "fr-plan-comptable-general-comptes_FR.xlsx",
           "size": 9470
+        }
+      }
+    },
+    {
+      "id": "fr-taux-interet-legal-semestriel",
+      "name": "Taux de l'intérêt légal en France depuis 2015 (par semestre)",
+      "category": "finance",
+      "record_count": 24,
+      "columns": [
+        "annee",
+        "semestre",
+        "taux_creancier_particulier_pct",
+        "taux_autres_cas_pct"
+      ],
+      "source": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20688",
+      "updated": "2026-12",
+      "size": 5469,
+      "files": {
+        "csv": {
+          "name": "fr-taux-interet-legal-semestriel_FR.csv",
+          "size": 924
+        },
+        "xlsx": {
+          "name": "fr-taux-interet-legal-semestriel_FR.xlsx",
+          "size": 7262
         }
       }
     },
