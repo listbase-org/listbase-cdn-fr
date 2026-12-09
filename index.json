@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-09T02:20:51.548Z",
-  "total_datasets": 719,
-  "total_records": 1343352,
+  "generated": "2026-12-09T02:21:00.294Z",
+  "total_datasets": 720,
+  "total_records": 1343401,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -15957,6 +15957,31 @@
         "xlsx": {
           "name": "fr-etablissements-penitentiaires_FR.xlsx",
           "size": 13882
+        }
+      }
+    },
+    {
+      "id": "fr-labels-et-protections-officiels",
+      "name": "Labels et protections officiels français",
+      "category": "law",
+      "record_count": 49,
+      "columns": [
+        "label",
+        "type",
+        "annee_creation",
+        "ministere_de_tutelle"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_labels_et_protections_officiels_français",
+      "updated": "2026-12",
+      "size": 10237,
+      "files": {
+        "csv": {
+          "name": "fr-labels-et-protections-officiels_FR.csv",
+          "size": 3475
+        },
+        "xlsx": {
+          "name": "fr-labels-et-protections-officiels_FR.xlsx",
+          "size": 8650
         }
       }
     },
