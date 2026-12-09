@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-08T02:12:21.267Z",
-  "total_datasets": 718,
-  "total_records": 1343301,
+  "generated": "2026-12-09T02:20:51.548Z",
+  "total_datasets": 719,
+  "total_records": 1343352,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -16117,6 +16117,31 @@
         "xlsx": {
           "name": "fr-albums-plus-vendus-par-annee-2010-2017_FR.xlsx",
           "size": 13952
+        }
+      }
+    },
+    {
+      "id": "fr-compositeurs-d-opera-francais",
+      "name": "Compositeurs d'opéra français",
+      "category": "music",
+      "record_count": 51,
+      "columns": [
+        "compositeur",
+        "annee_naissance",
+        "annee_deces",
+        "oeuvres_principales"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_compositeurs_d'opéra",
+      "updated": "2026-12",
+      "size": 12130,
+      "files": {
+        "csv": {
+          "name": "fr-compositeurs-d-opera-francais_FR.csv",
+          "size": 4937
+        },
+        "xlsx": {
+          "name": "fr-compositeurs-d-opera-francais_FR.xlsx",
+          "size": 10246
         }
       }
     },
