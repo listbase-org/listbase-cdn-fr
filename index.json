@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-09T02:21:00.294Z",
-  "total_datasets": 720,
-  "total_records": 1343401,
+  "generated": "2026-12-09T02:21:09.203Z",
+  "total_datasets": 721,
+  "total_records": 1343675,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -20366,6 +20366,34 @@
         "xlsx": {
           "name": "fr-recherche-developpement-par-region-2022_FR.xlsx",
           "size": 7592
+        }
+      }
+    },
+    {
+      "id": "fr-tornades-en-france",
+      "name": "Tornades en France (1779–2026)",
+      "category": "science",
+      "record_count": 274,
+      "columns": [
+        "tornade",
+        "date",
+        "lieux",
+        "intensite",
+        "distance_parcourue",
+        "morts",
+        "blesses"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_tornades_en_France",
+      "updated": "2026-12",
+      "size": 73618,
+      "files": {
+        "csv": {
+          "name": "fr-tornades-en-france_FR.csv",
+          "size": 33204
+        },
+        "xlsx": {
+          "name": "fr-tornades-en-france_FR.xlsx",
+          "size": 24893
         }
       }
     },
