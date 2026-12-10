@@ -1,0 +1,706 @@
+{
+  "id": "fr-ecluses-du-canal-du-midi",
+  "name": "Écluses du canal du Midi",
+  "title": "Écluses du canal du Midi",
+  "description": "Les écluses du canal du Midi (patrimoine mondial de l'UNESCO), de Toulouse à l'étang de Thau : numéro, nom, coordonnées, nombre de sas, mode de fonctionnement, distance depuis Toulouse et altitude.",
+  "category": "tourism",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_écluses_du_canal_du_Midi",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_écluses_du_canal_du_Midi",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "numero",
+      "label": "Numero",
+      "type": "number"
+    },
+    {
+      "key": "numero_des_sas",
+      "label": "Numero Des Sas",
+      "type": "number"
+    },
+    {
+      "key": "nom",
+      "label": "Nom",
+      "type": "string"
+    },
+    {
+      "key": "coordonnees",
+      "label": "Coordonnees",
+      "type": "string"
+    },
+    {
+      "key": "nombre_de_sas",
+      "label": "Nombre De Sas",
+      "type": "number"
+    },
+    {
+      "key": "mode_de_fonctionnement",
+      "label": "Mode De Fonctionnement",
+      "type": "string"
+    },
+    {
+      "key": "distance_de_toulouse_km",
+      "label": "Distance De Toulouse Km",
+      "type": "number"
+    },
+    {
+      "key": "altitude_m",
+      "label": "Altitude M",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "numero": 1,
+      "numero_des_sas": "1",
+      "nom": "Écluse du Béarnais",
+      "coordonnees": "43° 36′ 44″ N, 1° 25′ 32″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 1.1,
+      "altitude_m": 135
+    },
+    {
+      "numero": 2,
+      "numero_des_sas": "2",
+      "nom": "Écluse des Minimes",
+      "coordonnees": "43° 36′ 57″ N, 1° 26′ 10″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 2,
+      "altitude_m": 139
+    },
+    {
+      "numero": 3,
+      "numero_des_sas": "3",
+      "nom": "Écluse Bayard",
+      "coordonnees": "43° 36′ 39″ N, 1° 27′ 11″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 3.6,
+      "altitude_m": 145
+    },
+    {
+      "numero": 4,
+      "numero_des_sas": "4",
+      "nom": "Écluse de Castanet",
+      "coordonnees": "43° 31′ 25″ N, 1° 31′ 07″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 15.7,
+      "altitude_m": 148
+    },
+    {
+      "numero": 5,
+      "numero_des_sas": "5",
+      "nom": "Écluse de Vic",
+      "coordonnees": "43° 30′ 39″ N, 1° 31′ 02″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 17.4,
+      "altitude_m": 151
+    },
+    {
+      "numero": 6,
+      "numero_des_sas": "6",
+      "nom": "Écluse de Montgiscard",
+      "coordonnees": "43° 27′ 47″ N, 1° 34′ 14″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 24.9,
+      "altitude_m": 159
+    },
+    {
+      "numero": 7,
+      "numero_des_sas": "7",
+      "nom": "Écluse d'Ayguesvives",
+      "coordonnees": "43° 26′ 48″ N, 1° 35′ 57″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 28.1,
+      "altitude_m": 159
+    },
+    {
+      "numero": 8,
+      "numero_des_sas": "8 - 9",
+      "nom": "Écluse du Sanglier",
+      "coordonnees": "43° 26′ 23″ N, 1° 36′ 45″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 29.6,
+      "altitude_m": 163
+    },
+    {
+      "numero": 9,
+      "numero_des_sas": "10",
+      "nom": "Écluse de Négra",
+      "coordonnees": "43° 25′ 07″ N, 1° 38′ 28″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 33.3,
+      "altitude_m": 166
+    },
+    {
+      "numero": 10,
+      "numero_des_sas": "11 - 12",
+      "nom": "Écluse de Laval",
+      "coordonnees": "43° 23′ 55″ N, 1° 40′ 46″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 37.5,
+      "altitude_m": 170
+    },
+    {
+      "numero": 11,
+      "numero_des_sas": "13",
+      "nom": "Écluse de Gardouch",
+      "coordonnees": "43° 23′ 30″ N, 1° 41′ 30″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 38.9,
+      "altitude_m": 173
+    },
+    {
+      "numero": 12,
+      "numero_des_sas": "14",
+      "nom": "Écluse de Renneville",
+      "coordonnees": "43° 22′ 59″ N, 1° 43′ 39″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 43,
+      "altitude_m": 176
+    },
+    {
+      "numero": 13,
+      "numero_des_sas": "15 - 16",
+      "nom": "Écluse d'Encassan",
+      "coordonnees": "43° 22′ 08″ N, 1° 45′ 22″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 45.9,
+      "altitude_m": 185
+    },
+    {
+      "numero": 14,
+      "numero_des_sas": "17",
+      "nom": "Écluse d'Emborrel",
+      "coordonnees": "43° 21′ 47″ N, 1° 46′ 23″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 47.5,
+      "altitude_m": 189
+    },
+    {
+      "numero": 15,
+      "numero_des_sas": "18",
+      "nom": "Écluse de l'Océan",
+      "coordonnees": "43° 21′ 19″ N, 1° 49′ 05″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 51.6,
+      "altitude_m": 193
+    },
+    {
+      "numero": "Seuil de Naurouze, point culminant du canal",
+      "numero_des_sas": "Seuil de Naurouze, point culminant du canal",
+      "nom": "Seuil de Naurouze, point culminant du canal",
+      "coordonnees": "Seuil de Naurouze, point culminant du canal",
+      "nombre_de_sas": "Seuil de Naurouze, point culminant du canal",
+      "mode_de_fonctionnement": "Seuil de Naurouze, point culminant du canal",
+      "distance_de_toulouse_km": "Seuil de Naurouze, point culminant du canal",
+      "altitude_m": "Seuil de Naurouze, point culminant du canal"
+    },
+    {
+      "numero": 16,
+      "numero_des_sas": "19",
+      "nom": "Écluse de la Méditerranée",
+      "coordonnees": "43° 19′ 49″ N, 1° 51′ 42″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 56.6,
+      "altitude_m": 193
+    },
+    {
+      "numero": 17,
+      "numero_des_sas": "20 - 21",
+      "nom": "Écluse du Roc",
+      "coordonnees": "43° 19′ 43″ N, 1° 52′ 14″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 57.5,
+      "altitude_m": 189
+    },
+    {
+      "numero": 18,
+      "numero_des_sas": "22 - 24",
+      "nom": "Écluse de Laurens",
+      "coordonnees": "43° 19′ 31″ N, 1° 53′ 06″ E",
+      "nombre_de_sas": 3,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 58.7,
+      "altitude_m": 180
+    },
+    {
+      "numero": 19,
+      "numero_des_sas": "25",
+      "nom": "Écluse de la Domergue",
+      "coordonnees": "43° 19′ 23″ N, 1° 53′ 56″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 59.7,
+      "altitude_m": 175
+    },
+    {
+      "numero": 20,
+      "numero_des_sas": "26",
+      "nom": "Écluse de la Planque",
+      "coordonnees": "43° 19′ 15″ N, 1° 54′ 49″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 60.9,
+      "altitude_m": 173
+    },
+    {
+      "numero": 21,
+      "numero_des_sas": "27 - 30",
+      "nom": "Écluses de Saint-Roch",
+      "coordonnees": "43° 18′ 43″ N, 1° 57′ 40″ E",
+      "nombre_de_sas": 4,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 65.4,
+      "altitude_m": 170
+    },
+    {
+      "numero": 22,
+      "numero_des_sas": "31 - 32",
+      "nom": "Écluse de Gay",
+      "coordonnees": "43° 18′ 19″ N, 1° 58′ 39″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 67.1,
+      "altitude_m": 159
+    },
+    {
+      "numero": 23,
+      "numero_des_sas": "33 - 35",
+      "nom": "Écluse du Vivier",
+      "coordonnees": "43° 17′ 51″ N, 1° 59′ 39″ E",
+      "nombre_de_sas": 3,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 68.7,
+      "altitude_m": 154
+    },
+    {
+      "numero": 24,
+      "numero_des_sas": "36",
+      "nom": "Écluse de Guillermin",
+      "coordonnees": "43° 17′ 46″ N, 1° 59′ 58″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 69.1,
+      "altitude_m": 147
+    },
+    {
+      "numero": 25,
+      "numero_des_sas": "37",
+      "nom": "Écluse de Saint-Sernin",
+      "coordonnees": "43° 17′ 36″ N, 2° 00′ 18″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 69.7,
+      "altitude_m": 145
+    },
+    {
+      "numero": 26,
+      "numero_des_sas": "38",
+      "nom": "Écluse de Guerre",
+      "coordonnees": "43° 17′ 24″ N, 2° 00′ 57″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 70.6,
+      "altitude_m": 141
+    },
+    {
+      "numero": 27,
+      "numero_des_sas": "39",
+      "nom": "Écluse de la Peyruque",
+      "coordonnees": "43° 17′ 12″ N, 2° 01′ 42″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 71.7,
+      "altitude_m": 139
+    },
+    {
+      "numero": 28,
+      "numero_des_sas": "40",
+      "nom": "Écluse de la Criminelle",
+      "coordonnees": "43° 17′ 07″ N, 2° 02′ 03″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 72.2,
+      "altitude_m": 137
+    },
+    {
+      "numero": 29,
+      "numero_des_sas": "41",
+      "nom": "Écluse de Tréboul",
+      "coordonnees": "43° 16′ 49″ N, 2° 02′ 59″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Automatique",
+      "distance_de_toulouse_km": 73.6,
+      "altitude_m": 134
+    },
+    {
+      "numero": 30,
+      "numero_des_sas": "42",
+      "nom": "Écluse de Villepinte",
+      "coordonnees": "43° 16′ 26″ N, 2° 05′ 39″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 77.4,
+      "altitude_m": 130
+    },
+    {
+      "numero": 31,
+      "numero_des_sas": "43",
+      "nom": "Écluse de Sauzens",
+      "coordonnees": "43° 15′ 56″ N, 2° 06′ 35″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 79,
+      "altitude_m": 127
+    },
+    {
+      "numero": 32,
+      "numero_des_sas": "44",
+      "nom": "Écluse de Bram",
+      "coordonnees": "43° 15′ 30″ N, 2° 07′ 12″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 80.3,
+      "altitude_m": 126
+    },
+    {
+      "numero": 33,
+      "numero_des_sas": "45",
+      "nom": "Écluse de Béteille",
+      "coordonnees": "43° 14′ 08″ N, 2° 10′ 48″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 85.9,
+      "altitude_m": 123
+    },
+    {
+      "numero": 34,
+      "numero_des_sas": "46",
+      "nom": "Écluse de Villeséque",
+      "coordonnees": "43° 14′ 05″ N, 2° 14′ 45″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 93.4,
+      "altitude_m": 122
+    },
+    {
+      "numero": 35,
+      "numero_des_sas": "47 - 48",
+      "nom": "Écluse de Lalande",
+      "coordonnees": "43° 14′ 21″ N, 2° 17′ 09″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 98.2,
+      "altitude_m": 116
+    },
+    {
+      "numero": 36,
+      "numero_des_sas": "49",
+      "nom": "Écluse d'Herminis",
+      "coordonnees": "43° 14′ 14″ N, 2° 17′ 18″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 98.5,
+      "altitude_m": 114
+    },
+    {
+      "numero": 37,
+      "numero_des_sas": "50",
+      "nom": "Écluse de la Douce",
+      "coordonnees": "43° 13′ 46″ N, 2° 18′ 04″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 99.9,
+      "altitude_m": 109
+    },
+    {
+      "numero": 38,
+      "numero_des_sas": "51",
+      "nom": "Écluse de Carcassonne",
+      "coordonnees": "43° 13′ 03″ N, 2° 21′ 06″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 105.5,
+      "altitude_m": 106
+    },
+    {
+      "numero": 39,
+      "numero_des_sas": "52",
+      "nom": "Écluse de Saint-Jean",
+      "coordonnees": "43° 13′ 56″ N, 2° 22′ 30″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 108,
+      "altitude_m": 102
+    },
+    {
+      "numero": 40,
+      "numero_des_sas": "53 - 54",
+      "nom": "Écluse double de Fresquel",
+      "coordonnees": "43° 14′ 18″ N, 2° 22′ 29″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 108.8,
+      "altitude_m": 97
+    },
+    {
+      "numero": 41,
+      "numero_des_sas": "55",
+      "nom": "Écluse simple de Fresquel",
+      "coordonnees": "43° 14′ 27″ N, 2° 22′ 47″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 109,
+      "altitude_m": 92
+    },
+    {
+      "numero": 42,
+      "numero_des_sas": "56",
+      "nom": "Écluse de l'Évêque",
+      "coordonnees": "43° 14′ 08″ N, 2° 24′ 48″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 112.6,
+      "altitude_m": 91
+    },
+    {
+      "numero": 43,
+      "numero_des_sas": "57",
+      "nom": "Écluse de Villedubert",
+      "coordonnees": "43° 13′ 47″ N, 2° 24′ 48″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 113.4,
+      "altitude_m": 86
+    },
+    {
+      "numero": 44,
+      "numero_des_sas": "58 - 60",
+      "nom": "Écluse de Trèbes",
+      "coordonnees": "43° 12′ 25″ N, 2° 26′ 57″ E",
+      "nombre_de_sas": 3,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 118,
+      "altitude_m": 84
+    },
+    {
+      "numero": 45,
+      "numero_des_sas": "61",
+      "nom": "Écluse de Marseillette",
+      "coordonnees": "43° 12′ 20″ N, 2° 32′ 59″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 127.2,
+      "altitude_m": 79
+    },
+    {
+      "numero": 46,
+      "numero_des_sas": "62 - 64",
+      "nom": "Écluse de Fontfile",
+      "coordonnees": "43° 12′ 39″ N, 2° 35′ 06″ E",
+      "nombre_de_sas": 3,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 130.4,
+      "altitude_m": 76
+    },
+    {
+      "numero": 47,
+      "numero_des_sas": "65 - 66",
+      "nom": "Écluse de Saint-Martin",
+      "coordonnees": "43° 13′ 02″ N, 2° 35′ 49″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 131.6,
+      "altitude_m": 67
+    },
+    {
+      "numero": 48,
+      "numero_des_sas": "67 - 68",
+      "nom": "Écluse de l'Aiguille",
+      "coordonnees": "43° 13′ 47″ N, 2° 36′ 21″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 133.4,
+      "altitude_m": 59
+    },
+    {
+      "numero": 49,
+      "numero_des_sas": "69 - 70",
+      "nom": "Écluse de Puichéric",
+      "coordonnees": "43° 13′ 51″ N, 2° 38′ 18″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 136.4,
+      "altitude_m": 57
+    },
+    {
+      "numero": 50,
+      "numero_des_sas": "71",
+      "nom": "Écluse de Jouarres",
+      "coordonnees": "43° 15′ 43″ N, 2° 41′ 11″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 142.7,
+      "altitude_m": 49
+    },
+    {
+      "numero": 51,
+      "numero_des_sas": "72",
+      "nom": "Écluse d'Homps",
+      "coordonnees": "43° 16′ 12″ N, 2° 43′ 47″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 146.4,
+      "altitude_m": 46
+    },
+    {
+      "numero": 52,
+      "numero_des_sas": "73 - 74",
+      "nom": "Écluse d'Ognon",
+      "coordonnees": "43° 16′ 11″ N, 2° 44′ 19″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 147.1,
+      "altitude_m": 41
+    },
+    {
+      "numero": 53,
+      "numero_des_sas": "75 - 76",
+      "nom": "Écluse de Pechlaurier",
+      "coordonnees": "43° 15′ 01″ N, 2° 45′ 25″ E",
+      "nombre_de_sas": 2,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 149.8,
+      "altitude_m": 38
+    },
+    {
+      "numero": 54,
+      "numero_des_sas": "77",
+      "nom": "Écluse d'Argens",
+      "coordonnees": "43° 14′ 23″ N, 2° 46′ 45″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 152.3,
+      "altitude_m": 32
+    },
+    {
+      "numero": 55,
+      "numero_des_sas": "78 [B]",
+      "nom": "Écluses de Fonseranes",
+      "coordonnees": "43° 19′ 50″ N, 3° 11′ 59″ E",
+      "nombre_de_sas": "6 (+2 inutilisées)",
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 206.6,
+      "altitude_m": 32
+    },
+    {
+      "numero": 56,
+      "numero_des_sas": "79",
+      "nom": "Écluse de l'Orb",
+      "coordonnees": "43° 20′ 07″ N, 3° 12′ 56″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 208,
+      "altitude_m": 12
+    },
+    {
+      "numero": 57,
+      "numero_des_sas": "80",
+      "nom": "Écluse de Béziers",
+      "coordonnees": "43° 20′ 00″ N, 3° 13′ 17″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 208.4,
+      "altitude_m": ""
+    },
+    {
+      "numero": 58,
+      "numero_des_sas": "81",
+      "nom": "Écluse d'Arièges",
+      "coordonnees": "43° 19′ 21″ N, 3° 15′ 56″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 212.5,
+      "altitude_m": 9
+    },
+    {
+      "numero": 59,
+      "numero_des_sas": "82",
+      "nom": "Écluse de Villeneuve",
+      "coordonnees": "43° 19′ 04″ N, 3° 16′ 50″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 213.8,
+      "altitude_m": 6
+    },
+    {
+      "numero": 60,
+      "numero_des_sas": "83",
+      "nom": "Écluse de Portiragnes",
+      "coordonnees": "43° 18′ 17″ N, 3° 19′ 45″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 218.3,
+      "altitude_m": 5
+    },
+    {
+      "numero": 61,
+      "numero_des_sas": "84",
+      "nom": "Écluse ronde d'Agde [C]",
+      "coordonnees": "43° 19′ 13″ N, 3° 28′ 03″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 231.4,
+      "altitude_m": 4
+    },
+    {
+      "numero": 62,
+      "numero_des_sas": "85",
+      "nom": "Écluse de Prades",
+      "coordonnees": "43° 19′ 33″ N, 3° 28′ 40″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 232.9,
+      "altitude_m": 3
+    },
+    {
+      "numero": 63,
+      "numero_des_sas": "86",
+      "nom": "Écluse de Bagnas",
+      "coordonnees": "43° 18′ 52″ N, 3° 29′ 56″ E",
+      "nombre_de_sas": 1,
+      "mode_de_fonctionnement": "Mécanique",
+      "distance_de_toulouse_km": 235.3,
+      "altitude_m": 2
+    }
+  ],
+  "meta": {
+    "title": "Écluses du canal du Midi - Free Download",
+    "description": "Les écluses du canal du Midi (patrimoine mondial de l'UNESCO), de Toulouse à l'étang de Thau : numéro, nom, coordonnées, nombre de sas, mode de fonctionnement, distance depuis Toulouse et altitude. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Écluses du canal du Midi | ListBase",
+    "seo_description": "Download Écluses du canal du Midi — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_écluses_du_canal_du_Midi"
+    ]
+  }
+}

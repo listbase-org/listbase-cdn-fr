@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-10T02:11:54.642Z",
-  "total_datasets": 723,
-  "total_records": 1343791,
+  "generated": "2026-12-10T02:12:03.294Z",
+  "total_datasets": 724,
+  "total_records": 1343855,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -21688,6 +21688,35 @@
         "xlsx": {
           "name": "fr-domaines-skiables-alpes-francaises_FR.xlsx",
           "size": 8827
+        }
+      }
+    },
+    {
+      "id": "fr-ecluses-du-canal-du-midi",
+      "name": "Écluses du canal du Midi",
+      "category": "tourism",
+      "record_count": 64,
+      "columns": [
+        "numero",
+        "numero_des_sas",
+        "nom",
+        "coordonnees",
+        "nombre_de_sas",
+        "mode_de_fonctionnement",
+        "distance_de_toulouse_km",
+        "altitude_m"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_écluses_du_canal_du_Midi",
+      "updated": "2026-12",
+      "size": 21505,
+      "files": {
+        "csv": {
+          "name": "fr-ecluses-du-canal-du-midi_FR.csv",
+          "size": 7050
+        },
+        "xlsx": {
+          "name": "fr-ecluses-du-canal-du-midi_FR.xlsx",
+          "size": 10754
         }
       }
     },
