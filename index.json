@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-10T02:11:45.994Z",
-  "total_datasets": 722,
-  "total_records": 1343721,
+  "generated": "2026-12-10T02:11:54.642Z",
+  "total_datasets": 723,
+  "total_records": 1343791,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -15632,6 +15632,30 @@
         "xlsx": {
           "name": "fr-academie-francaise-membres-actuels_FR.xlsx",
           "size": 8352
+        }
+      }
+    },
+    {
+      "id": "fr-expressions-couleurs-etats-mentaux",
+      "name": "Expressions françaises associant une couleur à un état mental",
+      "category": "language",
+      "record_count": 70,
+      "columns": [
+        "expression",
+        "couleur",
+        "sens_psychologique"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_expressions_françaises_associant_un_fait_mental_à_une_couleur_ou_à_une_nuance",
+      "updated": "2026-12",
+      "size": 14025,
+      "files": {
+        "csv": {
+          "name": "fr-expressions-couleurs-etats-mentaux_FR.csv",
+          "size": 6513
+        },
+        "xlsx": {
+          "name": "fr-expressions-couleurs-etats-mentaux_FR.xlsx",
+          "size": 9870
         }
       }
     },
