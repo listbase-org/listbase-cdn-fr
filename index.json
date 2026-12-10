@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-09T02:21:09.203Z",
-  "total_datasets": 721,
-  "total_records": 1343675,
+  "generated": "2026-12-10T02:11:45.994Z",
+  "total_datasets": 722,
+  "total_records": 1343721,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -15347,6 +15347,35 @@
         "xlsx": {
           "name": "fr-ufr-de-medecine_FR.xlsx",
           "size": 8209
+        }
+      }
+    },
+    {
+      "id": "fr-batailles-les-plus-meurtrieres-pour-la-france",
+      "name": "Batailles les plus meurtrières pour la France",
+      "category": "history",
+      "record_count": 46,
+      "columns": [
+        "bataille",
+        "conflit",
+        "date_debut",
+        "date_fin",
+        "soldats_francais_tues",
+        "estimation_approximative",
+        "adversaire",
+        "resultat"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_batailles_les_plus_meurtrières_de_la_France",
+      "updated": "2026-12",
+      "size": 18187,
+      "files": {
+        "csv": {
+          "name": "fr-batailles-les-plus-meurtrieres-pour-la-france_FR.csv",
+          "size": 7138
+        },
+        "xlsx": {
+          "name": "fr-batailles-les-plus-meurtrieres-pour-la-france_FR.xlsx",
+          "size": 9987
         }
       }
     },
