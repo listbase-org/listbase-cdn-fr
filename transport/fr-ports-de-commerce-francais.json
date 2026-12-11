@@ -1,0 +1,335 @@
+{
+  "id": "fr-ports-de-commerce-francais",
+  "name": "Ports de commerce français par trafic",
+  "title": "Ports de commerce français par trafic",
+  "description": "Classement des ports de commerce de France selon le tonnage de marchandises, avec ville, département, région et nombre de passagers.",
+  "category": "transport",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_ports_de_commerce_français",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_ports_de_commerce_français",
+  "updated": "2026-12",
+  "record_count": 24,
+  "columns": [
+    {
+      "key": "rang",
+      "label": "Rang",
+      "type": "number"
+    },
+    {
+      "key": "nom",
+      "label": "Nom",
+      "type": "string"
+    },
+    {
+      "key": "ville",
+      "label": "Ville",
+      "type": "string"
+    },
+    {
+      "key": "departement",
+      "label": "Departement",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "tonnes_marchandises",
+      "label": "Tonnes Marchandises",
+      "type": "number"
+    },
+    {
+      "key": "passagers",
+      "label": "Passagers",
+      "type": "number"
+    },
+    {
+      "key": "precision_donnees",
+      "label": "Precision Donnees",
+      "type": "string"
+    },
+    {
+      "key": "commentaire",
+      "label": "Commentaire",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rang": 1,
+      "nom": "HAROPA Port",
+      "ville": "Le Havre (siège social), Rouen, Paris",
+      "departement": "Seine-Maritime, Hauts-de-Seine",
+      "region": "Normandie, Île-de-France",
+      "tonnes_marchandises": 106000000,
+      "passagers": 300000,
+      "precision_donnees": "",
+      "commentaire": "1 er établissement portuaire de France pour le commerce extérieur 1 er port fluvial européen pour le transport de passagers 1 er port ouest-européen exportateur de céréales 1 er hub logistique de France 4 e port nord-européen en tonnage 5 e port nord-européen en EVP"
+    },
+    {
+      "rang": 2,
+      "nom": "Marseille Fos",
+      "ville": "Marseille",
+      "departement": "Bouches-du-Rhône",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "tonnes_marchandises": 77000000,
+      "passagers": 3000000,
+      "precision_donnees": "",
+      "commentaire": "1 er port de France pour le commerce extérieur 1 er port méditerranéen"
+    },
+    {
+      "rang": 3,
+      "nom": "Grand Port Maritime de Dunkerque",
+      "ville": "Dunkerque",
+      "departement": "Nord",
+      "region": "Hauts-de-France",
+      "tonnes_marchandises": 49000000,
+      "passagers": 1678000,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 4,
+      "nom": "Port Boulogne Calais",
+      "ville": "Calais, Boulogne-Sur-Mer",
+      "departement": "Pas-de-Calais",
+      "region": "Hauts-de-France",
+      "tonnes_marchandises": 37999627,
+      "passagers": 6109426,
+      "precision_donnees": "",
+      "commentaire": "1 er port de pêche français 1 er port français pour le transport de passagers"
+    },
+    {
+      "rang": 5,
+      "nom": "Nantes Saint-Nazaire Port",
+      "ville": "Saint-Nazaire, Nantes",
+      "departement": "Loire-Atlantique",
+      "region": "Pays de la Loire",
+      "tonnes_marchandises": 29700000,
+      "passagers": "",
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 6,
+      "nom": "Grand Port Maritime de Bordeaux",
+      "ville": "Bordeaux",
+      "departement": "Gironde",
+      "region": "Nouvelle-Aquitaine",
+      "tonnes_marchandises": 6549440,
+      "passagers": "",
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 7,
+      "nom": "Port Atlantique La Rochelle",
+      "ville": "La Rochelle",
+      "departement": "Charente-Maritime",
+      "region": "Nouvelle-Aquitaine",
+      "tonnes_marchandises": 9616153,
+      "passagers": 65945,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 8,
+      "nom": "Port de Sète",
+      "ville": "Sète",
+      "departement": "Hérault",
+      "region": "Occitanie",
+      "tonnes_marchandises": 5302106,
+      "passagers": 207000,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 9,
+      "nom": "Port Autonome de la Nouvelle-Calédonie",
+      "ville": "Nouméa",
+      "departement": "Nouvelle-Calédonie",
+      "region": "Nouvelle-Calédonie",
+      "tonnes_marchandises": 3985596,
+      "passagers": 57000,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 10,
+      "nom": "Port de Bayonne",
+      "ville": "Bayonne",
+      "departement": "Pyrénées-Atlantiques",
+      "region": "Nouvelle-Aquitaine",
+      "tonnes_marchandises": 2051891,
+      "passagers": "",
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 11,
+      "nom": "Grand Port Maritime de Guadeloupe",
+      "ville": "Pointe-à-Pitre",
+      "departement": "Guadeloupe",
+      "region": "Guadeloupe",
+      "tonnes_marchandises": 4222837,
+      "passagers": 566214,
+      "precision_donnees": "marchandises : 2021; passagers : 2021",
+      "commentaire": ""
+    },
+    {
+      "rang": 12,
+      "nom": "Grand Port Maritime de La Réunion",
+      "ville": "La Pointe-des-Galets",
+      "departement": "La Réunion",
+      "region": "La Réunion",
+      "tonnes_marchandises": 5651287,
+      "passagers": 12775,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 13,
+      "nom": "Port de Commerce Caen-Ouistreham",
+      "ville": "Caen",
+      "departement": "Calvados",
+      "region": "Normandie",
+      "tonnes_marchandises": 2509000,
+      "passagers": 918987,
+      "precision_donnees": "marchandises : 2021; passagers : 2017",
+      "commentaire": ""
+    },
+    {
+      "rang": 14,
+      "nom": "Cherbourg Port",
+      "ville": "Cherbourg",
+      "departement": "Manche",
+      "region": "Normandie",
+      "tonnes_marchandises": 3580000,
+      "passagers": 490000,
+      "precision_donnees": "passagers : estimation",
+      "commentaire": ""
+    },
+    {
+      "rang": 15,
+      "nom": "Port de Lorient",
+      "ville": "Lorient",
+      "departement": "Morbihan",
+      "region": "Bretagne",
+      "tonnes_marchandises": 2700000,
+      "passagers": 6445,
+      "precision_donnees": "passagers : mai-septembre 2023",
+      "commentaire": ""
+    },
+    {
+      "rang": 16,
+      "nom": "Grand Port Maritime de la Martinique",
+      "ville": "Fort-de-France",
+      "departement": "Martinique",
+      "region": "Martinique",
+      "tonnes_marchandises": 2699632,
+      "passagers": 453676,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 17,
+      "nom": "Port de Brest",
+      "ville": "Brest",
+      "departement": "Finistère",
+      "region": "Bretagne",
+      "tonnes_marchandises": 2600000,
+      "passagers": 21000,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 18,
+      "nom": "Port de Dieppe",
+      "ville": "Dieppe",
+      "departement": "Seine-Maritime",
+      "region": "Normandie",
+      "tonnes_marchandises": 1102122,
+      "passagers": 372055,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 19,
+      "nom": "Port de Bastia",
+      "ville": "Bastia",
+      "departement": "Haute-Corse",
+      "region": "Corse",
+      "tonnes_marchandises": 1144139,
+      "passagers": 1005920,
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 20,
+      "nom": "Port-la-Nouvelle",
+      "ville": "Port-la-Nouvelle",
+      "departement": "Aude",
+      "region": "Occitanie",
+      "tonnes_marchandises": 1538222,
+      "passagers": "",
+      "precision_donnees": "",
+      "commentaire": ""
+    },
+    {
+      "rang": 21,
+      "nom": "Port de Saint-Malo et Cancale",
+      "ville": "Saint-Malo",
+      "departement": "Ille-et-Vilaine",
+      "region": "Bretagne",
+      "tonnes_marchandises": 1289858,
+      "passagers": 1111504,
+      "precision_donnees": "passagers : 2019",
+      "commentaire": ""
+    },
+    {
+      "rang": 22,
+      "nom": "Port d'Ajaccio",
+      "ville": "Ajaccio",
+      "departement": "Corse-du-Sud",
+      "region": "Corse",
+      "tonnes_marchandises": 1137574,
+      "passagers": 775993,
+      "precision_donnees": "passagers : 2021",
+      "commentaire": ""
+    },
+    {
+      "rang": 23,
+      "nom": "Ports rade de Toulon",
+      "ville": "Toulon",
+      "departement": "Var",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "tonnes_marchandises": 54100,
+      "passagers": 143000,
+      "precision_donnees": "",
+      "commentaire": "Principal port militaire de France"
+    },
+    {
+      "rang": 25,
+      "nom": "Dégrad des Cannes",
+      "ville": "Remire-Montjoly",
+      "departement": "Guyane",
+      "region": "Guyane",
+      "tonnes_marchandises": 1015303,
+      "passagers": "",
+      "precision_donnees": "marchandises : 2024",
+      "commentaire": ""
+    }
+  ],
+  "meta": {
+    "title": "Ports de commerce français par trafic - Free Download",
+    "description": "Classement des ports de commerce de France selon le tonnage de marchandises, avec ville, département, région et nombre de passagers. Contains 24 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ports de commerce français par trafic | ListBase",
+    "seo_description": "Download Ports de commerce français par trafic — 24 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 24 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_ports_de_commerce_français"
+    ]
+  }
+}

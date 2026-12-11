@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-11T02:19:50.293Z",
-  "total_datasets": 725,
-  "total_records": 1344077,
+  "generated": "2026-12-11T02:19:59.233Z",
+  "total_datasets": 726,
+  "total_records": 1344101,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "units",
@@ -22089,6 +22089,36 @@
         "xlsx": {
           "name": "fr-ponts-les-plus-longs-de-france_FR.xlsx",
           "size": 27354
+        }
+      }
+    },
+    {
+      "id": "fr-ports-de-commerce-francais",
+      "name": "Ports de commerce français par trafic",
+      "category": "transport",
+      "record_count": 24,
+      "columns": [
+        "rang",
+        "nom",
+        "ville",
+        "departement",
+        "region",
+        "tonnes_marchandises",
+        "passagers",
+        "precision_donnees",
+        "commentaire"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_ports_de_commerce_français",
+      "updated": "2026-12",
+      "size": 9714,
+      "files": {
+        "csv": {
+          "name": "fr-ports-de-commerce-francais_FR.csv",
+          "size": 3126
+        },
+        "xlsx": {
+          "name": "fr-ports-de-commerce-francais_FR.xlsx",
+          "size": 8881
         }
       }
     },
