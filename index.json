@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-10T02:12:03.294Z",
-  "total_datasets": 724,
-  "total_records": 1343855,
+  "generated": "2026-12-11T02:19:50.293Z",
+  "total_datasets": 725,
+  "total_records": 1344077,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "units",
@@ -22059,6 +22059,36 @@
         "xlsx": {
           "name": "fr-gares-les-plus-frequentees_FR.xlsx",
           "size": 44076
+        }
+      }
+    },
+    {
+      "id": "fr-ponts-les-plus-longs-de-france",
+      "name": "Les ponts les plus longs de France",
+      "category": "transport",
+      "record_count": 222,
+      "columns": [
+        "rang",
+        "nom",
+        "portee_m",
+        "longueur_m",
+        "type",
+        "voie_portee_franchie",
+        "date",
+        "localisation",
+        "departement"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_ponts_les_plus_longs_de_France",
+      "updated": "2026-12",
+      "size": 84249,
+      "files": {
+        "csv": {
+          "name": "fr-ponts-les-plus-longs-de-france_FR.csv",
+          "size": 41541
+        },
+        "xlsx": {
+          "name": "fr-ponts-les-plus-longs-de-france_FR.xlsx",
+          "size": 27354
         }
       }
     },
