@@ -1,12 +1,12 @@
 {
   "lang": "fr",
-  "generated": "2026-12-14T02:24:30.608Z",
-  "total_datasets": 728,
-  "total_records": 1344269,
+  "generated": "2026-12-14T02:24:39.219Z",
+  "total_datasets": 729,
+  "total_records": 1344282,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -207,6 +207,30 @@
         "xlsx": {
           "name": "fr-races-bovines_FR.xlsx",
           "size": 7891
+        }
+      }
+    },
+    {
+      "id": "fr-races-caprines-francaises",
+      "name": "Races caprines françaises",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "race",
+        "origine",
+        "usages"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_races_caprines",
+      "updated": "2026-12",
+      "size": 2957,
+      "files": {
+        "csv": {
+          "name": "fr-races-caprines-francaises_FR.csv",
+          "size": 690
+        },
+        "xlsx": {
+          "name": "fr-races-caprines-francaises_FR.xlsx",
+          "size": 7151
         }
       }
     },
