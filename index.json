@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-14T02:24:22.218Z",
-  "total_datasets": 727,
-  "total_records": 1344217,
+  "generated": "2026-12-14T02:24:30.608Z",
+  "total_datasets": 728,
+  "total_records": 1344269,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -502,6 +502,32 @@
         "xlsx": {
           "name": "fr-patrimoine-mondial-unesco_FR.xlsx",
           "size": 21754
+        }
+      }
+    },
+    {
+      "id": "fr-prix-du-livre-inter-laureats",
+      "name": "Prix du Livre Inter – lauréats",
+      "category": "culture",
+      "record_count": 52,
+      "columns": [
+        "annee",
+        "laureat",
+        "ouvrage",
+        "editeur",
+        "president_jury"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Prix_du_Livre_Inter",
+      "updated": "2026-12",
+      "size": 11179,
+      "files": {
+        "csv": {
+          "name": "fr-prix-du-livre-inter-laureats_FR.csv",
+          "size": 4143
+        },
+        "xlsx": {
+          "name": "fr-prix-du-livre-inter-laureats_FR.xlsx",
+          "size": 10042
         }
       }
     },

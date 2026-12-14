@@ -1,0 +1,415 @@
+{
+  "id": "fr-prix-du-livre-inter-laureats",
+  "name": "Prix du Livre Inter – lauréats",
+  "title": "Prix du Livre Inter – lauréats",
+  "description": "Lauréats du prix du Livre Inter (France Inter) depuis 1975 avec l'ouvrage, l'éditeur et la présidence du jury.",
+  "category": "culture",
+  "source": "https://fr.wikipedia.org/wiki/Prix_du_Livre_Inter",
+  "source_url": "https://fr.wikipedia.org/wiki/Prix_du_Livre_Inter",
+  "updated": "2026-12",
+  "record_count": 52,
+  "columns": [
+    {
+      "key": "annee",
+      "label": "Annee",
+      "type": "number"
+    },
+    {
+      "key": "laureat",
+      "label": "Laureat",
+      "type": "string"
+    },
+    {
+      "key": "ouvrage",
+      "label": "Ouvrage",
+      "type": "string"
+    },
+    {
+      "key": "editeur",
+      "label": "Editeur",
+      "type": "string"
+    },
+    {
+      "key": "president_jury",
+      "label": "President Jury",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "annee": 1975,
+      "laureat": "Catherine d'Etchéa",
+      "ouvrage": "Des demeures et des gens",
+      "editeur": "La Table Ronde",
+      "president_jury": "Pierre Emmanuel"
+    },
+    {
+      "annee": 1976,
+      "laureat": "Jacques Perry",
+      "ouvrage": "Le Ravenala ou l'Arbre du voyageur",
+      "editeur": "Albin Michel",
+      "president_jury": "Maurice Genevoix"
+    },
+    {
+      "annee": 1977,
+      "laureat": "Agustin Gómez-Arcos",
+      "ouvrage": "Ana non",
+      "editeur": "Stock",
+      "president_jury": "Alain Peyrefitte"
+    },
+    {
+      "annee": 1978,
+      "laureat": "Daniel Boulanger",
+      "ouvrage": "L'Enfant de Bohème",
+      "editeur": "Gallimard",
+      "president_jury": "Robert Sabatier"
+    },
+    {
+      "annee": 1979,
+      "laureat": "Béatrix Beck",
+      "ouvrage": "La Décharge",
+      "editeur": "Le Sagittaire",
+      "president_jury": "Alain Decaux"
+    },
+    {
+      "annee": 1980,
+      "laureat": "Elie Wiesel",
+      "ouvrage": "Le Testament d'un poète juif assassiné",
+      "editeur": "Seuil",
+      "president_jury": "Maurice Denuzière"
+    },
+    {
+      "annee": 1981,
+      "laureat": "Marguerite Gurgand",
+      "ouvrage": "Les Demoiselles de Beaumoreau",
+      "editeur": "Mazarine",
+      "president_jury": "Françoise Mallet-Joris"
+    },
+    {
+      "annee": 1982,
+      "laureat": "Marcel Schneider",
+      "ouvrage": "La Lumière du Nord",
+      "editeur": "Grasset",
+      "president_jury": "Jeanne Bourin"
+    },
+    {
+      "annee": 1983,
+      "laureat": "Hortense Dufour",
+      "ouvrage": "Le Bouchot",
+      "editeur": "Grasset",
+      "president_jury": "François Nourissier"
+    },
+    {
+      "annee": 1984,
+      "laureat": "Marek Halter",
+      "ouvrage": "La Mémoire d'Abraham",
+      "editeur": "Laffont",
+      "president_jury": "Hortense Dufour"
+    },
+    {
+      "annee": 1985,
+      "laureat": "Jean-Jacques Brochier",
+      "ouvrage": "Un cauchemar",
+      "editeur": "Albin Michel",
+      "president_jury": "Michèle Perrein"
+    },
+    {
+      "annee": 1986,
+      "laureat": "René Belletto",
+      "ouvrage": "L'Enfer",
+      "editeur": "P.O.L",
+      "president_jury": "Jean-Noël Jeanneney"
+    },
+    {
+      "annee": 1987,
+      "laureat": "Jean Raspail",
+      "ouvrage": "Qui se souvient des hommes...",
+      "editeur": "Laffont",
+      "president_jury": "Henri Troyat"
+    },
+    {
+      "annee": 1988,
+      "laureat": "François Salvaing",
+      "ouvrage": "Misayre! Misayre!",
+      "editeur": "Balland",
+      "president_jury": "Jacques Laurent"
+    },
+    {
+      "annee": 1989,
+      "laureat": "Philippe Hadengue",
+      "ouvrage": "Petite Chronique des gens de nuit dans un port de l'Atlantique Nord",
+      "editeur": "Maren Sell",
+      "president_jury": "Erik Orsenna"
+    },
+    {
+      "annee": 1990,
+      "laureat": "Daniel Pennac",
+      "ouvrage": "La Petite Marchande de prose",
+      "editeur": "Gallimard",
+      "president_jury": "Paul Guimard"
+    },
+    {
+      "annee": 1991,
+      "laureat": "Nina Bouraoui",
+      "ouvrage": "La Voyeuse interdite",
+      "editeur": "Gallimard",
+      "president_jury": "Jean d'Ormesson"
+    },
+    {
+      "annee": 1992,
+      "laureat": "Agota Kristof",
+      "ouvrage": "Le Troisième Mensonge",
+      "editeur": "Seuil",
+      "president_jury": "Hector Bianciotti"
+    },
+    {
+      "annee": 1993,
+      "laureat": "Frédéric Boyer",
+      "ouvrage": "Des choses idiotes et douces",
+      "editeur": "P.O.L",
+      "president_jury": "Michel Del Castillo"
+    },
+    {
+      "annee": 1994,
+      "laureat": "Robert Bober",
+      "ouvrage": "Quoi de neuf sur la guerre?",
+      "editeur": "P.O.L",
+      "president_jury": "Yves Simon"
+    },
+    {
+      "annee": 1995,
+      "laureat": "Jean-Noël Pancrazi",
+      "ouvrage": "Madame Arnoul",
+      "editeur": "Gallimard",
+      "president_jury": "Paule Constant"
+    },
+    {
+      "annee": 1996,
+      "laureat": "Agnès Desarthe",
+      "ouvrage": "Un secret sans importance",
+      "editeur": "L'Olivier",
+      "president_jury": "Jorge Semprún"
+    },
+    {
+      "annee": 1997,
+      "laureat": "Nancy Huston",
+      "ouvrage": "Instruments des ténèbres",
+      "editeur": "Actes Sud",
+      "president_jury": "Jean Vautrin"
+    },
+    {
+      "annee": 1998,
+      "laureat": "Martin Winckler",
+      "ouvrage": "La Maladie de Sachs",
+      "editeur": "P.O.L",
+      "president_jury": "Daniel Pennac"
+    },
+    {
+      "annee": 1999,
+      "laureat": "Ahmadou Kourouma",
+      "ouvrage": "En attendant le vote des bêtes sauvages",
+      "editeur": "Seuil",
+      "president_jury": "J. M. G. Le Clézio"
+    },
+    {
+      "annee": 2000,
+      "laureat": "Antoine Volodine",
+      "ouvrage": "Des anges mineurs",
+      "editeur": "Seuil",
+      "president_jury": "Jean Rouaud"
+    },
+    {
+      "annee": 2001,
+      "laureat": "Laurent Mauvignier",
+      "ouvrage": "Apprendre à finir",
+      "editeur": "Minuit",
+      "president_jury": "Marie Darrieussecq"
+    },
+    {
+      "annee": 2002,
+      "laureat": "Christian Gailly",
+      "ouvrage": "Un soir au club",
+      "editeur": "Minuit",
+      "president_jury": "Philippe Djian"
+    },
+    {
+      "annee": 2003,
+      "laureat": "Pierre Péju",
+      "ouvrage": "La Petite Chartreuse",
+      "editeur": "Gallimard",
+      "president_jury": "Emmanuel Carrère"
+    },
+    {
+      "annee": 2004,
+      "laureat": "Patrick Lapeyre",
+      "ouvrage": "L'Homme-sœur",
+      "editeur": "P.O.L",
+      "president_jury": "Nancy Huston"
+    },
+    {
+      "annee": 2005,
+      "laureat": "Joël Egloff",
+      "ouvrage": "L'Étourdissement",
+      "editeur": "Buchet-Chastel",
+      "president_jury": "Olivier Rolin"
+    },
+    {
+      "annee": 2006,
+      "laureat": "Jean-Baptiste Harang",
+      "ouvrage": "La Chambre de la Stella",
+      "editeur": "Grasset",
+      "president_jury": "Jean Echenoz"
+    },
+    {
+      "annee": 2007,
+      "laureat": "François Vallejo",
+      "ouvrage": "Ouest",
+      "editeur": "Viviane Hamy",
+      "president_jury": "Camille Laurens"
+    },
+    {
+      "annee": 2008,
+      "laureat": "Henry Bauchau",
+      "ouvrage": "Le Boulevard périphérique",
+      "editeur": "Actes Sud",
+      "president_jury": "Alberto Manguel"
+    },
+    {
+      "annee": 2009,
+      "laureat": "Mathias Enard",
+      "ouvrage": "Zone",
+      "editeur": "Actes Sud",
+      "president_jury": "Marc Dugain"
+    },
+    {
+      "annee": 2010,
+      "laureat": "Cloé Korman",
+      "ouvrage": "Les Hommes-couleurs",
+      "editeur": "Seuil",
+      "president_jury": "Catherine Clément"
+    },
+    {
+      "annee": 2011,
+      "laureat": "Olivia Rosenthal",
+      "ouvrage": "Que font les rennes après Noël?",
+      "editeur": "Verticales",
+      "president_jury": "Amin Maalouf"
+    },
+    {
+      "annee": 2012,
+      "laureat": "Nathalie Léger",
+      "ouvrage": "Supplément à la vie de Barbara Loden",
+      "editeur": "P.O.L.",
+      "president_jury": "Amélie Nothomb"
+    },
+    {
+      "annee": 2013,
+      "laureat": "Alice Zeniter",
+      "ouvrage": "Sombre dimanche",
+      "editeur": "Albin Michel",
+      "president_jury": "Geneviève Brisac"
+    },
+    {
+      "annee": 2014,
+      "laureat": "Céline Minard",
+      "ouvrage": "Faillir être flingué",
+      "editeur": "Rivages",
+      "president_jury": "Alain Mabanckou"
+    },
+    {
+      "annee": 2015,
+      "laureat": "Valérie Zenatti",
+      "ouvrage": "Jacob, Jacob",
+      "editeur": "L'Olivier",
+      "president_jury": "Jean-Christophe Rufin"
+    },
+    {
+      "annee": 2016,
+      "laureat": "Tristan Garcia",
+      "ouvrage": "7",
+      "editeur": "Gallimard",
+      "president_jury": "Agnès Desarthe"
+    },
+    {
+      "annee": 2017,
+      "laureat": "Jean-Baptiste Del Amo",
+      "ouvrage": "Règne animal",
+      "editeur": "Gallimard",
+      "president_jury": "Élisabeth Badinter"
+    },
+    {
+      "annee": 2018,
+      "laureat": "David Lopez",
+      "ouvrage": "Fief",
+      "editeur": "Seuil",
+      "president_jury": "Leïla Slimani"
+    },
+    {
+      "annee": 2019,
+      "laureat": "Emmanuelle Bayamack-Tam",
+      "ouvrage": "Arcadie",
+      "editeur": "P.O.L",
+      "president_jury": "Riad Sattouf"
+    },
+    {
+      "annee": 2020,
+      "laureat": "Anne Pauly",
+      "ouvrage": "Avant que j'oublie",
+      "editeur": "Verdier",
+      "president_jury": "Philippe Lançon"
+    },
+    {
+      "annee": 2021,
+      "laureat": "Hugo Lindenberg",
+      "ouvrage": "Un jour ce sera vide",
+      "editeur": "Bourgois",
+      "president_jury": "Dany Laferrière"
+    },
+    {
+      "annee": 2022,
+      "laureat": "Antoine Wauters",
+      "ouvrage": "Mahmoud ou la montée des eaux",
+      "editeur": "Verdier",
+      "president_jury": "Delphine de Vigan"
+    },
+    {
+      "annee": 2023,
+      "laureat": "Mathieu Belezi",
+      "ouvrage": "Attaquer la terre et le soleil",
+      "editeur": "Éditions Le Tripode",
+      "president_jury": "David Foenkinos"
+    },
+    {
+      "annee": 2024,
+      "laureat": "Phoebe Hadjimarkos Clarke",
+      "ouvrage": "Aliène",
+      "editeur": "Éditions du Sous-sol",
+      "president_jury": "Isabelle Huppert"
+    },
+    {
+      "annee": 2025,
+      "laureat": "Florence Seyvos",
+      "ouvrage": "Un perdant magnifique",
+      "editeur": "Éditions de l'Olivier",
+      "president_jury": "Marie-Hélène Lafon"
+    },
+    {
+      "annee": 2026,
+      "laureat": "Pauline Peyrade",
+      "ouvrage": "Les Habitantes",
+      "editeur": "Minuit",
+      "president_jury": "Laurent Mauvignier"
+    }
+  ],
+  "meta": {
+    "title": "Prix du Livre Inter – lauréats - Free Download",
+    "description": "Lauréats du prix du Livre Inter (France Inter) depuis 1975 avec l'ouvrage, l'éditeur et la présidence du jury. Contains 52 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prix du Livre Inter – lauréats | ListBase",
+    "seo_description": "Download Prix du Livre Inter – lauréats — 52 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 52 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Prix_du_Livre_Inter"
+    ]
+  }
+}
