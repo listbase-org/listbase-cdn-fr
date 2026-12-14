@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-11T02:19:59.233Z",
-  "total_datasets": 726,
-  "total_records": 1344101,
+  "generated": "2026-12-14T02:24:22.218Z",
+  "total_datasets": 727,
+  "total_records": 1344217,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -387,6 +387,31 @@
         "xlsx": {
           "name": "fr-cathedrales-catholiques_FR.xlsx",
           "size": 12771
+        }
+      }
+    },
+    {
+      "id": "fr-grand-prix-du-roman-academie-francaise",
+      "name": "Grand prix du roman de l'Académie française – lauréats",
+      "category": "culture",
+      "record_count": 116,
+      "columns": [
+        "annee",
+        "auteur",
+        "ouvrage",
+        "editeur"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Grand_prix_du_roman_de_l'Académie_française",
+      "updated": "2026-12",
+      "size": 17861,
+      "files": {
+        "csv": {
+          "name": "fr-grand-prix-du-roman-academie-francaise_FR.csv",
+          "size": 6977
+        },
+        "xlsx": {
+          "name": "fr-grand-prix-du-roman-academie-francaise_FR.xlsx",
+          "size": 12061
         }
       }
     },
