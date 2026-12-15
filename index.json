@@ -1,12 +1,12 @@
 {
   "lang": "fr",
-  "generated": "2026-12-14T02:24:39.219Z",
-  "total_datasets": 729,
-  "total_records": 1344282,
+  "generated": "2026-12-15T02:17:23.281Z",
+  "total_datasets": 730,
+  "total_records": 1344335,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -384,6 +384,31 @@
         "xlsx": {
           "name": "fr-races-porcines_FR.xlsx",
           "size": 7324
+        }
+      }
+    },
+    {
+      "id": "fr-varietes-pommes-de-terre-francaises",
+      "name": "Variétés de pommes de terre obtenues en France",
+      "category": "agriculture",
+      "record_count": 53,
+      "columns": [
+        "variete",
+        "obtenteur",
+        "annee",
+        "origine_genetique"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_variétés_de_pommes_de_terre",
+      "updated": "2026-12",
+      "size": 9439,
+      "files": {
+        "csv": {
+          "name": "fr-varietes-pommes-de-terre-francaises_FR.csv",
+          "size": 2801
+        },
+        "xlsx": {
+          "name": "fr-varietes-pommes-de-terre-francaises_FR.xlsx",
+          "size": 8807
         }
       }
     },
