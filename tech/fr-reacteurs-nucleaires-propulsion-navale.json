@@ -1,0 +1,241 @@
+{
+  "id": "fr-reacteurs-nucleaires-propulsion-navale",
+  "name": "Réacteurs nucléaires de propulsion navale français",
+  "title": "Réacteurs nucléaires de propulsion navale français",
+  "description": "Sous-marins nucléaires et porte-avions de la Marine nationale avec leur réacteur à eau pressurisée (K15, K48…), puissance thermique, dates de début des travaux, de mise en service et d’arrêt définitif.",
+  "category": "tech",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_réacteurs_nucléaires_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_réacteurs_nucléaires_en_France",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "batiment",
+      "label": "Batiment",
+      "type": "string"
+    },
+    {
+      "key": "reacteur",
+      "label": "Reacteur",
+      "type": "string"
+    },
+    {
+      "key": "puissance_thermique",
+      "label": "Puissance Thermique",
+      "type": "string"
+    },
+    {
+      "key": "debut_travaux",
+      "label": "Debut Travaux",
+      "type": "number"
+    },
+    {
+      "key": "mise_en_service",
+      "label": "Mise En Service",
+      "type": "number"
+    },
+    {
+      "key": "arret_definitif",
+      "label": "Arret Definitif",
+      "type": "number"
+    },
+    {
+      "key": "statut",
+      "label": "Statut",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "batiment": "Améthyste",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1984",
+      "mise_en_service": "1988",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Le Triomphant",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "1989",
+      "mise_en_service": "1997",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Le Téméraire",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "1993",
+      "mise_en_service": "1998",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Le Vigilant",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "1996",
+      "mise_en_service": "2003",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Le Terrible",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "2000",
+      "mise_en_service": "2008",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Charles de Gaulle",
+      "reacteur": "K15 × 2",
+      "puissance_thermique": "150 MW × 2",
+      "debut_travaux": "1986",
+      "mise_en_service": "1994",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Suffren",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "1998",
+      "mise_en_service": "2018",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Duguay-Trouin",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "2009",
+      "mise_en_service": "2022",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Tourville",
+      "reacteur": "K15",
+      "puissance_thermique": "150 MW",
+      "debut_travaux": "2011",
+      "mise_en_service": "2024",
+      "arret_definitif": "",
+      "statut": "en service"
+    },
+    {
+      "batiment": "Le Redoutable",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1964",
+      "mise_en_service": "1967",
+      "arret_definitif": "1991",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Le Terrible",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1967",
+      "mise_en_service": "1969",
+      "arret_definitif": "1996",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Le Foudroyant",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1969",
+      "mise_en_service": "1974",
+      "arret_definitif": "1998",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "L'Indomptable",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1971",
+      "mise_en_service": "1974",
+      "arret_definitif": "2005",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Le Tonnant",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1974",
+      "mise_en_service": "1980",
+      "arret_definitif": "1999",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "L'Inflexible",
+      "reacteur": "",
+      "puissance_thermique": "110 MW",
+      "debut_travaux": "1980",
+      "mise_en_service": "1982",
+      "arret_definitif": "2008",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Rubis",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1976",
+      "mise_en_service": "1983",
+      "arret_definitif": "2022",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Saphir",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1979",
+      "mise_en_service": "1981",
+      "arret_definitif": "2019",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Casabianca",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1981",
+      "mise_en_service": "1984",
+      "arret_definitif": "2023",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Émeraude",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1983",
+      "mise_en_service": "1986",
+      "arret_definitif": "2024",
+      "statut": "arrêté"
+    },
+    {
+      "batiment": "Perle",
+      "reacteur": "K48",
+      "puissance_thermique": "48 MW",
+      "debut_travaux": "1987",
+      "mise_en_service": "1990",
+      "arret_definitif": "2026",
+      "statut": "arrêté"
+    }
+  ],
+  "meta": {
+    "title": "Réacteurs nucléaires de propulsion navale français - Free Download",
+    "description": "Sous-marins nucléaires et porte-avions de la Marine nationale avec leur réacteur à eau pressurisée (K15, K48…), puissance thermique, dates de début des travaux, de mise en service et d’arrêt définitif. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Réacteurs nucléaires de propulsion navale français | ListBase",
+    "seo_description": "Download Réacteurs nucléaires de propulsion navale français — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_réacteurs_nucléaires_en_France"
+    ]
+  }
+}

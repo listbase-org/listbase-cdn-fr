@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-15T02:17:23.281Z",
-  "total_datasets": 730,
-  "total_records": 1344335,
+  "generated": "2026-12-15T02:24:32.821Z",
+  "total_datasets": 731,
+  "total_records": 1344355,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -21301,6 +21301,34 @@
         "xlsx": {
           "name": "fr-prefixes-telephonie-mobile_FR.xlsx",
           "size": 21111
+        }
+      }
+    },
+    {
+      "id": "fr-reacteurs-nucleaires-propulsion-navale",
+      "name": "Réacteurs nucléaires de propulsion navale français",
+      "category": "tech",
+      "record_count": 20,
+      "columns": [
+        "batiment",
+        "reacteur",
+        "puissance_thermique",
+        "debut_travaux",
+        "mise_en_service",
+        "arret_definitif",
+        "statut"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_réacteurs_nucléaires_en_France",
+      "updated": "2026-12",
+      "size": 6879,
+      "files": {
+        "csv": {
+          "name": "fr-reacteurs-nucleaires-propulsion-navale_FR.csv",
+          "size": 1287
+        },
+        "xlsx": {
+          "name": "fr-reacteurs-nucleaires-propulsion-navale_FR.xlsx",
+          "size": 7770
         }
       }
     },
