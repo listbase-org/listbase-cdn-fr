@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-16T02:15:34.826Z",
-  "total_datasets": 732,
-  "total_records": 1344578,
+  "generated": "2026-12-16T02:18:58.057Z",
+  "total_datasets": 733,
+  "total_records": 1344653,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 369
+      "dataset_count": 370
     },
     {
       "id": "health",
@@ -11783,6 +11783,31 @@
         "xlsx": {
           "name": "fr-pithiviers-arrondissement-communes_FR.xlsx",
           "size": 12431
+        }
+      }
+    },
+    {
+      "id": "fr-plus-grandes-iles-de-france",
+      "name": "Plus grandes îles de France",
+      "category": "geography",
+      "record_count": 75,
+      "columns": [
+        "rang",
+        "nom",
+        "zone",
+        "superficie_km2"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_îles_de_France",
+      "updated": "2026-12",
+      "size": 10526,
+      "files": {
+        "csv": {
+          "name": "fr-plus-grandes-iles-de-france_FR.csv",
+          "size": 3219
+        },
+        "xlsx": {
+          "name": "fr-plus-grandes-iles-de-france_FR.xlsx",
+          "size": 8916
         }
       }
     },
