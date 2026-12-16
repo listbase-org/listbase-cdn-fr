@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-15T02:24:32.821Z",
-  "total_datasets": 731,
-  "total_records": 1344355,
+  "generated": "2026-12-16T02:15:34.826Z",
+  "total_datasets": 732,
+  "total_records": 1344578,
   "categories": [
     {
       "id": "agriculture",
@@ -38,7 +38,7 @@
     },
     {
       "id": "geography",
-      "dataset_count": 368
+      "dataset_count": 369
     },
     {
       "id": "health",
@@ -7485,6 +7485,31 @@
         "xlsx": {
           "name": "fr-figeac-arrondissement-communes_FR.xlsx",
           "size": 14951
+        }
+      }
+    },
+    {
+      "id": "fr-fleuves-de-france",
+      "name": "Fleuves de France",
+      "category": "geography",
+      "record_count": 223,
+      "columns": [
+        "fleuve",
+        "embouchure",
+        "longueur_totale_km",
+        "longueur_en_france_km"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_fleuves_de_France",
+      "updated": "2026-12",
+      "size": 33860,
+      "files": {
+        "csv": {
+          "name": "fr-fleuves-de-france_FR.csv",
+          "size": 8480
+        },
+        "xlsx": {
+          "name": "fr-fleuves-de-france_FR.xlsx",
+          "size": 12604
         }
       }
     },

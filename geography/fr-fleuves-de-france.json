@@ -1,0 +1,1384 @@
+{
+  "id": "fr-fleuves-de-france",
+  "name": "Fleuves de France",
+  "title": "Fleuves de France",
+  "description": "Liste des fleuves de France métropolitaine avec leur embouchure, leur longueur totale et leur longueur en France (km), d’après Wikipédia.",
+  "category": "geography",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_fleuves_de_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_fleuves_de_France",
+  "updated": "2026-12",
+  "record_count": 223,
+  "columns": [
+    {
+      "key": "fleuve",
+      "label": "Fleuve",
+      "type": "string"
+    },
+    {
+      "key": "embouchure",
+      "label": "Embouchure",
+      "type": "string"
+    },
+    {
+      "key": "longueur_totale_km",
+      "label": "Longueur Totale Km",
+      "type": "number"
+    },
+    {
+      "key": "longueur_en_france_km",
+      "label": "Longueur En France Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "fleuve": "Aa",
+      "embouchure": "Mer du Nord",
+      "longueur_totale_km": 89,
+      "longueur_en_france_km": 89
+    },
+    {
+      "fleuve": "Abatesco",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Aber-Benoît",
+      "embouchure": "Manche",
+      "longueur_totale_km": 31,
+      "longueur_en_france_km": 31
+    },
+    {
+      "fleuve": "Aber-Ildut",
+      "embouchure": "Mer d'Iroise",
+      "longueur_totale_km": 24,
+      "longueur_en_france_km": 24
+    },
+    {
+      "fleuve": "Aber-Wrac'h",
+      "embouchure": "Manche",
+      "longueur_totale_km": 33,
+      "longueur_en_france_km": 33
+    },
+    {
+      "fleuve": "Acqua Tignese",
+      "embouchure": "Mer de Ligurie",
+      "longueur_totale_km": 8.7,
+      "longueur_en_france_km": 8.7
+    },
+    {
+      "fleuve": "Adour",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 308,
+      "longueur_en_france_km": 308
+    },
+    {
+      "fleuve": "Agay",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Agly",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 80,
+      "longueur_en_france_km": 80
+    },
+    {
+      "fleuve": "Alesani",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Aliso",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 21,
+      "longueur_en_france_km": 21
+    },
+    {
+      "fleuve": "Alistro",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 12,
+      "longueur_en_france_km": 12
+    },
+    {
+      "fleuve": "Arc",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 83,
+      "longueur_en_france_km": 83
+    },
+    {
+      "fleuve": "Argens",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 116,
+      "longueur_en_france_km": 116
+    },
+    {
+      "fleuve": "Riou de l'Argentière",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 15,
+      "longueur_en_france_km": 15
+    },
+    {
+      "fleuve": "Arguenon",
+      "embouchure": "Manche",
+      "longueur_totale_km": 53,
+      "longueur_en_france_km": 53
+    },
+    {
+      "fleuve": "Arques",
+      "embouchure": "Manche",
+      "longueur_totale_km": 6,
+      "longueur_en_france_km": 6
+    },
+    {
+      "fleuve": "Aude",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 224,
+      "longueur_en_france_km": 224
+    },
+    {
+      "fleuve": "Aulne",
+      "embouchure": "Mer d'Iroise",
+      "longueur_totale_km": 144,
+      "longueur_en_france_km": 144
+    },
+    {
+      "fleuve": "Rivière d'Auray (loc'h)",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 56,
+      "longueur_en_france_km": 56
+    },
+    {
+      "fleuve": "Authie",
+      "embouchure": "Manche",
+      "longueur_totale_km": 108,
+      "longueur_en_france_km": 108
+    },
+    {
+      "fleuve": "Auzance",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 38,
+      "longueur_en_france_km": 38
+    },
+    {
+      "fleuve": "Aven",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 39,
+      "longueur_en_france_km": 39
+    },
+    {
+      "fleuve": "Ay",
+      "embouchure": "Manche",
+      "longueur_totale_km": 33,
+      "longueur_en_france_km": 33
+    },
+    {
+      "fleuve": "Baillaury",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 8.5,
+      "longueur_en_france_km": 8.5
+    },
+    {
+      "fleuve": "Banche",
+      "embouchure": "Manche",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Baraci",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Batailler",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Bélon",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 26,
+      "longueur_en_france_km": 26
+    },
+    {
+      "fleuve": "Bevinco",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 28,
+      "longueur_en_france_km": 28
+    },
+    {
+      "fleuve": "Bidassoa",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 66,
+      "longueur_en_france_km": 28
+    },
+    {
+      "fleuve": "Blavet",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 149,
+      "longueur_en_france_km": 149
+    },
+    {
+      "fleuve": "Boivre",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Borrigo",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 8.4,
+      "longueur_en_france_km": 8.4
+    },
+    {
+      "fleuve": "Boscq",
+      "embouchure": "Manche",
+      "longueur_totale_km": 18,
+      "longueur_en_france_km": 18
+    },
+    {
+      "fleuve": "Boudigau",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 26,
+      "longueur_en_france_km": 26
+    },
+    {
+      "fleuve": "Brague",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 21,
+      "longueur_en_france_km": 21
+    },
+    {
+      "fleuve": "Bravona",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 37,
+      "longueur_en_france_km": 37
+    },
+    {
+      "fleuve": "Bresle",
+      "embouchure": "Manche",
+      "longueur_totale_km": 68,
+      "longueur_en_france_km": 68
+    },
+    {
+      "fleuve": "Buccatoggio",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 9.9,
+      "longueur_en_france_km": 9.9
+    },
+    {
+      "fleuve": "Buggiu",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 10,
+      "longueur_en_france_km": 10
+    },
+    {
+      "fleuve": "Butturacci",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 12,
+      "longueur_en_france_km": 12
+    },
+    {
+      "fleuve": "Cagne",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 28,
+      "longueur_en_france_km": 28
+    },
+    {
+      "fleuve": "Canche",
+      "embouchure": "Manche",
+      "longueur_totale_km": 100,
+      "longueur_en_france_km": 100
+    },
+    {
+      "fleuve": "Canella",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Careï",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 10,
+      "longueur_en_france_km": 10
+    },
+    {
+      "fleuve": "Cavo",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Charente",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 381,
+      "longueur_en_france_km": 381
+    },
+    {
+      "fleuve": "Chiola",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 12,
+      "longueur_en_france_km": 12
+    },
+    {
+      "fleuve": "Chiosura",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 12,
+      "longueur_en_france_km": 12
+    },
+    {
+      "fleuve": "Chiuni",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Couesnon",
+      "embouchure": "Manche",
+      "longueur_totale_km": 97,
+      "longueur_en_france_km": 97
+    },
+    {
+      "fleuve": "Courant d'Huchet",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 5,
+      "longueur_en_france_km": 5
+    },
+    {
+      "fleuve": "Courant de Contis",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 31,
+      "longueur_en_france_km": 31
+    },
+    {
+      "fleuve": "Courant de Mimizan",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 7,
+      "longueur_en_france_km": 7
+    },
+    {
+      "fleuve": "Courant de Soustons",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 7,
+      "longueur_en_france_km": 7
+    },
+    {
+      "fleuve": "Curé",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 45,
+      "longueur_en_france_km": 45
+    },
+    {
+      "fleuve": "Dardo",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 6.9,
+      "longueur_en_france_km": 6.9
+    },
+    {
+      "fleuve": "Diélette",
+      "embouchure": "Manche",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Dives",
+      "embouchure": "Manche",
+      "longueur_totale_km": 105,
+      "longueur_en_france_km": 105
+    },
+    {
+      "fleuve": "Divette",
+      "embouchure": "Manche",
+      "longueur_totale_km": 28,
+      "longueur_en_france_km": 28
+    },
+    {
+      "fleuve": "Dordogne",
+      "embouchure": "Océan Atlantique (estuaire de la Gironde)",
+      "longueur_totale_km": 483,
+      "longueur_en_france_km": 483
+    },
+    {
+      "fleuve": "Dourduff",
+      "embouchure": "Manche",
+      "longueur_totale_km": 21,
+      "longueur_en_france_km": 21
+    },
+    {
+      "fleuve": "Douron",
+      "embouchure": "Manche",
+      "longueur_totale_km": 28,
+      "longueur_en_france_km": 28
+    },
+    {
+      "fleuve": "Douve",
+      "embouchure": "Manche",
+      "longueur_totale_km": 79,
+      "longueur_en_france_km": 79
+    },
+    {
+      "fleuve": "Drochon",
+      "embouchure": "Manche",
+      "longueur_totale_km": 5.4,
+      "longueur_en_france_km": 5.4
+    },
+    {
+      "fleuve": "Drouet",
+      "embouchure": "Manche",
+      "longueur_totale_km": 7,
+      "longueur_en_france_km": 7
+    },
+    {
+      "fleuve": "Dun",
+      "embouchure": "Manche",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Durdent",
+      "embouchure": "Manche",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Ellé",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 60,
+      "longueur_en_france_km": 60
+    },
+    {
+      "fleuve": "Élorn",
+      "embouchure": "Mer d'Iroise",
+      "longueur_totale_km": 56,
+      "longueur_en_france_km": 56
+    },
+    {
+      "fleuve": "Escaut",
+      "embouchure": "Mer du Nord",
+      "longueur_totale_km": 355,
+      "longueur_en_france_km": 98
+    },
+    {
+      "fleuve": "Rivière d'Étel",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 35,
+      "longueur_en_france_km": 35
+    },
+    {
+      "fleuve": "Eygoutier",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 15,
+      "longueur_en_france_km": 15
+    },
+    {
+      "fleuve": "Eyre (ou Leyre)",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 116,
+      "longueur_en_france_km": 116
+    },
+    {
+      "fleuve": "Falleron",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 52,
+      "longueur_en_france_km": 52
+    },
+    {
+      "fleuve": "Fango",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 23,
+      "longueur_en_france_km": 23
+    },
+    {
+      "fleuve": "Figarella",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 24,
+      "longueur_en_france_km": 24
+    },
+    {
+      "fleuve": "Fium'Albino",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 7.7,
+      "longueur_en_france_km": 7.7
+    },
+    {
+      "fleuve": "Fium'Alto",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 31,
+      "longueur_en_france_km": 31
+    },
+    {
+      "fleuve": "Fiume Santu",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 9.9,
+      "longueur_en_france_km": 9.9
+    },
+    {
+      "fleuve": "Fiumorbo",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 46,
+      "longueur_en_france_km": 46
+    },
+    {
+      "fleuve": "Flèche",
+      "embouchure": "Manche",
+      "longueur_totale_km": 23,
+      "longueur_en_france_km": 23
+    },
+    {
+      "fleuve": "Flora",
+      "embouchure": "Manche",
+      "longueur_totale_km": 10,
+      "longueur_en_france_km": 10
+    },
+    {
+      "fleuve": "Fossan",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 5.3,
+      "longueur_en_france_km": 5.3
+    },
+    {
+      "fleuve": "Francolu",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Frémur (est)",
+      "embouchure": "Manche",
+      "longueur_totale_km": 21,
+      "longueur_en_france_km": 21
+    },
+    {
+      "fleuve": "Frémur (ouest)",
+      "embouchure": "Manche",
+      "longueur_totale_km": 19,
+      "longueur_en_france_km": 19
+    },
+    {
+      "fleuve": "Gapeau",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 47,
+      "longueur_en_france_km": 47
+    },
+    {
+      "fleuve": "Garonne",
+      "embouchure": "Océan Atlantique (estuaire de la Gironde)",
+      "longueur_totale_km": 647,
+      "longueur_en_france_km": 523
+    },
+    {
+      "fleuve": "Giscle",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 27,
+      "longueur_en_france_km": 27
+    },
+    {
+      "fleuve": "Golo",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 90,
+      "longueur_en_france_km": 90
+    },
+    {
+      "fleuve": "Gorbio",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 8.5,
+      "longueur_en_france_km": 8.5
+    },
+    {
+      "fleuve": "Gouessant",
+      "embouchure": "Manche",
+      "longueur_totale_km": 41,
+      "longueur_en_france_km": 41
+    },
+    {
+      "fleuve": "Gouët",
+      "embouchure": "Manche",
+      "longueur_totale_km": 47,
+      "longueur_en_france_km": 47
+    },
+    {
+      "fleuve": "Goyen",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 32,
+      "longueur_en_france_km": 32
+    },
+    {
+      "fleuve": "Grand Vallat",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Grande Frayère",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 6.9,
+      "longueur_en_france_km": 6.9
+    },
+    {
+      "fleuve": "Guillec",
+      "embouchure": "Manche",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Guyoult",
+      "embouchure": "Manche",
+      "longueur_totale_km": 33,
+      "longueur_en_france_km": 33
+    },
+    {
+      "fleuve": "Hérault",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 148,
+      "longueur_en_france_km": 148
+    },
+    {
+      "fleuve": "Horn",
+      "embouchure": "Manche",
+      "longueur_totale_km": 30,
+      "longueur_en_france_km": 30
+    },
+    {
+      "fleuve": "Huveaune",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 48,
+      "longueur_en_france_km": 48
+    },
+    {
+      "fleuve": "Ic",
+      "embouchure": "Manche",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Isole",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 48,
+      "longueur_en_france_km": 48
+    },
+    {
+      "fleuve": "Jaudy",
+      "embouchure": "Manche",
+      "longueur_totale_km": 48,
+      "longueur_en_france_km": 48
+    },
+    {
+      "fleuve": "Kerallé",
+      "embouchure": "Manche",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Kerdu",
+      "embouchure": "Manche",
+      "longueur_totale_km": 7.1,
+      "longueur_en_france_km": 7.1
+    },
+    {
+      "fleuve": "Kergolo",
+      "embouchure": "Manche",
+      "longueur_totale_km": 4,
+      "longueur_en_france_km": 4
+    },
+    {
+      "fleuve": "Lagunienu",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 7.3,
+      "longueur_en_france_km": 7.3
+    },
+    {
+      "fleuve": "Laïta",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Las",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 12,
+      "longueur_en_france_km": 12
+    },
+    {
+      "fleuve": "Lava",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Lay",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 119,
+      "longueur_en_france_km": 119
+    },
+    {
+      "fleuve": "Léguer",
+      "embouchure": "Manche",
+      "longueur_totale_km": 60,
+      "longueur_en_france_km": 60
+    },
+    {
+      "fleuve": "Lerre",
+      "embouchure": "Manche",
+      "longueur_totale_km": 18,
+      "longueur_en_france_km": 18
+    },
+    {
+      "fleuve": "Lez",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 30,
+      "longueur_en_france_km": 30
+    },
+    {
+      "fleuve": "Liamone",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 41,
+      "longueur_en_france_km": 41
+    },
+    {
+      "fleuve": "Liane",
+      "embouchure": "Manche",
+      "longueur_totale_km": 37,
+      "longueur_en_france_km": 37
+    },
+    {
+      "fleuve": "Libron",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 44,
+      "longueur_en_france_km": 44
+    },
+    {
+      "fleuve": "Liscia",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Liscu",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Loire",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 1006,
+      "longueur_en_france_km": 1006
+    },
+    {
+      "fleuve": "Loup",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 49,
+      "longueur_en_france_km": 49
+    },
+    {
+      "fleuve": "Luri",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Magnan",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Maravenne",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Marle (ruisseau de Rohan)",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 15,
+      "longueur_en_france_km": 15
+    },
+    {
+      "fleuve": "Massane",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Maye",
+      "embouchure": "Manche",
+      "longueur_totale_km": 38,
+      "longueur_en_france_km": 38
+    },
+    {
+      "fleuve": "Rivière de Merrien",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 7,
+      "longueur_en_france_km": 7
+    },
+    {
+      "fleuve": "Meuse",
+      "embouchure": "Mer du Nord",
+      "longueur_totale_km": 950,
+      "longueur_en_france_km": 486
+    },
+    {
+      "fleuve": "Minaouët",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 10,
+      "longueur_en_france_km": 10
+    },
+    {
+      "fleuve": "Rivière de Morlaix",
+      "embouchure": "Manche",
+      "longueur_totale_km": 24,
+      "longueur_en_france_km": 24
+    },
+    {
+      "fleuve": "Moros",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Nivelle",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 45,
+      "longueur_en_france_km": 41
+    },
+    {
+      "fleuve": "Rivière de Noyalo",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 21,
+      "longueur_en_france_km": 21
+    },
+    {
+      "fleuve": "Odet",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 62,
+      "longueur_en_france_km": 62
+    },
+    {
+      "fleuve": "Olmeta",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 7.3,
+      "longueur_en_france_km": 7.3
+    },
+    {
+      "fleuve": "Orb",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 136,
+      "longueur_en_france_km": 136
+    },
+    {
+      "fleuve": "Orne",
+      "embouchure": "Manche",
+      "longueur_totale_km": 170,
+      "longueur_en_france_km": 170
+    },
+    {
+      "fleuve": "Ortolo",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 32,
+      "longueur_en_france_km": 32
+    },
+    {
+      "fleuve": "Oso",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 23,
+      "longueur_en_france_km": 23
+    },
+    {
+      "fleuve": "Ostriconi",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 23,
+      "longueur_en_france_km": 23
+    },
+    {
+      "fleuve": "Paillon",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 36,
+      "longueur_en_france_km": 36
+    },
+    {
+      "fleuve": "Pellegrin",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 5.5,
+      "longueur_en_france_km": 5.5
+    },
+    {
+      "fleuve": "Rivière de Penerf",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Penfeld",
+      "embouchure": "Rade de Brest",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Penzé",
+      "embouchure": "Manche",
+      "longueur_totale_km": 40,
+      "longueur_en_france_km": 40
+    },
+    {
+      "fleuve": "Pietracorbara",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 9.5,
+      "longueur_en_france_km": 9.5
+    },
+    {
+      "fleuve": "Poggiolo",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 6.9,
+      "longueur_en_france_km": 6.9
+    },
+    {
+      "fleuve": "Rivière de Pont-l'Abbé",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Porto",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 24,
+      "longueur_en_france_km": 24
+    },
+    {
+      "fleuve": "Porz Donan",
+      "embouchure": "Manche",
+      "longueur_totale_km": 3,
+      "longueur_en_france_km": 3
+    },
+    {
+      "fleuve": "Préconil",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 14,
+      "longueur_en_france_km": 14
+    },
+    {
+      "fleuve": "Prunelli",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 44,
+      "longueur_en_france_km": 44
+    },
+    {
+      "fleuve": "Quillimadec",
+      "embouchure": "Manche",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Quinic",
+      "embouchure": "Manche",
+      "longueur_totale_km": 8,
+      "longueur_en_france_km": 8
+    },
+    {
+      "fleuve": "Rance",
+      "embouchure": "Manche",
+      "longueur_totale_km": 104,
+      "longueur_en_france_km": 104
+    },
+    {
+      "fleuve": "Rat",
+      "embouchure": "Manche",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Ravaner",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Regino",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 19,
+      "longueur_en_france_km": 19
+    },
+    {
+      "fleuve": "Reppe",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 18,
+      "longueur_en_france_km": 18
+    },
+    {
+      "fleuve": "Rhin",
+      "embouchure": "Mer du Nord",
+      "longueur_totale_km": 1233,
+      "longueur_en_france_km": 188
+    },
+    {
+      "fleuve": "Rhône",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 812,
+      "longueur_en_france_km": 545
+    },
+    {
+      "fleuve": "Riberette",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 20,
+      "longueur_en_france_km": 20
+    },
+    {
+      "fleuve": "Rizzanese",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 44,
+      "longueur_en_france_km": 44
+    },
+    {
+      "fleuve": "Roscoat",
+      "embouchure": "Manche",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Roubaud",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 8.3,
+      "longueur_en_france_km": 8.3
+    },
+    {
+      "fleuve": "Roya",
+      "embouchure": "Mer Méditerranée (Embouchure en Italie)",
+      "longueur_totale_km": 60,
+      "longueur_en_france_km": 40
+    },
+    {
+      "fleuve": "Saâne",
+      "embouchure": "Manche",
+      "longueur_totale_km": 41,
+      "longueur_en_france_km": 41
+    },
+    {
+      "fleuve": "Sagone",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Saigue",
+      "embouchure": "Manche",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Rivière Saint-Éloi",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 37,
+      "longueur_en_france_km": 37
+    },
+    {
+      "fleuve": "Saint-Laurent",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Saire",
+      "embouchure": "Manche",
+      "longueur_totale_km": 30,
+      "longueur_en_france_km": 30
+    },
+    {
+      "fleuve": "Scie",
+      "embouchure": "Manche",
+      "longueur_totale_km": 37,
+      "longueur_en_france_km": 37
+    },
+    {
+      "fleuve": "Scorff",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 79,
+      "longueur_en_france_km": 79
+    },
+    {
+      "fleuve": "Seccu",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Sée",
+      "embouchure": "Manche",
+      "longueur_totale_km": 78,
+      "longueur_en_france_km": 78
+    },
+    {
+      "fleuve": "Seine",
+      "embouchure": "Manche",
+      "longueur_totale_km": 775,
+      "longueur_en_france_km": 775
+    },
+    {
+      "fleuve": "Sélune",
+      "embouchure": "Manche",
+      "longueur_totale_km": 91,
+      "longueur_en_france_km": 91
+    },
+    {
+      "fleuve": "Seudre",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 68,
+      "longueur_en_france_km": 68
+    },
+    {
+      "fleuve": "Seulles",
+      "embouchure": "Manche",
+      "longueur_totale_km": 72,
+      "longueur_en_france_km": 72
+    },
+    {
+      "fleuve": "Sèvre Niortaise",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 158,
+      "longueur_en_france_km": 158
+    },
+    {
+      "fleuve": "Siagne",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 44,
+      "longueur_en_france_km": 44
+    },
+    {
+      "fleuve": "Sienne",
+      "embouchure": "Manche",
+      "longueur_totale_km": 93,
+      "longueur_en_france_km": 93
+    },
+    {
+      "fleuve": "Sinope",
+      "embouchure": "Manche",
+      "longueur_totale_km": 18,
+      "longueur_en_france_km": 18
+    },
+    {
+      "fleuve": "Sisco",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 6.5,
+      "longueur_en_france_km": 6.5
+    },
+    {
+      "fleuve": "Slack",
+      "embouchure": "Manche",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Solenzara",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Somme",
+      "embouchure": "Manche",
+      "longueur_totale_km": 245,
+      "longueur_en_france_km": 245
+    },
+    {
+      "fleuve": "Stabiacciu",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 17,
+      "longueur_en_france_km": 17
+    },
+    {
+      "fleuve": "Taravo",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 66,
+      "longueur_en_france_km": 66
+    },
+    {
+      "fleuve": "Tavignano",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 89,
+      "longueur_en_france_km": 89
+    },
+    {
+      "fleuve": "Tech",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 84,
+      "longueur_en_france_km": 84
+    },
+    {
+      "fleuve": "Ter",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 10,
+      "longueur_en_france_km": 10
+    },
+    {
+      "fleuve": "Têt",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 115,
+      "longueur_en_france_km": 115
+    },
+    {
+      "fleuve": "Thar",
+      "embouchure": "Manche",
+      "longueur_totale_km": 25,
+      "longueur_en_france_km": 25
+    },
+    {
+      "fleuve": "Touloubre",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 59,
+      "longueur_en_france_km": 59
+    },
+    {
+      "fleuve": "Touques",
+      "embouchure": "Manche",
+      "longueur_totale_km": 108,
+      "longueur_en_france_km": 108
+    },
+    {
+      "fleuve": "Travo",
+      "embouchure": "Mer Tyrrhénienne",
+      "longueur_totale_km": 33,
+      "longueur_en_france_km": 33
+    },
+    {
+      "fleuve": "Trieux",
+      "embouchure": "Manche",
+      "longueur_totale_km": 72,
+      "longueur_en_france_km": 72
+    },
+    {
+      "fleuve": "U Guadu Grande",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 9.5,
+      "longueur_en_france_km": 9.5
+    },
+    {
+      "fleuve": "Uhabia",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 15,
+      "longueur_en_france_km": 15
+    },
+    {
+      "fleuve": "Untxin",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 11,
+      "longueur_en_france_km": 11
+    },
+    {
+      "fleuve": "Valmont",
+      "embouchure": "Manche",
+      "longueur_totale_km": 14,
+      "longueur_en_france_km": 14
+    },
+    {
+      "fleuve": "Vanlée",
+      "embouchure": "Manche",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Var",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 114,
+      "longueur_en_france_km": 114
+    },
+    {
+      "fleuve": "Ventilegne",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 9.3,
+      "longueur_en_france_km": 9.3
+    },
+    {
+      "fleuve": "Véret",
+      "embouchure": "Manche",
+      "longueur_totale_km": 13,
+      "longueur_en_france_km": 13
+    },
+    {
+      "fleuve": "Veules",
+      "embouchure": "Manche",
+      "longueur_totale_km": 1.15,
+      "longueur_en_france_km": 1.15
+    },
+    {
+      "fleuve": "Vidourle",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 95,
+      "longueur_en_france_km": 95
+    },
+    {
+      "fleuve": "Vie",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 62,
+      "longueur_en_france_km": 62
+    },
+    {
+      "fleuve": "Vilaine",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 218,
+      "longueur_en_france_km": 218
+    },
+    {
+      "fleuve": "Vincin",
+      "embouchure": "Océan Atlantique",
+      "longueur_totale_km": 16,
+      "longueur_en_france_km": 16
+    },
+    {
+      "fleuve": "Vire",
+      "embouchure": "Manche",
+      "longueur_totale_km": 128,
+      "longueur_en_france_km": 128
+    },
+    {
+      "fleuve": "Vistre",
+      "embouchure": "Mer Méditerranée",
+      "longueur_totale_km": 49,
+      "longueur_en_france_km": 49
+    },
+    {
+      "fleuve": "Warrenne",
+      "embouchure": "Manche",
+      "longueur_totale_km": 3.4,
+      "longueur_en_france_km": 3.4
+    },
+    {
+      "fleuve": "Wimereux",
+      "embouchure": "Manche",
+      "longueur_totale_km": 22,
+      "longueur_en_france_km": 22
+    },
+    {
+      "fleuve": "Yar",
+      "embouchure": "Manche",
+      "longueur_totale_km": 20,
+      "longueur_en_france_km": 20
+    },
+    {
+      "fleuve": "Yères",
+      "embouchure": "Manche",
+      "longueur_totale_km": 40,
+      "longueur_en_france_km": 40
+    },
+    {
+      "fleuve": "Yser",
+      "embouchure": "Mer du Nord",
+      "longueur_totale_km": 78,
+      "longueur_en_france_km": 28
+    }
+  ],
+  "meta": {
+    "title": "Fleuves de France - Free Download",
+    "description": "Liste des fleuves de France métropolitaine avec leur embouchure, leur longueur totale et leur longueur en France (km), d’après Wikipédia. Contains 223 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fleuves de France | ListBase",
+    "seo_description": "Download Fleuves de France — 223 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 223 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_fleuves_de_France"
+    ]
+  }
+}
