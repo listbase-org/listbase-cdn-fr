@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-17T02:12:57.134Z",
-  "total_datasets": 734,
-  "total_records": 1344694,
+  "generated": "2026-12-17T02:21:21.057Z",
+  "total_datasets": 735,
+  "total_records": 1344812,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -20384,6 +20384,36 @@
         "xlsx": {
           "name": "fr-chutes-meteoriques-en-france_FR.xlsx",
           "size": 11032
+        }
+      }
+    },
+    {
+      "id": "fr-elements-chimiques",
+      "name": "Liste des éléments chimiques",
+      "category": "science",
+      "record_count": 118,
+      "columns": [
+        "numero_atomique",
+        "nom",
+        "symbole",
+        "masse_atomique",
+        "masse_volumique_20c",
+        "point_de_fusion",
+        "point_d_ebullition",
+        "date_de_decouverte",
+        "decouvreurs"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9l%C3%A9ments_chimiques",
+      "updated": "2026-12",
+      "size": 40897,
+      "files": {
+        "csv": {
+          "name": "fr-elements-chimiques_FR.csv",
+          "size": 11799
+        },
+        "xlsx": {
+          "name": "fr-elements-chimiques_FR.xlsx",
+          "size": 15804
         }
       }
     },
