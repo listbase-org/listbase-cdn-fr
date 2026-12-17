@@ -1,0 +1,292 @@
+{
+  "id": "fr-anciennes-unites-de-mesure",
+  "name": "Anciennes unités de mesure françaises (Ancien Régime)",
+  "title": "Anciennes unités de mesure françaises (Ancien Régime)",
+  "description": "Unités de longueur, de surface et de volume utilisées en France avant le système métrique, avec leur correspondance et leur équivalence métrique.",
+  "category": "units",
+  "source": "https://fr.wikipedia.org/wiki/Anciennes_unit%C3%A9s_de_mesure_fran%C3%A7aises",
+  "source_url": "https://fr.wikipedia.org/wiki/Anciennes_unit%C3%A9s_de_mesure_fran%C3%A7aises",
+  "updated": "2026-12",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "unite",
+      "label": "Unite",
+      "type": "string"
+    },
+    {
+      "key": "grandeur",
+      "label": "Grandeur",
+      "type": "string"
+    },
+    {
+      "key": "correspondance",
+      "label": "Correspondance",
+      "type": "string"
+    },
+    {
+      "key": "equivalence_metrique",
+      "label": "Equivalence Metrique",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "unite": "un point",
+      "grandeur": "longueur",
+      "correspondance": "1/12 ligne",
+      "equivalence_metrique": "0,188 mm"
+    },
+    {
+      "unite": "une ligne",
+      "grandeur": "longueur",
+      "correspondance": "12 points",
+      "equivalence_metrique": "2,256 mm"
+    },
+    {
+      "unite": "un pouce",
+      "grandeur": "longueur",
+      "correspondance": "12 lignes",
+      "equivalence_metrique": "2,707 cm"
+    },
+    {
+      "unite": "un pied-du-roi",
+      "grandeur": "longueur",
+      "correspondance": "12 pouces",
+      "equivalence_metrique": "32,484 cm"
+    },
+    {
+      "unite": "une toise",
+      "grandeur": "longueur",
+      "correspondance": "",
+      "equivalence_metrique": "1,949 m"
+    },
+    {
+      "unite": "une perche-du-roi",
+      "grandeur": "longueur",
+      "correspondance": "3 toises",
+      "equivalence_metrique": "5,847 m"
+    },
+    {
+      "unite": "une perche ordinaire",
+      "grandeur": "longueur",
+      "correspondance": "10/9 perches-du-roi",
+      "equivalence_metrique": "6,497 m"
+    },
+    {
+      "unite": "une perche d'arpent",
+      "grandeur": "longueur",
+      "correspondance": "11/9 perches-du-roi",
+      "equivalence_metrique": "7,146 m"
+    },
+    {
+      "unite": "une lieue ancienne",
+      "grandeur": "longueur",
+      "correspondance": "500 perches ordinaires",
+      "equivalence_metrique": "—"
+    },
+    {
+      "unite": "une lieue marine",
+      "grandeur": "longueur",
+      "correspondance": "",
+      "equivalence_metrique": "—"
+    },
+    {
+      "unite": "une lieue de Paris",
+      "grandeur": "longueur",
+      "correspondance": "600 perches ordinaires",
+      "equivalence_metrique": "3,898 km"
+    },
+    {
+      "unite": "une lieue des Postes",
+      "grandeur": "longueur",
+      "correspondance": "660 perches ordinaires",
+      "equivalence_metrique": "4,288 km"
+    },
+    {
+      "unite": "une lieue tarifaire",
+      "grandeur": "longueur",
+      "correspondance": "720 perches ordinaires",
+      "equivalence_metrique": "4,678 km"
+    },
+    {
+      "unite": "un pied carré",
+      "grandeur": "surface",
+      "correspondance": "1 / 484",
+      "equivalence_metrique": "0,105 5 ca"
+    },
+    {
+      "unite": "une toise carrée",
+      "grandeur": "surface",
+      "correspondance": "9 / 121",
+      "equivalence_metrique": "3,798 7 ca"
+    },
+    {
+      "unite": "une perche carrée",
+      "grandeur": "surface",
+      "correspondance": "1",
+      "equivalence_metrique": "0,510 720 a"
+    },
+    {
+      "unite": "une boisselée",
+      "grandeur": "surface",
+      "correspondance": "8,33",
+      "equivalence_metrique": "0,055 ha"
+    },
+    {
+      "unite": "une vergée",
+      "grandeur": "surface",
+      "correspondance": "25",
+      "equivalence_metrique": "0,127 679 96 ha"
+    },
+    {
+      "unite": "un arpent (des eaux et forêts)",
+      "grandeur": "surface",
+      "correspondance": "100",
+      "equivalence_metrique": "0,510 719 83 ha"
+    },
+    {
+      "unite": "un pouce cube",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1 / 48",
+      "equivalence_metrique": "1,983 6 cl"
+    },
+    {
+      "unite": "une roquille",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1 / 32",
+      "equivalence_metrique": "2,975 5 cl"
+    },
+    {
+      "unite": "un posson (ou poisson )",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1 / 8",
+      "equivalence_metrique": "11,901 8 cl"
+    },
+    {
+      "unite": "un demiard",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1 / 4",
+      "equivalence_metrique": "23,803 6 cl"
+    },
+    {
+      "unite": "une chopine (ou setier )",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1 / 2",
+      "equivalence_metrique": "47,607 3 cl"
+    },
+    {
+      "unite": "une pinte",
+      "grandeur": "volume (liquides)",
+      "correspondance": "1",
+      "equivalence_metrique": "0,952 146 l"
+    },
+    {
+      "unite": "une quade (ou quarte)",
+      "grandeur": "volume (liquides)",
+      "correspondance": "2",
+      "equivalence_metrique": "1,904 292 l"
+    },
+    {
+      "unite": "une velte (ou setier )",
+      "grandeur": "volume (liquides)",
+      "correspondance": "8",
+      "equivalence_metrique": "7,617 168 l"
+    },
+    {
+      "unite": "un pied cube",
+      "grandeur": "volume (liquides)",
+      "correspondance": "36",
+      "equivalence_metrique": "34,277 l"
+    },
+    {
+      "unite": "un quartaut",
+      "grandeur": "volume (liquides)",
+      "correspondance": "72",
+      "equivalence_metrique": "68,555 l"
+    },
+    {
+      "unite": "une feuillette",
+      "grandeur": "volume (liquides)",
+      "correspondance": "144",
+      "equivalence_metrique": "137,109 l"
+    },
+    {
+      "unite": "un muid",
+      "grandeur": "volume (liquides)",
+      "correspondance": "288",
+      "equivalence_metrique": "274,218 l"
+    },
+    {
+      "unite": "une pipe",
+      "grandeur": "volume (liquides)",
+      "correspondance": "432",
+      "equivalence_metrique": "411,327 l"
+    },
+    {
+      "unite": "un litron",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "1 / 16",
+      "equivalence_metrique": "79,345 cl"
+    },
+    {
+      "unite": "un quart",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "1 / 4",
+      "equivalence_metrique": "3,174 l"
+    },
+    {
+      "unite": "un boisseau",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "1",
+      "equivalence_metrique": "12,695 l"
+    },
+    {
+      "unite": "un minot",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "3",
+      "equivalence_metrique": "38,086 l"
+    },
+    {
+      "unite": "une mine",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "6",
+      "equivalence_metrique": "76,172 l"
+    },
+    {
+      "unite": "un setier",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "12",
+      "equivalence_metrique": "152,343 l"
+    },
+    {
+      "unite": "un muid",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "144",
+      "equivalence_metrique": "18,281 16 hl"
+    },
+    {
+      "unite": "une toise cube",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "",
+      "equivalence_metrique": "74,038 32 hl"
+    },
+    {
+      "unite": "un pied cube",
+      "grandeur": "volume (matières sèches)",
+      "correspondance": "27 / 10",
+      "equivalence_metrique": "34,277 l"
+    }
+  ],
+  "meta": {
+    "title": "Anciennes unités de mesure françaises (Ancien Régime) - Free Download",
+    "description": "Unités de longueur, de surface et de volume utilisées en France avant le système métrique, avec leur correspondance et leur équivalence métrique. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Anciennes unités de mesure françaises (Ancien Régime) | ListBase",
+    "seo_description": "Download Anciennes unités de mesure françaises (Ancien Régime) — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Anciennes_unit%C3%A9s_de_mesure_fran%C3%A7aises"
+    ]
+  }
+}

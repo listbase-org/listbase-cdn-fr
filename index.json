@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-16T02:18:58.057Z",
-  "total_datasets": 733,
-  "total_records": 1344653,
+  "generated": "2026-12-17T02:12:57.134Z",
+  "total_datasets": 734,
+  "total_records": 1344694,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -22443,6 +22443,31 @@
         "xlsx": {
           "name": "fr-velos-libre-service_FR.xlsx",
           "size": 11444
+        }
+      }
+    },
+    {
+      "id": "fr-anciennes-unites-de-mesure",
+      "name": "Anciennes unités de mesure françaises (Ancien Régime)",
+      "category": "units",
+      "record_count": 41,
+      "columns": [
+        "unite",
+        "grandeur",
+        "correspondance",
+        "equivalence_metrique"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Anciennes_unit%C3%A9s_de_mesure_fran%C3%A7aises",
+      "updated": "2026-12",
+      "size": 8368,
+      "files": {
+        "csv": {
+          "name": "fr-anciennes-unites-de-mesure_FR.csv",
+          "size": 2360
+        },
+        "xlsx": {
+          "name": "fr-anciennes-unites-de-mesure_FR.xlsx",
+          "size": 8285
         }
       }
     },
