@@ -1,0 +1,496 @@
+{
+  "id": "fr-presse-regionale-france",
+  "name": "Presse quotidienne régionale en France",
+  "title": "Presse quotidienne régionale en France",
+  "description": "Liste des principaux titres de la presse écrite régionale française avec leur siège, zone de diffusion, groupe de presse et chiffres de diffusion.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "media_group",
+      "label": "Media Group",
+      "type": "string"
+    },
+    {
+      "key": "circulation_2013",
+      "label": "Circulation 2013",
+      "type": "number"
+    },
+    {
+      "key": "circulation_2018_2019",
+      "label": "Circulation 2018 2019",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Ouest-France",
+      "headquarters": "Rennes ( Chantepie )",
+      "region": "Bretagne , Normandie et Pays de la Loire",
+      "media_group": "SIPA - Ouest-France",
+      "circulation_2013": 733078,
+      "circulation_2018_2019": 640648
+    },
+    {
+      "title": "Le Courrier de l'Ouest",
+      "headquarters": "Angers",
+      "region": "Pays de la Loire et Nouvelle-Aquitaine ( Maine-et-Loire , Deux-Sèvres )",
+      "media_group": "SIPA - Ouest-France",
+      "circulation_2013": 94356,
+      "circulation_2018_2019": 80581
+    },
+    {
+      "title": "Le Maine libre",
+      "headquarters": "Le Mans",
+      "region": "Pays de la Loire ( Sarthe )",
+      "media_group": "SIPA - Ouest-France",
+      "circulation_2013": 43563,
+      "circulation_2018_2019": 36044
+    },
+    {
+      "title": "Presse-Océan",
+      "headquarters": "Nantes",
+      "region": "Pays de la Loire ( Loire-Atlantique )",
+      "media_group": "SIPA - Ouest-France",
+      "circulation_2013": 31780,
+      "circulation_2018_2019": 25470
+    },
+    {
+      "title": "La Presse de la Manche",
+      "headquarters": "Cherbourg",
+      "region": "Normandie ( Manche )",
+      "media_group": "SIPA - Ouest-France",
+      "circulation_2013": 22662,
+      "circulation_2018_2019": 19350
+    },
+    {
+      "title": "Le Dauphiné libéré",
+      "headquarters": "Grenoble",
+      "region": "Auvergne-Rhône-Alpes et Provence-Alpes-Côte d'Azur ( Ain , Ardèche , Drôme , Isère , Savoie , Haute-Savoie , Hautes-Alpes , Vaucluse )",
+      "media_group": "EBRA",
+      "circulation_2013": 216949,
+      "circulation_2018_2019": 185596
+    },
+    {
+      "title": "Vaucluse Matin (propriété du journal Le Dauphiné libéré )",
+      "headquarters": "Avignon",
+      "region": "Provence-Alpes-Côte d'Azur (Vaucluse )",
+      "media_group": "EBRA",
+      "circulation_2013": "",
+      "circulation_2018_2019": ""
+    },
+    {
+      "title": "Le Progrès",
+      "headquarters": "Lyon",
+      "region": "Auvergne-Rhône-Alpes et Bourgogne-Franche-Comté ( Ain , Jura , Loire , Haute-Loire , Rhône )",
+      "media_group": "EBRA",
+      "circulation_2013": 192749,
+      "circulation_2018_2019": 162898
+    },
+    {
+      "title": "Les Dernières Nouvelles d'Alsace",
+      "headquarters": "Strasbourg",
+      "region": "Grand Est ( Alsace )",
+      "media_group": "EBRA",
+      "circulation_2013": 157799,
+      "circulation_2018_2019": 134197
+    },
+    {
+      "title": "L'Est républicain",
+      "headquarters": "Nancy",
+      "region": "Bourgogne-Franche-Comté et Grand Est ( Doubs , Meurthe-et-Moselle , Meuse , Haute-Saône , Territoire de Belfort )",
+      "media_group": "EBRA",
+      "circulation_2013": 130600,
+      "circulation_2018_2019": 112729
+    },
+    {
+      "title": "L'Alsace",
+      "headquarters": "Mulhouse",
+      "region": "Grand Est et Bourgogne-Franche-Comté ( Alsace , Territoire de Belfort )",
+      "media_group": "EBRA",
+      "circulation_2013": 84034,
+      "circulation_2018_2019": 64975
+    },
+    {
+      "title": "Le Journal de Saône-et-Loire",
+      "headquarters": "Chalon-sur-Saône",
+      "region": "Bourgogne-Franche-Comté ( Saône-et-Loire )",
+      "media_group": "EBRA",
+      "circulation_2013": 51351,
+      "circulation_2018_2019": 46602
+    },
+    {
+      "title": "Le Bien public - Les Dépêches",
+      "headquarters": "Dijon",
+      "region": "Bourgogne-Franche-Comté ( Côte-d'Or )",
+      "media_group": "EBRA",
+      "circulation_2013": 39463,
+      "circulation_2018_2019": 35796
+    },
+    {
+      "title": "Vosges Matin",
+      "headquarters": "Épinal",
+      "region": "Grand Est ( Vosges )",
+      "media_group": "EBRA",
+      "circulation_2013": 38632,
+      "circulation_2018_2019": 31921
+    },
+    {
+      "title": "Le Journal de la Haute-Marne",
+      "headquarters": "Chaumont",
+      "region": "Grand Est ( Haute-Marne )",
+      "media_group": "EBRA",
+      "circulation_2013": 23314,
+      "circulation_2018_2019": 19483
+    },
+    {
+      "title": "Le Républicain lorrain",
+      "headquarters": "Metz",
+      "region": "Grand Est ( Meurthe-et-Moselle , Meuse , Moselle )",
+      "media_group": "Crédit mutuel",
+      "circulation_2013": 113907,
+      "circulation_2018_2019": 91201
+    },
+    {
+      "title": "La Voix du Nord",
+      "headquarters": "Lille",
+      "region": "Hauts-de-France ( Nord , Pas-de-Calais )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 238564,
+      "circulation_2018_2019": 197414
+    },
+    {
+      "title": "L'Union - L'Ardennais",
+      "headquarters": "Reims - Charleville-Mézières",
+      "region": "Grand Est et Hauts-de-France ( Aisne , Ardennes , Marne )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 89810,
+      "circulation_2018_2019": 74579
+    },
+    {
+      "title": "Le Courrier picard",
+      "headquarters": "Amiens",
+      "region": "Hauts-de-France ( Aisne , Oise , Somme )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 56262,
+      "circulation_2018_2019": 46676
+    },
+    {
+      "title": "L'Est-Éclair",
+      "headquarters": "Troyes",
+      "region": "Grand Est ( Aube )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 24836,
+      "circulation_2018_2019": 21783
+    },
+    {
+      "title": "Nord éclair",
+      "headquarters": "Roubaix",
+      "region": "Hauts-de-France ( Nord )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 21136,
+      "circulation_2018_2019": 14026
+    },
+    {
+      "title": "Nord Littoral",
+      "headquarters": "Calais",
+      "region": "Hauts-de-France ( Pas-de-Calais )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 8855,
+      "circulation_2018_2019": 6987
+    },
+    {
+      "title": "Libération Champagne",
+      "headquarters": "Troyes",
+      "region": "Grand Est ( Aube )",
+      "media_group": "Rossel France , filiale de Rossel",
+      "circulation_2013": 4778,
+      "circulation_2018_2019": 3290
+    },
+    {
+      "title": "La Montagne",
+      "headquarters": "Clermont-Ferrand",
+      "region": "Auvergne-Rhône-Alpes ( Allier , Cantal , Corrèze , Creuse , Haute-Loire , Puy-de-Dôme )",
+      "media_group": "Centre-France",
+      "circulation_2013": 175432,
+      "circulation_2018_2019": 148212
+    },
+    {
+      "title": "Le Populaire du Centre",
+      "headquarters": "Limoges",
+      "region": "Nouvelle-Aquitaine ( Creuse , Haute-Vienne )",
+      "media_group": "Centre-France",
+      "circulation_2013": 38692,
+      "circulation_2018_2019": 29681
+    },
+    {
+      "title": "La République du Centre",
+      "headquarters": "Orléans",
+      "region": "Centre-Val de Loire ( Loiret )",
+      "media_group": "Centre-France",
+      "circulation_2013": 35489,
+      "circulation_2018_2019": 28366
+    },
+    {
+      "title": "Le Berry républicain",
+      "headquarters": "Bourges",
+      "region": "Centre-Val de Loire ( Cher )",
+      "media_group": "Centre-France",
+      "circulation_2013": 32941,
+      "circulation_2018_2019": 27142
+    },
+    {
+      "title": "L'Yonne républicaine",
+      "headquarters": "Auxerre",
+      "region": "Bourgogne-Franche-Comté ( Yonne )",
+      "media_group": "Centre-France",
+      "circulation_2013": 30308,
+      "circulation_2018_2019": 24090
+    },
+    {
+      "title": "L'Écho républicain",
+      "headquarters": "Chartres",
+      "region": "Centre-Val de Loire , Île-de-France ( Eure-et-Loir , Yvelines )",
+      "media_group": "Centre-France",
+      "circulation_2013": 29626,
+      "circulation_2018_2019": 23623
+    },
+    {
+      "title": "Le Journal du Centre",
+      "headquarters": "Nevers",
+      "region": "Bourgogne-Franche-Comté ( Nièvre )",
+      "media_group": "Centre-France",
+      "circulation_2013": 26680,
+      "circulation_2018_2019": 21570
+    },
+    {
+      "title": "L'Éveil de la Haute-Loire",
+      "headquarters": "Le Puy-en-Velay",
+      "region": "Auvergne-Rhône-Alpes ( Haute-Loire )",
+      "media_group": "Centre-France",
+      "circulation_2013": 12650,
+      "circulation_2018_2019": 9966
+    },
+    {
+      "title": "La Dépêche du Midi",
+      "headquarters": "Toulouse",
+      "region": "Occitanie , Nouvelle-Aquitaine ( Ariège , Aude , Aveyron , Haute-Garonne , Gers , Lot , Lot-et-Garonne , Hautes-Pyrénées , Tarn , Tarn-et-Garonne )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 163897,
+      "circulation_2018_2019": 128512
+    },
+    {
+      "title": "Midi libre",
+      "headquarters": "Montpellier ( St-Jean-de-Védas )",
+      "region": "Occitanie ( Aveyron , Aude , Gard , Hérault , Lozère , Pyrénées-Orientales )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 119613,
+      "circulation_2018_2019": 91157
+    },
+    {
+      "title": "L'Indépendant",
+      "headquarters": "Perpignan",
+      "region": "Occitanie ( Aude , Pyrénées-Orientales )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 50880,
+      "circulation_2018_2019": 40997
+    },
+    {
+      "title": "Centre Presse",
+      "headquarters": "Rodez",
+      "region": "Occitanie ( Aveyron )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 18047,
+      "circulation_2018_2019": 15982
+    },
+    {
+      "title": "La Nouvelle République des Pyrénées",
+      "headquarters": "Pau , Tarbes",
+      "region": "Nouvelle-Aquitaine et Occitanie ( Pyrénées-Atlantiques , Hautes-Pyrénées )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 10988,
+      "circulation_2018_2019": 9132
+    },
+    {
+      "title": "Le Petit Bleu d'Agen",
+      "headquarters": "Agen",
+      "region": "Nouvelle-Aquitaine ( Lot-et-Garonne )",
+      "media_group": "la Dépêche",
+      "circulation_2013": 8038,
+      "circulation_2018_2019": 6389
+    },
+    {
+      "title": "Sud Ouest",
+      "headquarters": "Bordeaux",
+      "region": "Nouvelle-Aquitaine ( Charente , Charente-Maritime , Dordogne , Gironde , Landes , Lot-et-Garonne , Pyrénées-Atlantiques )",
+      "media_group": "Sud Ouest",
+      "circulation_2013": 265777,
+      "circulation_2018_2019": 224186
+    },
+    {
+      "title": "Charente libre",
+      "headquarters": "Angoulême",
+      "region": "Nouvelle-Aquitaine ( Charente )",
+      "media_group": "Sud Ouest",
+      "circulation_2013": 32971,
+      "circulation_2018_2019": 28243
+    },
+    {
+      "title": "La République des Pyrénées",
+      "headquarters": "Pau",
+      "region": "Nouvelle-Aquitaine ( Pyrénées-Atlantiques )",
+      "media_group": "Sud Ouest",
+      "circulation_2013": 29874,
+      "circulation_2018_2019": 26422
+    },
+    {
+      "title": "Éclair Pyrénées",
+      "headquarters": "Pau",
+      "region": "Nouvelle-Aquitaine ( Pyrénées-Atlantiques )",
+      "media_group": "Sud Ouest",
+      "circulation_2013": 7293,
+      "circulation_2018_2019": 5809
+    },
+    {
+      "title": "Dordogne libre",
+      "headquarters": "Périgueux",
+      "region": "Nouvelle-Aquitaine ( Dordogne )",
+      "media_group": "Sud Ouest",
+      "circulation_2013": 5895,
+      "circulation_2018_2019": 4796
+    },
+    {
+      "title": "Le Parisien",
+      "headquarters": "Paris 15e",
+      "region": "Île-de-France et Hauts-de-France ( Paris , Seine-et-Marne , Yvelines , Essonne , Hauts-de-Seine , Seine-Saint-Denis , Val-de-Marne , Val-d'Oise , Oise )",
+      "media_group": "DI Group ( LVMH )",
+      "circulation_2013": 250095,
+      "circulation_2018_2019": 186556
+    },
+    {
+      "title": "Le Télégramme",
+      "headquarters": "Morlaix",
+      "region": "Bretagne ( Finistère , Côtes-d'Armor , Morbihan )",
+      "media_group": "Télégramme",
+      "circulation_2013": 201975,
+      "circulation_2018_2019": 186444
+    },
+    {
+      "title": "La Nouvelle République du Centre-Ouest",
+      "headquarters": "Tours",
+      "region": "Centre-Val de Loire et Nouvelle-Aquitaine ( Indre-et-Loire , Loir-et-Cher , Indre , Vienne , Deux-Sèvres )",
+      "media_group": "NRCO",
+      "circulation_2013": 174173,
+      "circulation_2018_2019": 150030
+    },
+    {
+      "title": "Centre Presse",
+      "headquarters": "Poitiers",
+      "region": "Nouvelle-Aquitaine ( Vienne )",
+      "media_group": "NRCO",
+      "circulation_2013": 15221,
+      "circulation_2018_2019": 9722
+    },
+    {
+      "title": "La Provence",
+      "headquarters": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur ( Bouches-du-Rhône , Vaucluse , Alpes-de-Haute-Provence )",
+      "media_group": "Whynot Media",
+      "circulation_2013": 117057,
+      "circulation_2018_2019": 89258
+    },
+    {
+      "title": "Corse-Matin",
+      "headquarters": "Ajaccio",
+      "region": "Corse",
+      "media_group": "Whynot Media",
+      "circulation_2013": 37906,
+      "circulation_2018_2019": 29007
+    },
+    {
+      "title": "Nice-Matin",
+      "headquarters": "Nice",
+      "region": "Provence-Alpes-Côte d'Azur ( Alpes-Maritimes )",
+      "media_group": "Groupe Nice-Matin",
+      "circulation_2013": 90067,
+      "circulation_2018_2019": 67333
+    },
+    {
+      "title": "Var-Matin",
+      "headquarters": "Toulon",
+      "region": "Provence-Alpes-Côte d'Azur ( Var )",
+      "media_group": "Groupe Nice-Matin",
+      "circulation_2013": 64508,
+      "circulation_2018_2019": 47844
+    },
+    {
+      "title": "Paris-Normandie",
+      "headquarters": "Rouen ( Déville-lès-Rouen )",
+      "region": "Normandie",
+      "media_group": "Rossel France",
+      "circulation_2013": 45774,
+      "circulation_2018_2019": 42911
+    },
+    {
+      "title": "Le Havre libre",
+      "headquarters": "Le Havre",
+      "region": "Normandie ( Seine-Maritime )",
+      "media_group": "Rossel France",
+      "circulation_2013": 10314,
+      "circulation_2018_2019": 42911
+    },
+    {
+      "title": "Le Havre Presse et Le Progrès de Fécamp",
+      "headquarters": "Le Havre",
+      "region": "Normandie ( Seine-Maritime )",
+      "media_group": "Rossel France",
+      "circulation_2013": 10418,
+      "circulation_2018_2019": 1471
+    },
+    {
+      "title": "L'Écho du Centre",
+      "headquarters": "Limoges",
+      "region": "Centre-Val de Loire et Nouvelle-Aquitaine ( Corrèze , Creuse , Dordogne , Haute-Vienne , Indre )",
+      "media_group": "",
+      "circulation_2013": 40000,
+      "circulation_2018_2019": 36000
+    },
+    {
+      "title": "La Marseillaise - L'Hérault du jour",
+      "headquarters": "Marseille",
+      "region": "Provence-Alpes-Côte d'Azur et Occitanie ( Bouches-du-Rhône , Alpes-de-Haute-Provence , Var , Vaucluse , Gard , Hérault )",
+      "media_group": "",
+      "circulation_2013": 72000,
+      "circulation_2018_2019": 15000
+    }
+  ],
+  "meta": {
+    "title": "Presse quotidienne régionale en France - Free Download",
+    "description": "Liste des principaux titres de la presse écrite régionale française avec leur siège, zone de diffusion, groupe de presse et chiffres de diffusion. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Presse quotidienne régionale en France | ListBase",
+    "seo_description": "Download Presse quotidienne régionale en France — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

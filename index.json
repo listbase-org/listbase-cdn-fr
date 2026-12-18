@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-17T02:21:21.057Z",
-  "total_datasets": 735,
-  "total_records": 1344812,
+  "generated": "2026-12-18T02:20:41.562Z",
+  "total_datasets": 736,
+  "total_records": 1344867,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -20855,6 +20855,33 @@
         "xlsx": {
           "name": "fr-presse-quotidienne-nationale_FR.xlsx",
           "size": 8686
+        }
+      }
+    },
+    {
+      "id": "fr-presse-regionale-france",
+      "name": "Presse quotidienne régionale en France",
+      "category": "society",
+      "record_count": 55,
+      "columns": [
+        "title",
+        "headquarters",
+        "region",
+        "media_group",
+        "circulation_2013",
+        "circulation_2018_2019"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 16483,
+      "files": {
+        "csv": {
+          "name": "fr-presse-regionale-france_FR.csv",
+          "size": 6867
+        },
+        "xlsx": {
+          "name": "fr-presse-regionale-france_FR.xlsx",
+          "size": 10474
         }
       }
     },
