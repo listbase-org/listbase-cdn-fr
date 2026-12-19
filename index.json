@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-19T02:23:56.189Z",
-  "total_datasets": 739,
-  "total_records": 1345028,
+  "generated": "2026-12-19T02:24:04.951Z",
+  "total_datasets": 740,
+  "total_records": 1345160,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -15524,6 +15524,32 @@
         "xlsx": {
           "name": "fr-ministres-sante_FR.xlsx",
           "size": 10055
+        }
+      }
+    },
+    {
+      "id": "fr-mutuelles-de-sante",
+      "name": "Mutuelles de santé en France",
+      "category": "health",
+      "record_count": 132,
+      "columns": [
+        "group",
+        "name",
+        "acronym",
+        "affiliation",
+        "members"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 25531,
+      "files": {
+        "csv": {
+          "name": "fr-mutuelles-de-sante_FR.csv",
+          "size": 10772
+        },
+        "xlsx": {
+          "name": "fr-mutuelles-de-sante_FR.xlsx",
+          "size": 11517
         }
       }
     },
