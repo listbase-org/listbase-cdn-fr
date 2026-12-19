@@ -1,0 +1,101 @@
+{
+  "id": "fr-monnaies-de-la-france",
+  "name": "Monnaies de la France",
+  "title": "Monnaies de la France",
+  "description": "Liste des monnaies utilisées en France au cours de l’histoire, avec leurs dates d’usage et taux de change.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "dates",
+      "label": "Dates",
+      "type": "string"
+    },
+    {
+      "key": "exchange_rate",
+      "label": "Exchange Rate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Livre parisis",
+      "dates": "755 - 1667",
+      "exchange_rate": "1 Livre parisis = 1,28 livre tournois"
+    },
+    {
+      "name": "Livre tournois",
+      "dates": "1203 - 1795",
+      "exchange_rate": "1 Livre tournois = 20 sols = 240 deniers"
+    },
+    {
+      "name": "Franc (à cheval)",
+      "dates": "1360 - 1640",
+      "exchange_rate": "1 Franc = 1 Livre tournois"
+    },
+    {
+      "name": "Franc (à pied)",
+      "dates": "1365 - 1575",
+      "exchange_rate": "1 Franc = 1 Livre tournois"
+    },
+    {
+      "name": "Franc d'argent",
+      "dates": "1575 - 1641",
+      "exchange_rate": "Autre appellation de la livre tournois 1 Franc ≈ 1 Livre tournois"
+    },
+    {
+      "name": "Franc (révolutionnaire)",
+      "dates": "1795 - 1803",
+      "exchange_rate": ""
+    },
+    {
+      "name": "Franc (germinal)",
+      "dates": "1803 - 1928",
+      "exchange_rate": "1 livre = 0,987 7 franc"
+    },
+    {
+      "name": "Franc (Poincaré)",
+      "dates": "1928 - 1959",
+      "exchange_rate": ""
+    },
+    {
+      "name": "Franc Pacifique (XPF)",
+      "dates": "1945 - en cours",
+      "exchange_rate": "1 000 franc Pacifique = 8,38 euro"
+    },
+    {
+      "name": "Nouveau franc",
+      "dates": "1960 - 1962",
+      "exchange_rate": "1 nouveau franc = 100 « anciens » francs"
+    },
+    {
+      "name": "Franc (FRF)",
+      "dates": "1963 - 2002",
+      "exchange_rate": "(Renommage) 1 franc = 1 nouveau franc"
+    },
+    {
+      "name": "Euro (EUR)",
+      "dates": "2002 - en cours",
+      "exchange_rate": "1 euro = 6,559 57 francs"
+    }
+  ],
+  "meta": {
+    "title": "Monnaies de la France - Free Download",
+    "description": "Liste des monnaies utilisées en France au cours de l’histoire, avec leurs dates d’usage et taux de change. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Monnaies de la France | ListBase",
+    "seo_description": "Download Monnaies de la France — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

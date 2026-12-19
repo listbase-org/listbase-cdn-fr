@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-18T02:21:04.524Z",
-  "total_datasets": 738,
-  "total_records": 1345016,
+  "generated": "2026-12-19T02:23:56.189Z",
+  "total_datasets": 739,
+  "total_records": 1345028,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -2730,6 +2730,30 @@
         "xlsx": {
           "name": "fr-livret-a-historique-taux_FR.xlsx",
           "size": 7609
+        }
+      }
+    },
+    {
+      "id": "fr-monnaies-de-la-france",
+      "name": "Monnaies de la France",
+      "category": "finance",
+      "record_count": 12,
+      "columns": [
+        "name",
+        "dates",
+        "exchange_rate"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2835,
+      "files": {
+        "csv": {
+          "name": "fr-monnaies-de-la-france_FR.csv",
+          "size": 820
+        },
+        "xlsx": {
+          "name": "fr-monnaies-de-la-france_FR.xlsx",
+          "size": 7271
         }
       }
     },
