@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-19T02:24:04.951Z",
-  "total_datasets": 740,
-  "total_records": 1345160,
+  "generated": "2026-12-19T02:24:13.457Z",
+  "total_datasets": 741,
+  "total_records": 1345359,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2574,6 +2574,34 @@
         "xlsx": {
           "name": "fr-reserves-naturelles-nationales_FR.xlsx",
           "size": 19078
+        }
+      }
+    },
+    {
+      "id": "fr-reserves-naturelles-regionales",
+      "name": "Réserves naturelles régionales de France",
+      "category": "environment",
+      "record_count": 199,
+      "columns": [
+        "name",
+        "region",
+        "department",
+        "communes",
+        "classification_year",
+        "area_ha",
+        "code"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 52501,
+      "files": {
+        "csv": {
+          "name": "fr-reserves-naturelles-regionales_FR.csv",
+          "size": 21547
+        },
+        "xlsx": {
+          "name": "fr-reserves-naturelles-regionales_FR.xlsx",
+          "size": 20416
         }
       }
     },

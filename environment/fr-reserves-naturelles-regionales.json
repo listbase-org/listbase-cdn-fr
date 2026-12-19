@@ -1,0 +1,1852 @@
+{
+  "id": "fr-reserves-naturelles-regionales",
+  "name": "Réserves naturelles régionales de France",
+  "title": "Réserves naturelles régionales de France",
+  "description": "Liste des réserves naturelles régionales (RNR) de France, avec région, département, communes, année de classement, superficie et code.",
+  "category": "environment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 199,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "department",
+      "label": "Department",
+      "type": "string"
+    },
+    {
+      "key": "communes",
+      "label": "Communes",
+      "type": "string"
+    },
+    {
+      "key": "classification_year",
+      "label": "Classification Year",
+      "type": "number"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "number"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Côte de Bois-en-Val",
+      "region": "Grand Est",
+      "department": "Ardennes",
+      "communes": "Charleville-Mézières",
+      "classification_year": "2008",
+      "area_ha": "24",
+      "code": "RNR158"
+    },
+    {
+      "name": "Étang de Ramerupt",
+      "region": "Grand Est",
+      "department": "Aube",
+      "communes": "Petit-Mesnil",
+      "classification_year": "2010",
+      "area_ha": "33,56",
+      "code": "RNR219"
+    },
+    {
+      "name": "Pelouse de la côte de l'étang",
+      "region": "Grand Est",
+      "department": "Aube",
+      "communes": "Spoy",
+      "classification_year": "2010",
+      "area_ha": "10,78",
+      "code": "RNR234"
+    },
+    {
+      "name": "Prairies humides de Courteranges",
+      "region": "Grand Est",
+      "department": "Aube",
+      "communes": "Courteranges, Lusigny-sur-Barse",
+      "classification_year": "2010",
+      "area_ha": "27,68",
+      "code": "RNR220"
+    },
+    {
+      "name": "Colline du Bastberg",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "communes": "Bouxwiller, Imbsheim",
+      "classification_year": "1989",
+      "area_ha": "6,45",
+      "code": "RNR41"
+    },
+    {
+      "name": "Collines sèches du Bischenberg, de l'Immerschenberg et du Holiesel",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "communes": "Bischoffsheim, Obernai, Rosenwiller",
+      "classification_year": "2024",
+      "area_ha": "97.2",
+      "code": "RNR339"
+    },
+    {
+      "name": "Plan d'eau de Reichshoffen",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "communes": "Reichshoffen",
+      "classification_year": "2014",
+      "area_ha": "24,16",
+      "code": "RNR290"
+    },
+    {
+      "name": "Ried de l'Ill*Wald",
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "communes": "Sélestat",
+      "classification_year": "2013",
+      "area_ha": "1855,40",
+      "code": "RNR267"
+    },
+    {
+      "name": "Collines de Rouffach",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Rouffach",
+      "classification_year": "2013",
+      "area_ha": "43,95",
+      "code": "RNR269"
+    },
+    {
+      "name": "Forêt des volcans de Wegscheid",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Wegscheid",
+      "classification_year": "2008",
+      "area_ha": "101,48",
+      "code": "RNR186"
+    },
+    {
+      "name": "Forêt « Le Hartwald »",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Heiteren",
+      "classification_year": "2012",
+      "area_ha": "247,04",
+      "code": "RNR243"
+    },
+    {
+      "name": "Hartmannswillerkopf – Vieil Armand",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Wattwiller, Hartmannswiller, Soultz-Haut-Rhin, Wuenheim",
+      "classification_year": "2026",
+      "area_ha": "277,03",
+      "code": "RNR355"
+    },
+    {
+      "name": "Hautes-chaumes du Rothenbach",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Wildenstein",
+      "classification_year": "2008",
+      "area_ha": "94,16",
+      "code": "RNR187"
+    },
+    {
+      "name": "Im'Berg",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Tagolsheim",
+      "classification_year": "2013",
+      "area_ha": "1,70",
+      "code": "RNR268"
+    },
+    {
+      "name": "L'Eiblen et l'Illfeld",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Reguisheim",
+      "classification_year": "2014",
+      "area_ha": "81,17",
+      "code": "RNR289"
+    },
+    {
+      "name": "Marais et landes du Rothmoos",
+      "region": "Grand Est",
+      "department": "Haut-Rhin",
+      "communes": "Wittelsheim",
+      "classification_year": "2012",
+      "area_ha": "145,65",
+      "code": "RNR244"
+    },
+    {
+      "name": "Pelouses et bois de Villemoron",
+      "region": "Grand Est",
+      "department": "Haute-Marne",
+      "communes": "Vals-des-Tilles",
+      "classification_year": "2015",
+      "area_ha": "87,61",
+      "code": "RNR301"
+    },
+    {
+      "name": "Étang et prairie humide des Paquis",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "Larzicourt",
+      "classification_year": "2014",
+      "area_ha": "8,31",
+      "code": "RNR274"
+    },
+    {
+      "name": "Étangs de Belval-en-Argonne",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "Belval-en-Argonne",
+      "classification_year": "2012",
+      "area_ha": "203,67",
+      "code": "RNR250"
+    },
+    {
+      "name": "Marais de Reuves",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "Reuves",
+      "classification_year": "2008",
+      "area_ha": "64,32",
+      "code": "RNR31"
+    },
+    {
+      "name": "Marais « les trous de Leu »",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "Reims, Taissy",
+      "classification_year": "2014",
+      "area_ha": "33,11",
+      "code": "RNR275"
+    },
+    {
+      "name": "Marais et sablières du massif de Saint-Thierry",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "Chalons-sur-Vesle, Chenay, Cormicy, Merfy",
+      "classification_year": "2021",
+      "area_ha": "59,61",
+      "code": "RNR329"
+    },
+    {
+      "name": "Savart de la Folie",
+      "region": "Grand Est",
+      "department": "Marne",
+      "communes": "L'Épine",
+      "classification_year": "2026",
+      "area_ha": "63,57",
+      "code": "RNR350"
+    },
+    {
+      "name": "Moselle sauvage",
+      "region": "Grand Est",
+      "department": "Meurthe-et-Moselle, Vosges",
+      "communes": "Bainville-aux-Miroirs, Bayon, Chamagne, Gripport, Mangonville, Socourt, Virecourt",
+      "classification_year": "2006",
+      "area_ha": "381",
+      "code": "RNR183"
+    },
+    {
+      "name": "Étang d'Amel",
+      "region": "Grand Est",
+      "department": "Meuse",
+      "communes": "Amel-sur-l'Étang, Senon",
+      "classification_year": "2006",
+      "area_ha": "146,59",
+      "code": "RNR180"
+    },
+    {
+      "name": "Éboulis et pelouses calcaires de Pagny-la-Blanche-Côte et Champougny",
+      "region": "Grand Est",
+      "department": "Meuse",
+      "communes": "Pagny-la-Blanche-Côte, Champougny",
+      "classification_year": "2021",
+      "area_ha": "49,21",
+      "code": "RNR331"
+    },
+    {
+      "name": "Lachaussée",
+      "region": "Grand Est",
+      "department": "Meuse",
+      "communes": "Lachaussée",
+      "classification_year": "2009",
+      "area_ha": "607,16",
+      "code": "RNR217"
+    },
+    {
+      "name": "Côte de Delme",
+      "region": "Grand Est",
+      "department": "Moselle",
+      "communes": "Juville, Liocourt, Puzieux, Xocourt",
+      "classification_year": "2007",
+      "area_ha": "105",
+      "code": "RNR184"
+    },
+    {
+      "name": "Zone humide du moulin de Velving et Téterchen",
+      "region": "Grand Est",
+      "department": "Moselle",
+      "communes": "Velving, Téterchen",
+      "classification_year": "2009",
+      "area_ha": "93,12",
+      "code": "RNR218"
+    },
+    {
+      "name": "Tourbière des Charmes",
+      "region": "Grand Est",
+      "department": "Vosges",
+      "communes": "Rupt-sur-Moselle",
+      "classification_year": "2008",
+      "area_ha": "68",
+      "code": "RNR149"
+    },
+    {
+      "name": "La Massonne",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente-Maritime",
+      "communes": "La Gripperie-Saint-Symphorien, Saint-Sornin",
+      "classification_year": "2012",
+      "area_ha": "202,33",
+      "code": "RNR111"
+    },
+    {
+      "name": "Vallée de la Renaudie",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Charente",
+      "communes": "Écuras, Montbron, Rouzède",
+      "classification_year": "2012",
+      "area_ha": "73,43",
+      "code": "RNR134"
+    },
+    {
+      "name": "Haute vallée de la Vézère",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "communes": "Saint-Merd-les-Oussines, Tarnac",
+      "classification_year": "2015",
+      "area_ha": "196,32",
+      "code": "RNR306"
+    },
+    {
+      "name": "Gorges de la Maronne et Tours de Merle",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Corrèze",
+      "communes": "Saint-Cirgues-la-Loutre, Saint-Bonnet-les-Tours-de-Merle, Saint-Geniez-ô-Merle",
+      "classification_year": "2025",
+      "area_ha": "205,9",
+      "code": "RNR342"
+    },
+    {
+      "name": "Bocage des Antonins",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "communes": "Saint-Marc-la-Lande",
+      "classification_year": "2015",
+      "area_ha": "22,59",
+      "code": "RNR286"
+    },
+    {
+      "name": "Marais de Galuchet et boucles de la Sèvre Niortaise",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "communes": "Niort",
+      "classification_year": "2025",
+      "area_ha": "151,02",
+      "code": "RNR341"
+    },
+    {
+      "name": "Vallée du Pressoir",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Deux-Sèvres",
+      "communes": "Saint-Jacques-de-Thouars, Thouars",
+      "classification_year": "2025",
+      "area_ha": "56,00",
+      "code": "RNR340"
+    },
+    {
+      "name": "Les Sauvages",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "communes": "Saint-Sylvestre",
+      "classification_year": "2015",
+      "area_ha": "82,57",
+      "code": "RNR308"
+    },
+    {
+      "name": "Réseau de landes atlantiques du Parc naturel régional Périgord-Limousin",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Haute-Vienne",
+      "communes": "Bussière-Galant, Champagnac-la-Rivière, Champsac, Gorre, La Meyze, Saint-Bazile, Saint-Hilaire-les-Places, Saint-Laurent-sur-Gorre",
+      "classification_year": "2015",
+      "area_ha": "40,90",
+      "code": "RNR307"
+    },
+    {
+      "name": "Site des carrières de Tercis-les-Bains",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Landes",
+      "communes": "Tercis-les-Bains",
+      "classification_year": "2015",
+      "area_ha": "44,80",
+      "code": "RNR287"
+    },
+    {
+      "name": "Errota Handia",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Pyrénées-Atlantiques",
+      "communes": "Arcangues",
+      "classification_year": "2008",
+      "area_ha": "9,53",
+      "code": "RNR154"
+    },
+    {
+      "name": "Étang de Chourroumillas",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Pyrénées-Atlantiques",
+      "communes": "Arcangues, Bassussarry",
+      "classification_year": "2014",
+      "area_ha": "7,20",
+      "code": "RNR277"
+    },
+    {
+      "name": "Site de Saint-Cyr",
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "communes": "Beaumont Saint-Cyr",
+      "classification_year": "2022",
+      "area_ha": "39,20",
+      "code": "RNR336"
+    },
+    {
+      "name": "Galerie du Pont des Pierres",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ain",
+      "communes": "Montanges",
+      "classification_year": "2009",
+      "area_ha": "9,27",
+      "code": "RNR127"
+    },
+    {
+      "name": "Récif fossile de Marchon - Christian Gourrat",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ain",
+      "communes": "Arbent",
+      "classification_year": "2015",
+      "area_ha": "0,10",
+      "code": "RNR284"
+    },
+    {
+      "name": "Val de Loire Bourbonnais",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Allier",
+      "communes": "Garnat-sur-Engièvre, Saint-Martin-des-Lais",
+      "classification_year": "2015",
+      "area_ha": "308",
+      "code": "RNR299"
+    },
+    {
+      "name": "Grads de Naves",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche",
+      "communes": "Les Vans",
+      "classification_year": "1981",
+      "area_ha": "12,01",
+      "code": "RNR73"
+    },
+    {
+      "name": "Tourbières du Jolan et de la Gazelle",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Cantal",
+      "communes": "Ségur-les-Villas",
+      "classification_year": "2018",
+      "area_ha": "155,1",
+      "code": "RNR320"
+    },
+    {
+      "name": "Grotte des Sadoux",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Drôme",
+      "communes": "Pradelle",
+      "classification_year": "2010",
+      "area_ha": "30",
+      "code": "RNR80"
+    },
+    {
+      "name": "Réseau de grottes à chauves-souris en Drôme et en Ardèche",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ardèche, Drôme",
+      "communes": "Francillon-sur-Roubion, Rompon, Soyans",
+      "classification_year": "2019",
+      "area_ha": "48,99",
+      "code": "RNR323"
+    },
+    {
+      "name": "Lac de Malaguet",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Haute-Loire",
+      "communes": "Félines, Monlet, Sembadel",
+      "classification_year": "2014",
+      "area_ha": "54,21",
+      "code": "RNR279"
+    },
+    {
+      "name": "Étang de Haute-Jarrie",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "communes": "Jarrie",
+      "classification_year": "2008",
+      "area_ha": "31,91",
+      "code": "RNR74"
+    },
+    {
+      "name": "Étang de Saint-Bonnet",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "communes": "Vaulx-Milieu, Villefontaine",
+      "classification_year": "2012",
+      "area_ha": "51,40",
+      "code": "RNR76"
+    },
+    {
+      "name": "Étangs de Mépieu",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "communes": "Creys-Mépieu",
+      "classification_year": "2008",
+      "area_ha": "161,78",
+      "code": "RNR159"
+    },
+    {
+      "name": "Isles du Drac",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "communes": "Champ-sur-Drac, Champagnier, Claix, Notre-Dame-de-Commiers, Pont-de-Claix, Saint-Georges-de-Commiers, Saint-Martin-de-la-Cluze, Varces-Allières-et-Risset, Vif",
+      "classification_year": "2009",
+      "area_ha": "804,80",
+      "code": "RNR201"
+    },
+    {
+      "name": "Gorges de la Loire",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Loire",
+      "communes": "Saint-Étienne, Unieux",
+      "classification_year": "1996",
+      "area_ha": "355,02",
+      "code": "RNR77"
+    },
+    {
+      "name": "Jasseries de Colleigne",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Loire",
+      "communes": "Sauvain",
+      "classification_year": "2009",
+      "area_ha": "285,52",
+      "code": "RNR75"
+    },
+    {
+      "name": "Cheires et grottes de Volvic",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Puy-de-Dôme",
+      "communes": "Volvic",
+      "classification_year": "2014",
+      "area_ha": "61,30",
+      "code": "RNR280"
+    },
+    {
+      "name": "Puy de Marmant",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Puy-de-Dôme",
+      "communes": "Veyre-Monton",
+      "classification_year": "2015",
+      "area_ha": "20,31",
+      "code": "RNR300"
+    },
+    {
+      "name": "Mine du Verdy",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "communes": "Pollionnay",
+      "classification_year": "2009",
+      "area_ha": "0,05",
+      "code": "RNR79"
+    },
+    {
+      "name": "Lac d'Aiguebelette",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "communes": "Aiguebelette-le-Lac, Lépin-le-Lac, Nances, Novalaise, Saint-Alban-de-Montbel",
+      "classification_year": "2015",
+      "area_ha": "844,24",
+      "code": "RNR285"
+    },
+    {
+      "name": "Tourbière des Saisies - Beaufortain - Val d'Arly",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Savoie",
+      "communes": "Cohennoz, Crest-Voland, Hauteluce, Queige",
+      "classification_year": "2013",
+      "area_ha": "292,64",
+      "code": "RNR265"
+    },
+    {
+      "name": "Grotte du Contard",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Côte-d'Or",
+      "communes": "Plombières-lès-Dijon",
+      "classification_year": "2025",
+      "area_ha": "25,94",
+      "code": "RNR347"
+    },
+    {
+      "name": "Peuptu de la Combe Chaignay",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Côte-d'Or",
+      "communes": "Vernot",
+      "classification_year": "2025",
+      "area_ha": "36,60",
+      "code": "RNR348"
+    },
+    {
+      "name": "Val-Suzon",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Côte-d'Or",
+      "communes": "Darois, Messigny-et-Vantoux, Étaules, Val-Suzon",
+      "classification_year": "2011",
+      "area_ha": "2980,57",
+      "code": "RNR232"
+    },
+    {
+      "name": "Basse vallée de la Savoureuse",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Brognard, Nommay, Vieux-Charmont",
+      "classification_year": "2008",
+      "area_ha": "41,87",
+      "code": "RNR155"
+    },
+    {
+      "name": "Crêt des Roches",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Pont-de-Roide-Vermondans, Vermondans",
+      "classification_year": "2009",
+      "area_ha": "43,39",
+      "code": "RNR153"
+    },
+    {
+      "name": "Gouffre du creux à Pépé",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Roset-Fluans",
+      "classification_year": "2015",
+      "area_ha": "0,66",
+      "code": "RNR293"
+    },
+    {
+      "name": "Grottes du Cirque",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Gondenans-les-Moulins",
+      "classification_year": "2015",
+      "area_ha": "15,30",
+      "code": "RNR294"
+    },
+    {
+      "name": "Tourbières de Frasne-Bouverans",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Frasne, Bouverans",
+      "classification_year": "2014",
+      "area_ha": "292,62",
+      "code": "RNR273"
+    },
+    {
+      "name": "Grottes de Chenecey",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Doubs",
+      "communes": "Chenecey-Buillon",
+      "classification_year": "2017",
+      "area_ha": "21,36",
+      "code": "RNR319"
+    },
+    {
+      "name": "Grotte de Beaumotte",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Haute-Saône",
+      "communes": "Beaumotte-lès-Pin",
+      "classification_year": "2015",
+      "area_ha": "8,83",
+      "code": "RNR292"
+    },
+    {
+      "name": "Grotte de la Baume noire",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Haute-Saône",
+      "communes": "Fretigney-et-Velloreille",
+      "classification_year": "2015",
+      "area_ha": "19,11",
+      "code": "RNR296"
+    },
+    {
+      "name": "Grotte de la Baume",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Haute-Saône",
+      "communes": "Échenoz-la-Méline",
+      "classification_year": "2015",
+      "area_ha": "17,54",
+      "code": "RNR295"
+    },
+    {
+      "name": "Tourbière de la Grande Pile",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Haute-Saône",
+      "communes": "Saint-Germain",
+      "classification_year": "2016",
+      "area_ha": "59,27",
+      "code": "RNR313"
+    },
+    {
+      "name": "Vallon de Fontenelay",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Haute-Saône",
+      "communes": "Bucey-lès-Gy, Montboillon",
+      "classification_year": "2010",
+      "area_ha": "41,60",
+      "code": "RNR221"
+    },
+    {
+      "name": "Côte de Mancy",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Jura",
+      "communes": "Lons-le-Saunier, Macornay",
+      "classification_year": "2010",
+      "area_ha": "49,21",
+      "code": "RNR117"
+    },
+    {
+      "name": "Grottes de la côte de la Baume",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Jura",
+      "communes": "Poligny",
+      "classification_year": "2017",
+      "area_ha": "5,41",
+      "code": "RNR318"
+    },
+    {
+      "name": "Seigne des Barbouillons",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Jura",
+      "communes": "Mignovillard",
+      "classification_year": "2014",
+      "area_ha": "34,60",
+      "code": "RNR281"
+    },
+    {
+      "name": "Tourbières du bief du Nanchez",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Jura",
+      "communes": "Grande-Rivière Château, Nanchez",
+      "classification_year": "2021",
+      "area_ha": "48,81",
+      "code": "RNR332"
+    },
+    {
+      "name": "Loire bourguignonne",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Nièvre",
+      "communes": "Charrin, Cossaye, Decize, Devay, Lamenay-sur-Loire, Saint-Hilaire-Fontaine",
+      "classification_year": "2015",
+      "area_ha": "739,68",
+      "code": "RNR304"
+    },
+    {
+      "name": "Mardelles de Prémery",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Nièvre",
+      "communes": "Prémery",
+      "classification_year": "2015",
+      "area_ha": "252,51",
+      "code": "RNR303"
+    },
+    {
+      "name": "Tourbières du Morvan",
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Nièvre, Saône-et-Loire",
+      "communes": "Arleuf, Brassy, Dun-les-Places, Glux-en-Glenne, Gouloux, Montsauche-les-Settons, Roussillon-en-Morvan, Saint-Agnan-en-Morvan, Saint-Brisson",
+      "classification_year": "2015",
+      "area_ha": "266",
+      "code": "RNR302"
+    },
+    {
+      "name": "Landes et bocage de la Poterie",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "communes": "Lamballe-Armor, Plédéliac",
+      "classification_year": "2026",
+      "area_ha": "159,11",
+      "code": "RNR352"
+    },
+    {
+      "name": "Landes et marais de Glomel",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "communes": "Glomel",
+      "classification_year": "2008",
+      "area_ha": "107,84",
+      "code": "RNR195"
+    },
+    {
+      "name": "Landes, prairies et étangs de Plounérin",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "communes": "Plounérin",
+      "classification_year": "2016",
+      "area_ha": "160,72",
+      "code": "RNR312"
+    },
+    {
+      "name": "Sillon de Talbert",
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "communes": "Pleubian",
+      "classification_year": "2006",
+      "area_ha": "18,73",
+      "code": "RNR182"
+    },
+    {
+      "name": "Dunes et paluds bigoudènes",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "communes": "Penmarch, Plomeur, Plonéour-Lanvern, Plovan, Plozévet, Pouldreuzic, Saint-Jean-Trolimon, Tréguennec, Tréogat",
+      "classification_year": "2026",
+      "area_ha": "1423,90",
+      "code": "RNR354"
+    },
+    {
+      "name": "Landes et tourbières du Cragou et du Vergam",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "communes": "Le Cloître-Saint-Thégonnec, Lannéanou, Plougonven, Scrignac",
+      "classification_year": "2008",
+      "area_ha": "343,39",
+      "code": "RNR196"
+    },
+    {
+      "name": "Marais, dunes et baies de Guissény",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "communes": "Guissény, Kerlouan",
+      "classification_year": "2025",
+      "area_ha": "608,29",
+      "code": "RNR346"
+    },
+    {
+      "name": "Sites d'intérêt géologique de la presqu'île de Crozon",
+      "region": "Bretagne",
+      "department": "Finistère",
+      "communes": "Argol, Camaret-sur-Mer, Crozon, Landévennec, Lanvéoc, Roscanvel, Telgruc-sur-Mer",
+      "classification_year": "2013",
+      "area_ha": "156,40",
+      "code": "RNR270"
+    },
+    {
+      "name": "Marais de Sougeal",
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "communes": "Sougeal",
+      "classification_year": "2006",
+      "area_ha": "174,44",
+      "code": "RNR181"
+    },
+    {
+      "name": "Landes de Monteneuf",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "communes": "Monteneuf",
+      "classification_year": "2013",
+      "area_ha": "125,50",
+      "code": "RNR264"
+    },
+    {
+      "name": "Étangs du petit et du grand Loc'h",
+      "region": "Bretagne",
+      "department": "Morbihan",
+      "communes": "Guidel",
+      "classification_year": "2010",
+      "area_ha": "118",
+      "code": "RNR197"
+    },
+    {
+      "name": "Étang du Pont de Fer",
+      "region": "Bretagne, Pays de la Loire",
+      "department": "Morbihan, Loire-Atlantique",
+      "communes": "Camoël, Assérac",
+      "classification_year": "2008",
+      "area_ha": "61,80",
+      "code": "RNR194"
+    },
+    {
+      "name": "Vallée des Cailles",
+      "region": "Centre-Val de Loire",
+      "department": "Eure-et-Loir",
+      "communes": "Boncourt",
+      "classification_year": "2012",
+      "area_ha": "45",
+      "code": "RNR249"
+    },
+    {
+      "name": "Bois des Roches",
+      "region": "Centre-Val de Loire",
+      "department": "Indre",
+      "communes": "Pouligny-Saint-Pierre",
+      "classification_year": "1997",
+      "area_ha": "12,20",
+      "code": "RNR125"
+    },
+    {
+      "name": "Terres et étangs de Brenne, Massé, Foucault",
+      "region": "Centre-Val de Loire",
+      "department": "Indre",
+      "communes": "Rosnay",
+      "classification_year": "2014",
+      "area_ha": "319,19",
+      "code": "RNR282"
+    },
+    {
+      "name": "Marais de Taligny",
+      "region": "Centre-Val de Loire",
+      "department": "Indre-et-Loire",
+      "communes": "La Roche-Clermault",
+      "classification_year": "2014",
+      "area_ha": "35,39",
+      "code": "RNR271"
+    },
+    {
+      "name": "RNR géologique de Pontlevoy",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "communes": "Pontlevoy",
+      "classification_year": "2011",
+      "area_ha": "1,91",
+      "code": "RNR228"
+    },
+    {
+      "name": "Tertre des Canaux",
+      "region": "Centre-Val de Loire",
+      "department": "Loir-et-Cher",
+      "communes": "La Ferté-Imbault",
+      "classification_year": "2026",
+      "area_ha": "35,05",
+      "code": "RNR349"
+    },
+    {
+      "name": "Trésor",
+      "region": "Guyane",
+      "department": "Guyane",
+      "communes": "Roura",
+      "classification_year": "2010",
+      "area_ha": "2464",
+      "code": "RNR124"
+    },
+    {
+      "name": "Bassin de la Bièvre",
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine, Essonne",
+      "communes": "Antony, Verrières-le-Buisson",
+      "classification_year": "2009",
+      "area_ha": "5,96",
+      "code": "RNR206"
+    },
+    {
+      "name": "Bruyères de Sainte-Assise",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Boissise-la-Bertrand, Seine-Port",
+      "classification_year": "2009",
+      "area_ha": "92,99",
+      "code": "RNR207"
+    },
+    {
+      "name": "Colline Saint-Martin et des Rougeaux",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Montereau-Fault-Yonne",
+      "classification_year": "2024",
+      "area_ha": "27,68",
+      "code": "RNR338"
+    },
+    {
+      "name": "Grand-Voyeux",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Congis-sur-Thérouanne",
+      "classification_year": "2012",
+      "area_ha": "160",
+      "code": "RNR256"
+    },
+    {
+      "name": "Îles de Chelles",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Chelles",
+      "classification_year": "2008",
+      "area_ha": "5,0",
+      "code": "RNR174"
+    },
+    {
+      "name": "Marais de Larchant",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Larchant",
+      "classification_year": "2008",
+      "area_ha": "123,68",
+      "code": "RNR9"
+    },
+    {
+      "name": "Seiglats",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "communes": "Cannes-Écluse",
+      "classification_year": "2009",
+      "area_ha": "62,60",
+      "code": "RNR205"
+    },
+    {
+      "name": "Marais de Stors",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "communes": "Mériel",
+      "classification_year": "2009",
+      "area_ha": "47,14",
+      "code": "RNR204"
+    },
+    {
+      "name": "Site géologique de Vigny-Longuesse",
+      "region": "Île-de-France",
+      "department": "Val-d'Oise",
+      "communes": "Vigny, Longuesse",
+      "classification_year": "2009",
+      "area_ha": "21,87",
+      "code": "RNR209"
+    },
+    {
+      "name": "Boucle de Moisson",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "communes": "Moisson, Mousseaux-sur-Seine",
+      "classification_year": "2009",
+      "area_ha": "313,16",
+      "code": "RNR203"
+    },
+    {
+      "name": "Étangs de Bonnelles",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "communes": "Bonnelles",
+      "classification_year": "2016",
+      "area_ha": "22,07",
+      "code": "RNR314"
+    },
+    {
+      "name": "Site géologique de Limay",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "communes": "Limay",
+      "classification_year": "2009",
+      "area_ha": "60,84",
+      "code": "RNR208"
+    },
+    {
+      "name": "Val et coteau de Saint-Rémy",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "communes": "Saint-Rémy-lès-Chevreuse",
+      "classification_year": "2008",
+      "area_ha": "82,80",
+      "code": "RNR190"
+    },
+    {
+      "name": "Massif de Saint-Barthélemy",
+      "region": "Occitanie",
+      "department": "Ariège",
+      "communes": "Montségur",
+      "classification_year": "2015",
+      "area_ha": "460",
+      "code": "RNR309"
+    },
+    {
+      "name": "Sainte-Lucie",
+      "region": "Occitanie",
+      "department": "Aude",
+      "communes": "Port-la-Nouvelle",
+      "classification_year": "2009",
+      "area_ha": "825",
+      "code": "RNR202"
+    },
+    {
+      "name": "Coteaux du Fel",
+      "region": "Occitanie",
+      "department": "Aveyron",
+      "communes": "Le Fel",
+      "classification_year": "2011",
+      "area_ha": "123,38",
+      "code": "RNR227"
+    },
+    {
+      "name": "Combe Chaude",
+      "region": "Occitanie",
+      "department": "Gard",
+      "communes": "Sumène",
+      "classification_year": "2006",
+      "area_ha": "56,28",
+      "code": "RNR85"
+    },
+    {
+      "name": "Gorges du Gardon",
+      "region": "Occitanie",
+      "department": "Gard",
+      "communes": "Sanilhac-Sagries",
+      "classification_year": "2007",
+      "area_ha": "491,34",
+      "code": "RNR157"
+    },
+    {
+      "name": "Mahistre et Musette",
+      "region": "Occitanie",
+      "department": "Gard",
+      "communes": "Saint-Laurent-d'Aigouze",
+      "classification_year": "2013",
+      "area_ha": "261,57",
+      "code": "RNR266"
+    },
+    {
+      "name": "Scamandre",
+      "region": "Occitanie",
+      "department": "Gard",
+      "communes": "Vauvert",
+      "classification_year": "2006",
+      "area_ha": "149,69",
+      "code": "RNR88"
+    },
+    {
+      "name": "Confluence Garonne-Ariège",
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "communes": "Clermont-le-Fort, Goyrans, Labarthe-sur-Lèze, Lacroix-Falgarde, Pins-Justaret, Pinsaguel, Portet-sur-Garonne, Toulouse, Venerque, Vernet, Vieille-Toulouse",
+      "classification_year": "2015",
+      "area_ha": "579,07",
+      "code": "RNR288"
+    },
+    {
+      "name": "Aulon",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "communes": "Aulon",
+      "classification_year": "2001",
+      "area_ha": "1237",
+      "code": "RNR172"
+    },
+    {
+      "name": "Massif du Montious",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "communes": "Bordères-Louron",
+      "classification_year": "2020",
+      "area_ha": "738",
+      "code": "RNR326"
+    },
+    {
+      "name": "Massif du Pibeste-Aoulhet",
+      "region": "Occitanie",
+      "department": "Hautes-Pyrénées",
+      "communes": "Agos-Vidalos, Omex, Ouzous, Saint-Pé-de-Bigorre, Salles, Sère-en-Lavedan, Ségus, Viger",
+      "classification_year": "1994",
+      "area_ha": "5110,02",
+      "code": "RNR241"
+    },
+    {
+      "name": "Marais de Bonnefont",
+      "region": "Occitanie",
+      "department": "Lot",
+      "communes": "Mayrinhac-Lentour",
+      "classification_year": "2011",
+      "area_ha": "42",
+      "code": "RNR226"
+    },
+    {
+      "name": "Nyer",
+      "region": "Occitanie",
+      "department": "Pyrénées-Orientales",
+      "communes": "Nyer",
+      "classification_year": "2007",
+      "area_ha": "2192",
+      "code": "RNR128"
+    },
+    {
+      "name": "Cambounet-sur-le-Sor",
+      "region": "Occitanie",
+      "department": "Tarn",
+      "communes": "Cambounet-sur-le-Sor, Saix",
+      "classification_year": "2013",
+      "area_ha": "30,87",
+      "code": "RNR272"
+    },
+    {
+      "name": "Marine du Prêcheur - Albert Falco",
+      "region": "Martinique",
+      "department": "Martinique",
+      "communes": "Le Prêcheur",
+      "classification_year": "2014",
+      "area_ha": "603",
+      "code": "RNR291"
+    },
+    {
+      "name": "Prairies humides de la ferme du Moulin Fontaine",
+      "region": "Hauts-de-France",
+      "department": "Aisne",
+      "communes": "Any-Martin-Rieux",
+      "classification_year": "2014",
+      "area_ha": "38,06",
+      "code": "RNR278"
+    },
+    {
+      "name": "Coteaux du Chemin des Dames",
+      "region": "Hauts-de-France",
+      "department": "Aisne",
+      "communes": "Aizelles, Chermizy-Ailles, Chevregny, Montchâlons, Moulins, Neuville-sur-Ailette, Œuilly, Paissy, Sainte-Croix",
+      "classification_year": "2014",
+      "area_ha": "47,59",
+      "code": "RNR305"
+    },
+    {
+      "name": "Annelles, Lains et Pont Pinnet",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Roost-Warendin",
+      "classification_year": "2010",
+      "area_ha": "14,59",
+      "code": "RNR222"
+    },
+    {
+      "name": "Bois d'Encade",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Bettrechies, Gussignies",
+      "classification_year": "2008",
+      "area_ha": "2,14",
+      "code": "RNR169"
+    },
+    {
+      "name": "Carrière des Nerviens",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Bavay, Saint-Waast",
+      "classification_year": "2009",
+      "area_ha": "3,11",
+      "code": "RNR200"
+    },
+    {
+      "name": "Escaut rivière",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Proville",
+      "classification_year": "2011",
+      "area_ha": "59,44",
+      "code": "RNR236"
+    },
+    {
+      "name": "Grande-Synthe",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Grande-Synthe, Mardyck",
+      "classification_year": "2015",
+      "area_ha": "174",
+      "code": "RNR310"
+    },
+    {
+      "name": "Le Héron",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Forest-sur-Marque, Villeneuve-d'Ascq",
+      "classification_year": "2012",
+      "area_ha": "73,20",
+      "code": "RNR120"
+    },
+    {
+      "name": "Marais de Wagnonville",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Douai, Flers-en-Escrebieux",
+      "classification_year": "2007",
+      "area_ha": "20,31",
+      "code": "RNR23"
+    },
+    {
+      "name": "Mont de Baives",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Baives",
+      "classification_year": "2009",
+      "area_ha": "18,82",
+      "code": "RNR121"
+    },
+    {
+      "name": "Pantegnies",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Pont-sur-Sambre",
+      "classification_year": "2013",
+      "area_ha": "36,68",
+      "code": "RNR263"
+    },
+    {
+      "name": "Prairies du Schoubrouck",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Noordpeene",
+      "classification_year": "2012",
+      "area_ha": "10,30",
+      "code": "RNR252"
+    },
+    {
+      "name": "Prairies du val de Sambre",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Maroilles, Locquignol",
+      "classification_year": "2012",
+      "area_ha": "49,37",
+      "code": "RNR254"
+    },
+    {
+      "name": "Pré des Nonnettes",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Marchiennes",
+      "classification_year": "2008",
+      "area_ha": "17,28",
+      "code": "RNR22"
+    },
+    {
+      "name": "Tourbière de Vred",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Vred",
+      "classification_year": "2008",
+      "area_ha": "40,95",
+      "code": "RNR21"
+    },
+    {
+      "name": "Vallon de la Petite Becque",
+      "region": "Hauts-de-France",
+      "department": "Nord",
+      "communes": "Herzeele",
+      "classification_year": "2010",
+      "area_ha": "1,0",
+      "code": "RNR223"
+    },
+    {
+      "name": "Larris et tourbières de Saint-Pierre-es-Champs",
+      "region": "Hauts-de-France",
+      "department": "Oise",
+      "communes": "Saint-Pierre-es-Champs",
+      "classification_year": "2010",
+      "area_ha": "79,43",
+      "code": "RNR11"
+    },
+    {
+      "name": "Anciennes carrières de Cléty",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Cléty",
+      "classification_year": "2011",
+      "area_ha": "2,04",
+      "code": "RNR233"
+    },
+    {
+      "name": "Forteresse de Mimoyecques",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Landrethun-le-Nord",
+      "classification_year": "2012",
+      "area_ha": "1,57",
+      "code": "RNR253"
+    },
+    {
+      "name": "Marais de Cambrin, Annequin, Cuinchy et Festubert",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Cambrin",
+      "classification_year": "2009",
+      "area_ha": "74,15",
+      "code": "RNR199"
+    },
+    {
+      "name": "Marais de Condette",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Condette",
+      "classification_year": "2009",
+      "area_ha": "33,16",
+      "code": "RNR198"
+    },
+    {
+      "name": "Marais de la Grenouillère",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Auchy-lès-Hesdin",
+      "classification_year": "2007",
+      "area_ha": "16,63",
+      "code": "RNR147"
+    },
+    {
+      "name": "Molinet",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Samer",
+      "classification_year": "2009",
+      "area_ha": "6,72",
+      "code": "RNR4"
+    },
+    {
+      "name": "Mont de Couple",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Audembert",
+      "classification_year": "2011",
+      "area_ha": "13,6",
+      "code": "RNR235"
+    },
+    {
+      "name": "Plateau des landes",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Blendecques, Helfaut, Heuringhem, Racquinghem",
+      "classification_year": "2009",
+      "area_ha": "181,14",
+      "code": "RNR210"
+    },
+    {
+      "name": "Pont d'Ardres",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Ardres",
+      "classification_year": "2012",
+      "area_ha": "66,28",
+      "code": "RNR255"
+    },
+    {
+      "name": "Pré communal d'Ambleteuse",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Ambleteuse",
+      "classification_year": "2012",
+      "area_ha": "60,54",
+      "code": "RNR240"
+    },
+    {
+      "name": "Prés du moulin Madame",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Sailly-sur-la-Lys",
+      "classification_year": "2015",
+      "area_ha": "8,52",
+      "code": "RNR283"
+    },
+    {
+      "name": "Pâture Mille trous",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Auxi-le-Château",
+      "classification_year": "2007",
+      "area_ha": "6,64",
+      "code": "RNR29"
+    },
+    {
+      "name": "Riez de Nœux-les-Auxi",
+      "region": "Hauts-de-France",
+      "department": "Pas-de-Calais",
+      "communes": "Nœux-lès-Auxi",
+      "classification_year": "2007",
+      "area_ha": "8,27",
+      "code": "RNR143"
+    },
+    {
+      "name": "Bois des Agneux",
+      "region": "Hauts-de-France",
+      "department": "Somme",
+      "communes": "Rue",
+      "classification_year": "2015",
+      "area_ha": "25,55",
+      "code": "RNR311"
+    },
+    {
+      "name": "Anciennes carrières d'Orival",
+      "region": "Normandie",
+      "department": "Calvados",
+      "communes": "Amblie",
+      "classification_year": "2008",
+      "area_ha": "19,32",
+      "code": "RNR189"
+    },
+    {
+      "name": "Marais de la Taute",
+      "region": "Normandie",
+      "department": "Manche",
+      "communes": "Graignes, Montmartin-en-Graignes, Saint-André-de-Bohon, Saint-Hilaire-Petitville",
+      "classification_year": "2011",
+      "area_ha": "147",
+      "code": "RNR231"
+    },
+    {
+      "name": "Clairière forestière de Bresolettes",
+      "region": "Normandie",
+      "department": "Orne",
+      "communes": "Bresolettes, Bubertré, Prépotin, Randonnai",
+      "classification_year": "2010",
+      "area_ha": "780",
+      "code": "RNR224"
+    },
+    {
+      "name": "RNR géologique de Normandie-Maine",
+      "region": "Normandie",
+      "department": "Orne",
+      "communes": "Saint-Hilaire-la-Gérard",
+      "classification_year": "2009",
+      "area_ha": "0,58",
+      "code": "RNR216"
+    },
+    {
+      "name": "Pierriers de Normandie",
+      "region": "Normandie",
+      "department": "Orne",
+      "communes": "Bagnoles de l'Orne Normandie",
+      "classification_year": "2018",
+      "area_ha": "0,87",
+      "code": "RNR321"
+    },
+    {
+      "name": "Côte de la Fontaine",
+      "region": "Normandie",
+      "department": "Seine-Maritime",
+      "communes": "Hénouville",
+      "classification_year": "2015",
+      "area_ha": "12.21",
+      "code": "RNR298"
+    },
+    {
+      "name": "Bocage humide des Cailleries",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "communes": "Saint-Colomban",
+      "classification_year": "2012",
+      "area_ha": "18,16",
+      "code": "RNR258"
+    },
+    {
+      "name": "Lac de Grand-Lieu",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "communes": "Saint-Philbert-de-Grand-Lieu",
+      "classification_year": "2008",
+      "area_ha": "655,79",
+      "code": "RNR191"
+    },
+    {
+      "name": "Marais de Brière",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "communes": "Saint Joachim, Saint-Malo-de-Guersac",
+      "classification_year": "2013",
+      "area_ha": "835,77",
+      "code": "RNR257"
+    },
+    {
+      "name": "Pointe Saint-Gildas",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "communes": "Préfailles",
+      "classification_year": "2014",
+      "area_ha": "11,50",
+      "code": "RNR276"
+    },
+    {
+      "name": "Tourbière de Logné",
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "communes": "Carquefou, Sucé-sur-Erdre",
+      "classification_year": "2011",
+      "area_ha": "70,64",
+      "code": "RNR229"
+    },
+    {
+      "name": "Basses-Brosses et Chevalleries",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "communes": "Bouchemaine",
+      "classification_year": "2012",
+      "area_ha": "90,0",
+      "code": "RNR259"
+    },
+    {
+      "name": "Champagne de Méron",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "communes": "Montreuil-Bellay",
+      "classification_year": "2023",
+      "area_ha": "146,07",
+      "code": "RNR337"
+    },
+    {
+      "name": "Coteaux du Pont-Barré",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "communes": "Beaulieu-sur-Layon",
+      "classification_year": "2009",
+      "area_ha": "27,40",
+      "code": "RNR58"
+    },
+    {
+      "name": "Étang et boisements de Joreau",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "communes": "Chênehutte-Trèves-Cunault, Gennes",
+      "classification_year": "2015",
+      "area_ha": "92",
+      "code": "RNR297"
+    },
+    {
+      "name": "Ferme de la Chauffetière",
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "communes": "Drain",
+      "classification_year": "2008",
+      "area_ha": "30",
+      "code": "RNR193"
+    },
+    {
+      "name": "Landes et tourbière des Égoutelles",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "communes": "Villepail",
+      "classification_year": "2009",
+      "area_ha": "1,25",
+      "code": "RNR213"
+    },
+    {
+      "name": "Mont des Avaloirs",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "communes": "Boulay-les-Ifs, Pré-en-Pail-Saint-Samson",
+      "classification_year": "2020",
+      "area_ha": "321,06",
+      "code": "RNR327"
+    },
+    {
+      "name": "Prairie et boisement humides des Bizeuls",
+      "region": "Pays de la Loire",
+      "department": "Mayenne",
+      "communes": "Ernée",
+      "classification_year": "2019",
+      "area_ha": "4,43",
+      "code": "RNR322"
+    },
+    {
+      "name": "Bas-marais tourbeux de la Basse Goulandière",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "communes": "Parigné-l'Évêque",
+      "classification_year": "2011",
+      "area_ha": "38",
+      "code": "RNR230"
+    },
+    {
+      "name": "Coteau et plateau de Tessé",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "communes": "Villaines-la-Carelle",
+      "classification_year": "2009",
+      "area_ha": "5,57",
+      "code": "RNR214"
+    },
+    {
+      "name": "Coteau et prairies des Caforts",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "communes": "Luché-Pringé",
+      "classification_year": "2009",
+      "area_ha": "6,35",
+      "code": "RNR215"
+    },
+    {
+      "name": "Marais de Cré-sur-Loir et La Flèche",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "communes": "Cré-sur-Loir, La Flèche",
+      "classification_year": "2008",
+      "area_ha": "53,11",
+      "code": "RNR188"
+    },
+    {
+      "name": "Prairies et roselière des Dureaux",
+      "region": "Pays de la Loire",
+      "department": "Sarthe",
+      "communes": "Vaas",
+      "classification_year": "2009",
+      "area_ha": "25,23",
+      "code": "RNR166"
+    },
+    {
+      "name": "Ferme de Choisy",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "communes": "Saint-Michel-en-l'Herm",
+      "classification_year": "2012",
+      "area_ha": "84,04",
+      "code": "RNR261"
+    },
+    {
+      "name": "Marais du Bout de Sac",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "communes": "Beauvoir-sur-Mer",
+      "classification_year": "2025",
+      "area_ha": "187,1",
+      "code": "RNR344"
+    },
+    {
+      "name": "Marais communal du Poiré-sur-Velluire",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "communes": "Le Poiré-sur-Velluire",
+      "classification_year": "2012",
+      "area_ha": "240,95",
+      "code": "RNR260"
+    },
+    {
+      "name": "Marais de la Vacherie",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "communes": "Champagné-les-Marais",
+      "classification_year": "2008",
+      "area_ha": "181,27",
+      "code": "RNR192"
+    },
+    {
+      "name": "Polder de Sébastopol",
+      "region": "Pays de la Loire",
+      "department": "Vendée",
+      "communes": "Barbâtre",
+      "classification_year": "2008",
+      "area_ha": "133",
+      "code": "RNR185"
+    },
+    {
+      "name": "Saint-Maurin",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-de-Haute-Provence",
+      "communes": "La Palud-sur-Verdon",
+      "classification_year": "2009",
+      "area_ha": "24,75",
+      "code": "RNR212"
+    },
+    {
+      "name": "Gorges de Daluis",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "communes": "Daluis, Guillaumes",
+      "classification_year": "2012",
+      "area_ha": "1082,18",
+      "code": "RNR262"
+    },
+    {
+      "name": "L'Ilon",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "communes": "Arles, Paradou",
+      "classification_year": "2012",
+      "area_ha": "175,97",
+      "code": "RNR247"
+    },
+    {
+      "name": "Poitevine-Regarde-Venir",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "communes": "Grans",
+      "classification_year": "2009",
+      "area_ha": "220,71",
+      "code": "RNR6"
+    },
+    {
+      "name": "Pourra - Domaine du Ranquet",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "communes": "Port-de-Bouc, Saint-Mitre-les-Remparts",
+      "classification_year": "2020",
+      "area_ha": "315,29",
+      "code": "RNR324"
+    },
+    {
+      "name": "Tour du Valat",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "communes": "Arles",
+      "classification_year": "2008",
+      "area_ha": "1844",
+      "code": "RNR1"
+    },
+    {
+      "name": "Baronnies Orientales",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Hautes-Alpes",
+      "communes": "Barret-sur-Méouge, Éourres, Salérans, Val Buëch-Méouge",
+      "classification_year": "2025",
+      "area_ha": "970,02",
+      "code": "RNR345"
+    },
+    {
+      "name": "Partias",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Hautes-Alpes",
+      "communes": "Puy-Saint-André",
+      "classification_year": "2009",
+      "area_ha": "685,94",
+      "code": "RNR94"
+    },
+    {
+      "name": "Ermitage-Escampeaux",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Vaucluse",
+      "communes": "Villes-sur-Auzon",
+      "classification_year": "2026",
+      "area_ha": "252,90",
+      "code": "RNR351"
+    }
+  ],
+  "meta": {
+    "title": "Réserves naturelles régionales de France - Free Download",
+    "description": "Liste des réserves naturelles régionales (RNR) de France, avec région, département, communes, année de classement, superficie et code. Contains 199 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Réserves naturelles régionales de France | ListBase",
+    "seo_description": "Download Réserves naturelles régionales de France — 199 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 199 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
