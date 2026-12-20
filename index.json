@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-19T02:24:13.457Z",
-  "total_datasets": 741,
-  "total_records": 1345359,
+  "generated": "2026-12-20T02:32:42.866Z",
+  "total_datasets": 742,
+  "total_records": 1345655,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -16208,6 +16208,29 @@
         "xlsx": {
           "name": "fr-conseil-constitutionnel-membres_FR.xlsx",
           "size": 7193
+        }
+      }
+    },
+    {
+      "id": "fr-conventions-collectives",
+      "name": "Conventions collectives en France (liste alphabétique)",
+      "category": "law",
+      "record_count": 296,
+      "columns": [
+        "brochure_number",
+        "title"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 36502,
+      "files": {
+        "csv": {
+          "name": "fr-conventions-collectives_FR.csv",
+          "size": 19208
+        },
+        "xlsx": {
+          "name": "fr-conventions-collectives_FR.xlsx",
+          "size": 17121
         }
       }
     },
