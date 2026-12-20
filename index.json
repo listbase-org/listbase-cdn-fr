@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-20T02:32:42.866Z",
-  "total_datasets": 742,
-  "total_records": 1345655,
+  "generated": "2026-12-20T02:32:52.112Z",
+  "total_datasets": 743,
+  "total_records": 1345727,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -16580,6 +16580,30 @@
         "xlsx": {
           "name": "fr-festivals-de-musique_FR.xlsx",
           "size": 56536
+        }
+      }
+    },
+    {
+      "id": "fr-instruments-de-musique",
+      "name": "Instruments de musique de France",
+      "category": "music",
+      "record_count": 72,
+      "columns": [
+        "family",
+        "type",
+        "instrument"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8998,
+      "files": {
+        "csv": {
+          "name": "fr-instruments-de-musique_FR.csv",
+          "size": 3019
+        },
+        "xlsx": {
+          "name": "fr-instruments-de-musique_FR.xlsx",
+          "size": 8295
         }
       }
     },
