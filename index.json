@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-20T02:32:52.112Z",
-  "total_datasets": 743,
-  "total_records": 1345727,
+  "generated": "2026-12-21T02:25:16.548Z",
+  "total_datasets": 744,
+  "total_records": 1347096,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -15983,6 +15983,29 @@
         "xlsx": {
           "name": "fr-langues-regionales-locuteurs_FR.xlsx",
           "size": 7042
+        }
+      }
+    },
+    {
+      "id": "fr-locutions-latines",
+      "name": "Locutions latines et leur traduction en français",
+      "category": "language",
+      "record_count": 1369,
+      "columns": [
+        "locution",
+        "translation_fr"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_locutions_latines",
+      "updated": "2026-12",
+      "size": 161183,
+      "files": {
+        "csv": {
+          "name": "fr-locutions-latines_FR.csv",
+          "size": 83059
+        },
+        "xlsx": {
+          "name": "fr-locutions-latines_FR.xlsx",
+          "size": 58953
         }
       }
     },
