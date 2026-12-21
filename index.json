@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-21T02:25:26.329Z",
-  "total_datasets": 745,
-  "total_records": 1347336,
+  "generated": "2026-12-21T02:25:34.533Z",
+  "total_datasets": 746,
+  "total_records": 1347437,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -21132,6 +21132,29 @@
         "xlsx": {
           "name": "fr-representativite-syndicale_FR.xlsx",
           "size": 8059
+        }
+      }
+    },
+    {
+      "id": "fr-zones-franches-urbaines",
+      "name": "Zones franches urbaines (ZFU) en France : villes et quartiers",
+      "category": "society",
+      "record_count": 101,
+      "columns": [
+        "city",
+        "districts"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_zones_franches_urbaines",
+      "updated": "2026-12",
+      "size": 12046,
+      "files": {
+        "csv": {
+          "name": "fr-zones-franches-urbaines_FR.csv",
+          "size": 5746
+        },
+        "xlsx": {
+          "name": "fr-zones-franches-urbaines_FR.xlsx",
+          "size": 10871
         }
       }
     },
