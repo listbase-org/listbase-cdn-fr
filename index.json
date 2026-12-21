@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-21T02:25:16.548Z",
-  "total_datasets": 744,
-  "total_records": 1347096,
+  "generated": "2026-12-21T02:25:26.329Z",
+  "total_datasets": 745,
+  "total_records": 1347336,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -16839,6 +16839,30 @@
         "xlsx": {
           "name": "fr-ministres-interieur-ve-republique_FR.xlsx",
           "size": 10088
+        }
+      }
+    },
+    {
+      "id": "fr-partis-politiques",
+      "name": "Partis politiques en France",
+      "category": "politics",
+      "record_count": 240,
+      "columns": [
+        "party",
+        "orientation",
+        "scope"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_partis_politiques_en_France",
+      "updated": "2026-12",
+      "size": 61923,
+      "files": {
+        "csv": {
+          "name": "fr-partis-politiques_FR.csv",
+          "size": 44593
+        },
+        "xlsx": {
+          "name": "fr-partis-politiques_FR.xlsx",
+          "size": 21034
         }
       }
     },
