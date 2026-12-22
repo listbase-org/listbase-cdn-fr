@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-22T02:31:46.190Z",
-  "total_datasets": 748,
-  "total_records": 1349910,
+  "generated": "2026-12-22T02:31:49.208Z",
+  "total_datasets": 749,
+  "total_records": 1349950,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -762,6 +762,29 @@
         "xlsx": {
           "name": "fr-creations-entreprises-par-departement-2025_FR.xlsx",
           "size": 12682
+        }
+      }
+    },
+    {
+      "id": "fr-entreprises-travaux-publics",
+      "name": "Entreprises françaises de travaux publics (BTP)",
+      "category": "economy",
+      "record_count": 40,
+      "columns": [
+        "company",
+        "note"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 3989,
+      "files": {
+        "csv": {
+          "name": "fr-entreprises-travaux-publics_FR.csv",
+          "size": 871
+        },
+        "xlsx": {
+          "name": "fr-entreprises-travaux-publics_FR.xlsx",
+          "size": 7609
         }
       }
     },
