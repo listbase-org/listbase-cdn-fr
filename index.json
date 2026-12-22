@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-21T02:25:34.533Z",
-  "total_datasets": 746,
-  "total_records": 1347437,
+  "generated": "2026-12-22T02:31:43.075Z",
+  "total_datasets": 747,
+  "total_records": 1349827,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -15627,6 +15627,33 @@
         "xlsx": {
           "name": "fr-ufr-de-medecine_FR.xlsx",
           "size": 8209
+        }
+      }
+    },
+    {
+      "id": "fr-batailles-histoire-de-france",
+      "name": "Batailles de l'histoire de France",
+      "category": "history",
+      "record_count": 2390,
+      "columns": [
+        "conflict",
+        "battle",
+        "date",
+        "place",
+        "outcome",
+        "treaty"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 537588,
+      "files": {
+        "csv": {
+          "name": "fr-batailles-histoire-de-france_FR.csv",
+          "size": 263525
+        },
+        "xlsx": {
+          "name": "fr-batailles-histoire-de-france_FR.xlsx",
+          "size": 104489
         }
       }
     },
