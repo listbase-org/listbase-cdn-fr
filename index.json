@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-22T02:31:43.075Z",
-  "total_datasets": 747,
-  "total_records": 1349827,
+  "generated": "2026-12-22T02:31:46.190Z",
+  "total_datasets": 748,
+  "total_records": 1349910,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -762,6 +762,28 @@
         "xlsx": {
           "name": "fr-creations-entreprises-par-departement-2025_FR.xlsx",
           "size": 12682
+        }
+      }
+    },
+    {
+      "id": "fr-fondations-entreprise",
+      "name": "Fondations d'entreprise françaises",
+      "category": "economy",
+      "record_count": 83,
+      "columns": [
+        "foundation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 6552,
+      "files": {
+        "csv": {
+          "name": "fr-fondations-entreprise_FR.csv",
+          "size": 2682
+        },
+        "xlsx": {
+          "name": "fr-fondations-entreprise_FR.xlsx",
+          "size": 8203
         }
       }
     },
