@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-22T02:31:49.208Z",
-  "total_datasets": 749,
-  "total_records": 1349950,
+  "generated": "2026-12-23T02:29:46.136Z",
+  "total_datasets": 750,
+  "total_records": 1350288,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -22402,6 +22402,31 @@
         "xlsx": {
           "name": "fr-plus-beaux-villages-de-france_FR.xlsx",
           "size": 11779
+        }
+      }
+    },
+    {
+      "id": "fr-stations-balneaires",
+      "name": "Stations balnéaires françaises",
+      "category": "tourism",
+      "record_count": 338,
+      "columns": [
+        "station",
+        "commune",
+        "côte",
+        "mer"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 50244,
+      "files": {
+        "csv": {
+          "name": "fr-stations-balneaires_FR.csv",
+          "size": 22517
+        },
+        "xlsx": {
+          "name": "fr-stations-balneaires_FR.xlsx",
+          "size": 16430
         }
       }
     },
