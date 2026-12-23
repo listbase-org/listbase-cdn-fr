@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-23T02:29:46.136Z",
-  "total_datasets": 750,
-  "total_records": 1350288,
+  "generated": "2026-12-23T02:29:56.284Z",
+  "total_datasets": 751,
+  "total_records": 1350496,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -22212,6 +22212,31 @@
         "xlsx": {
           "name": "fr-luxembourg-jours-feries-completos_FR.xlsx",
           "size": 108077
+        }
+      }
+    },
+    {
+      "id": "fr-casinos",
+      "name": "Casinos en France",
+      "category": "tourism",
+      "record_count": 208,
+      "columns": [
+        "casino",
+        "département",
+        "région",
+        "zone"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 36493,
+      "files": {
+        "csv": {
+          "name": "fr-casinos_FR.csv",
+          "size": 17644
+        },
+        "xlsx": {
+          "name": "fr-casinos_FR.xlsx",
+          "size": 13772
         }
       }
     },
