@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-23T02:29:56.284Z",
-  "total_datasets": 751,
-  "total_records": 1350496,
+  "generated": "2026-12-23T02:30:05.992Z",
+  "total_datasets": 752,
+  "total_records": 1350524,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -21649,6 +21649,28 @@
         "xlsx": {
           "name": "fr-couverture-fibre-ftth-par-departement-2026_FR.xlsx",
           "size": 10975
+        }
+      }
+    },
+    {
+      "id": "fr-emetteurs-tdf",
+      "name": "Émetteurs de Télédiffusion de France",
+      "category": "tech",
+      "record_count": 28,
+      "columns": [
+        "émetteur"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2796,
+      "files": {
+        "csv": {
+          "name": "fr-emetteurs-tdf_FR.csv",
+          "size": 795
+        },
+        "xlsx": {
+          "name": "fr-emetteurs-tdf_FR.xlsx",
+          "size": 7210
         }
       }
     },
