@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-24T02:19:45.603Z",
-  "total_datasets": 754,
-  "total_records": 1350861,
+  "generated": "2026-12-24T02:19:54.141Z",
+  "total_datasets": 755,
+  "total_records": 1351237,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2482,6 +2482,38 @@
         "xlsx": {
           "name": "fr-centrales-nucleaires_FR.xlsx",
           "size": 11774
+        }
+      }
+    },
+    {
+      "id": "fr-parcs-eoliens",
+      "name": "Parcs éoliens en France",
+      "category": "environment",
+      "record_count": 376,
+      "columns": [
+        "type",
+        "nom",
+        "site_ville",
+        "departement",
+        "region",
+        "demarrage",
+        "arret",
+        "turbines",
+        "capacite_mw",
+        "superficie_ha",
+        "production_gwh_an"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_parcs_éoliens_en_France",
+      "updated": "2026-12",
+      "size": 130092,
+      "files": {
+        "csv": {
+          "name": "fr-parcs-eoliens_FR.csv",
+          "size": 41503
+        },
+        "xlsx": {
+          "name": "fr-parcs-eoliens_FR.xlsx",
+          "size": 30195
         }
       }
     },
