@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-24T02:19:34.749Z",
-  "total_datasets": 753,
-  "total_records": 1350556,
+  "generated": "2026-12-24T02:19:45.603Z",
+  "total_datasets": 754,
+  "total_records": 1350861,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "environment",
@@ -2195,6 +2195,30 @@
         "xlsx": {
           "name": "fr-chaines-de-television_FR.xlsx",
           "size": 11996
+        }
+      }
+    },
+    {
+      "id": "fr-festivals-de-cinema",
+      "name": "Festivals de cinéma en France",
+      "category": "entertainment",
+      "record_count": 305,
+      "columns": [
+        "section",
+        "ville_ou_lieu",
+        "festival"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_festivals_de_cinéma_en_France",
+      "updated": "2026-12",
+      "size": 52563,
+      "files": {
+        "csv": {
+          "name": "fr-festivals-de-cinema_FR.csv",
+          "size": 28849
+        },
+        "xlsx": {
+          "name": "fr-festivals-de-cinema_FR.xlsx",
+          "size": 19640
         }
       }
     },
