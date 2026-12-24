@@ -1,0 +1,275 @@
+{
+  "id": "fr-stations-de-radio",
+  "name": "Stations de radio en France",
+  "title": "Stations de radio en France",
+  "description": "Principales stations de radio en France : chaîne, année de création, siège, commentaire historique et groupe propriétaire.",
+  "category": "entertainment",
+  "source": "https://fr.wikipedia.org/wiki/Liste_des_stations_de_radio_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Liste_des_stations_de_radio_en_France",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "chaine",
+      "label": "Chaine",
+      "type": "string"
+    },
+    {
+      "key": "creation",
+      "label": "Creation",
+      "type": "number"
+    },
+    {
+      "key": "siege",
+      "label": "Siege",
+      "type": "string"
+    },
+    {
+      "key": "commentaire",
+      "label": "Commentaire",
+      "type": "string"
+    },
+    {
+      "key": "groupe",
+      "label": "Groupe",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "chaine": "RFI",
+      "creation": "1975",
+      "siege": "Paris",
+      "commentaire": "Le Poste Colonial de 1931 à 1938, Paris Mondial de 1938 à 1940, RTF Radio Paris de 1945 à 1965, ORTF Radio Paris de 1965 à 1975.",
+      "groupe": "France Médias Monde"
+    },
+    {
+      "chaine": "France Inter",
+      "creation": "1947",
+      "siege": "Paris",
+      "commentaire": "Club d'Essai en 1947, Paris-Inter de 1947 à 1957, France I de 1957 à 1963, RTF Inter en 1963",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "France Musique",
+      "creation": "1954",
+      "siege": "Paris",
+      "commentaire": "Programme musical à modulation de fréquence de 1954 à 1959, France IV Haute-Fidélité de 1959 à 1963, RTF Haute Fidélité en 1963",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "France Culture",
+      "creation": "1963",
+      "siege": "Paris",
+      "commentaire": "Chaîne nationale de 1946 à 1958, France III de 1958 à 1963, RTF Promotion en 1963",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "FIP",
+      "creation": "1971",
+      "siege": "Paris",
+      "commentaire": "Depuis 1975, France Inter Paris. Constituée en réseau de radiodiffusion.",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "Ici",
+      "creation": "2000",
+      "siege": "Paris",
+      "commentaire": "Regroupement en réseau de radios locales. Programme national reprenant certaines infos à des horaires précises lors d'émissions (en soirée, la nuit et à midi). France Bleu de 2000 à 2025",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "France Info",
+      "creation": "1987",
+      "siege": "Paris",
+      "commentaire": "Radio d'information en continu.",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "Mouv'",
+      "creation": "1997",
+      "siege": "Paris",
+      "commentaire": "Radio à destination des jeunes, rap et hip-hop",
+      "groupe": "Radio France"
+    },
+    {
+      "chaine": "RTL",
+      "creation": "1933",
+      "siege": "Neuilly-sur-Seine",
+      "commentaire": "Radio Luxembourg de 1933 à 1966",
+      "groupe": "Groupe M6"
+    },
+    {
+      "chaine": "RTL2",
+      "creation": "1995",
+      "siege": "Neuilly-sur-Seine",
+      "commentaire": "Metropolys de 1984 à 1992, Aventure FM de 1987 à 1989, Maxximum de 1989 à 1992, M40 de 1992 à 1994,",
+      "groupe": "Groupe M6"
+    },
+    {
+      "chaine": "Fun Radio",
+      "creation": "1985",
+      "siege": "Neuilly-sur-Seine",
+      "commentaire": "",
+      "groupe": "Groupe M6"
+    },
+    {
+      "chaine": "Europe 1",
+      "creation": "1955",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "Lagardère News"
+    },
+    {
+      "chaine": "Europe 2",
+      "creation": "1986",
+      "siege": "Paris",
+      "commentaire": "Virgin Radio de 2008 à 2022",
+      "groupe": "Lagardère News"
+    },
+    {
+      "chaine": "RFM",
+      "creation": "1981",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "Lagardère News"
+    },
+    {
+      "chaine": "RMC",
+      "creation": "1943",
+      "siege": "Paris",
+      "commentaire": "Radio Monte-Carlo",
+      "groupe": "RMC BFM"
+    },
+    {
+      "chaine": "BFM Business",
+      "creation": "1991",
+      "siege": "Paris",
+      "commentaire": "BFM de 1992 à 2009 puis BFM Radio de 2009 à 2010.",
+      "groupe": "RMC BFM"
+    },
+    {
+      "chaine": "BFM Radio",
+      "creation": "2022",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "RMC BFM"
+    },
+    {
+      "chaine": "NRJ",
+      "creation": "1981",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "NRJ Group"
+    },
+    {
+      "chaine": "Rire et Chansons",
+      "creation": "1989",
+      "siege": "Paris",
+      "commentaire": "Pacific FM de 1986 à 1989",
+      "groupe": "NRJ Group"
+    },
+    {
+      "chaine": "Chérie FM",
+      "creation": "1987",
+      "siege": "Paris",
+      "commentaire": "Gilda de 1981 à 1987, puis Chérie FM de 1987 à 2017, et Chérie de 2017 à 2019",
+      "groupe": "NRJ Group"
+    },
+    {
+      "chaine": "Nostalgie",
+      "creation": "1983",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "NRJ Group"
+    },
+    {
+      "chaine": "Ado FM",
+      "creation": "1981",
+      "siege": "Paris",
+      "commentaire": "Ado FM de 1981 à 2017 et Swigg de 2017 à 2022",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Black Box",
+      "creation": "1991",
+      "siege": "Bordeaux",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Forum",
+      "creation": "1981",
+      "siege": "Orléans",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Latina",
+      "creation": "1982",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Vibration",
+      "creation": "1983",
+      "siege": "Orléans",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Voltage",
+      "creation": "1982",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Oüi FM",
+      "creation": "1987",
+      "siege": "Paris",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Wit FM",
+      "creation": "1988",
+      "siege": "Bègles",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Hit West",
+      "creation": "2001",
+      "siege": "Nantes",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Océane FM",
+      "creation": "1983",
+      "siege": "Lorient",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    },
+    {
+      "chaine": "Clazz",
+      "creation": "2019",
+      "siege": "Nantes",
+      "commentaire": "",
+      "groupe": "Groupe 1981"
+    }
+  ],
+  "meta": {
+    "title": "Stations de radio en France - Free Download",
+    "description": "Principales stations de radio en France : chaîne, année de création, siège, commentaire historique et groupe propriétaire. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stations de radio en France | ListBase",
+    "seo_description": "Download Stations de radio en France — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Liste_des_stations_de_radio_en_France"
+    ]
+  }
+}
