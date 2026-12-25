@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-25T02:18:49.704Z",
-  "total_datasets": 756,
-  "total_records": 1351844,
+  "generated": "2026-12-25T02:18:58.725Z",
+  "total_datasets": 757,
+  "total_records": 1352588,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -16700,6 +16700,29 @@
         "xlsx": {
           "name": "fr-compositeurs-d-opera-francais_FR.xlsx",
           "size": 10246
+        }
+      }
+    },
+    {
+      "id": "fr-compositeurs-francais",
+      "name": "Liste de compositeurs français",
+      "category": "music",
+      "record_count": 744,
+      "columns": [
+        "name",
+        "years"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_compositeurs_français",
+      "updated": "2026-12",
+      "size": 56179,
+      "files": {
+        "csv": {
+          "name": "fr-compositeurs-francais_FR.csv",
+          "size": 22832
+        },
+        "xlsx": {
+          "name": "fr-compositeurs-francais_FR.xlsx",
+          "size": 21666
         }
       }
     },
