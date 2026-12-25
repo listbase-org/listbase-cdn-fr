@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-24T02:19:54.141Z",
-  "total_datasets": 755,
-  "total_records": 1351237,
+  "generated": "2026-12-25T02:18:49.704Z",
+  "total_datasets": 756,
+  "total_records": 1351844,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -20792,6 +20792,32 @@
         "xlsx": {
           "name": "fr-elements-chimiques_FR.xlsx",
           "size": 15804
+        }
+      }
+    },
+    {
+      "id": "fr-inventions-francaises",
+      "name": "Liste d'inventions françaises",
+      "category": "science",
+      "record_count": 607,
+      "columns": [
+        "year",
+        "invention",
+        "inventor",
+        "period",
+        "entry"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_d'inventions_françaises",
+      "updated": "2026-12",
+      "size": 156070,
+      "files": {
+        "csv": {
+          "name": "fr-inventions-francaises_FR.csv",
+          "size": 94324
+        },
+        "xlsx": {
+          "name": "fr-inventions-francaises_FR.xlsx",
+          "size": 44785
         }
       }
     },
