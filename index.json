@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-25T02:18:58.725Z",
-  "total_datasets": 757,
-  "total_records": 1352588,
+  "generated": "2026-12-25T02:19:06.936Z",
+  "total_datasets": 758,
+  "total_records": 1352775,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3276,6 +3276,30 @@
         "xlsx": {
           "name": "fr-specialites-regionales-confiserie-chocolaterie_FR.xlsx",
           "size": 13448
+        }
+      }
+    },
+    {
+      "id": "fr-specialites-regionales-pains-viennoiseries",
+      "name": "Liste des spécialités régionales françaises de pains et de viennoiseries",
+      "category": "food",
+      "record_count": 187,
+      "columns": [
+        "name",
+        "region",
+        "department"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_spécialités_régionales_françaises_de_pains_et_de_viennoiseries",
+      "updated": "2026-12",
+      "size": 22761,
+      "files": {
+        "csv": {
+          "name": "fr-specialites-regionales-pains-viennoiseries_FR.csv",
+          "size": 8749
+        },
+        "xlsx": {
+          "name": "fr-specialites-regionales-pains-viennoiseries_FR.xlsx",
+          "size": 11904
         }
       }
     },
