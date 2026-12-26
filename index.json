@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-25T02:19:06.936Z",
-  "total_datasets": 758,
-  "total_records": 1352775,
+  "generated": "2026-12-26T02:59:49.379Z",
+  "total_datasets": 759,
+  "total_records": 1352789,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -23179,6 +23179,30 @@
         "xlsx": {
           "name": "fr-formats-papier-traditionnels_FR.xlsx",
           "size": 7773
+        }
+      }
+    },
+    {
+      "id": "fr-noms-regionaux-bouteilles-de-vin",
+      "name": "Noms régionaux des bouteilles de vin et leurs contenances",
+      "category": "units",
+      "record_count": 14,
+      "columns": [
+        "nom",
+        "volume",
+        "origine"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2676,
+      "files": {
+        "csv": {
+          "name": "fr-noms-regionaux-bouteilles-de-vin_FR.csv",
+          "size": 405
+        },
+        "xlsx": {
+          "name": "fr-noms-regionaux-bouteilles-de-vin_FR.xlsx",
+          "size": 7118
         }
       }
     },
