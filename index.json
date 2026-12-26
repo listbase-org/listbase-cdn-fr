@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-26T02:59:49.379Z",
-  "total_datasets": 759,
-  "total_records": 1352789,
+  "generated": "2026-12-26T02:59:58.992Z",
+  "total_datasets": 760,
+  "total_records": 1352899,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -16319,6 +16319,32 @@
         "xlsx": {
           "name": "fr-secretaires-perpetuels-academie-francaise_FR.xlsx",
           "size": 8643
+        }
+      }
+    },
+    {
+      "id": "fr-verlan-exemples",
+      "name": "Exemples de verlan : mot initial, découpage, inversion et troncation",
+      "category": "language",
+      "record_count": 110,
+      "columns": [
+        "mot_initial",
+        "modification_derniere_voyelle",
+        "decoupage",
+        "inversion",
+        "troncation"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21492,
+      "files": {
+        "csv": {
+          "name": "fr-verlan-exemples_FR.csv",
+          "size": 4930
+        },
+        "xlsx": {
+          "name": "fr-verlan-exemples_FR.xlsx",
+          "size": 11319
         }
       }
     },
