@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-26T02:59:58.992Z",
-  "total_datasets": 760,
-  "total_records": 1352899,
+  "generated": "2026-12-26T03:00:08.472Z",
+  "total_datasets": 761,
+  "total_records": 1352977,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2909,6 +2909,34 @@
         "xlsx": {
           "name": "fr-monnaies-de-la-france_FR.xlsx",
           "size": 7271
+        }
+      }
+    },
+    {
+      "id": "fr-monnaies-locales-complementaires",
+      "name": "Monnaies locales complémentaires en circulation en France",
+      "category": "finance",
+      "record_count": 78,
+      "columns": [
+        "nom",
+        "lieu",
+        "region",
+        "nombre_prestataires",
+        "unites_en_circulation",
+        "utilisateurs",
+        "date_lancement"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 22775,
+      "files": {
+        "csv": {
+          "name": "fr-monnaies-locales-complementaires_FR.csv",
+          "size": 7837
+        },
+        "xlsx": {
+          "name": "fr-monnaies-locales-complementaires_FR.xlsx",
+          "size": 12171
         }
       }
     },
