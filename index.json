@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-28T02:21:50.436Z",
-  "total_datasets": 762,
-  "total_records": 1353008,
+  "generated": "2026-12-28T02:21:59.459Z",
+  "total_datasets": 763,
+  "total_records": 1353040,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -16593,6 +16593,30 @@
         "xlsx": {
           "name": "fr-labels-et-protections-officiels_FR.xlsx",
           "size": 8650
+        }
+      }
+    },
+    {
+      "id": "fr-lois-organiques-constitution-1958",
+      "name": "Lois organiques prises en vertu de la Constitution française de 1958",
+      "category": "law",
+      "record_count": 32,
+      "columns": [
+        "constitution_article",
+        "subject",
+        "laws_and_latest_amendment"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11031,
+      "files": {
+        "csv": {
+          "name": "fr-lois-organiques-constitution-1958_FR.csv",
+          "size": 6308
+        },
+        "xlsx": {
+          "name": "fr-lois-organiques-constitution-1958_FR.xlsx",
+          "size": 8921
         }
       }
     },
