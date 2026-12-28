@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-26T03:00:08.472Z",
-  "total_datasets": 761,
-  "total_records": 1352977,
+  "generated": "2026-12-28T02:21:50.436Z",
+  "total_datasets": 762,
+  "total_records": 1353008,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "units",
@@ -22894,6 +22894,34 @@
         "xlsx": {
           "name": "fr-gares-les-plus-frequentees_FR.xlsx",
           "size": 44076
+        }
+      }
+    },
+    {
+      "id": "fr-lignes-de-metro-en-france",
+      "name": "Lignes de métro en France",
+      "category": "transport",
+      "record_count": 31,
+      "columns": [
+        "line",
+        "network",
+        "opening",
+        "stations",
+        "termini",
+        "length",
+        "communes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9522,
+      "files": {
+        "csv": {
+          "name": "fr-lignes-de-metro-en-france_FR.csv",
+          "size": 3629
+        },
+        "xlsx": {
+          "name": "fr-lignes-de-metro-en-france_FR.xlsx",
+          "size": 9097
         }
       }
     },

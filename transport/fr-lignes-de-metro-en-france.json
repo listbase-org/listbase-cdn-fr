@@ -1,0 +1,340 @@
+{
+  "id": "fr-lignes-de-metro-en-france",
+  "name": "Lignes de métro en France",
+  "title": "Lignes de métro en France",
+  "description": "Lignes de métro en service en France (Paris, Lyon, Marseille, Lille, Toulouse, Rennes, Orlyval, CDGVAL) avec réseau, date d'ouverture, nombre de stations, terminus et longueur.",
+  "category": "transport",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "line",
+      "label": "Line",
+      "type": "string"
+    },
+    {
+      "key": "network",
+      "label": "Network",
+      "type": "string"
+    },
+    {
+      "key": "opening",
+      "label": "Opening",
+      "type": "string"
+    },
+    {
+      "key": "stations",
+      "label": "Stations",
+      "type": "number"
+    },
+    {
+      "key": "termini",
+      "label": "Termini",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    },
+    {
+      "key": "communes",
+      "label": "Communes",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "line": "Ligne 1 du métro de Paris",
+      "network": "Paris",
+      "opening": "19 juillet 1900",
+      "stations": "25",
+      "termini": "La Défense ↔ Château de Vincennes",
+      "length": "16,6 km",
+      "communes": "6"
+    },
+    {
+      "line": "Ligne 2 du métro de Paris",
+      "network": "Paris",
+      "opening": "13 décembre 1900",
+      "stations": "25",
+      "termini": "Porte Dauphine ↔ Nation",
+      "length": "12,4 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne 3 du métro de Paris",
+      "network": "Paris",
+      "opening": "19 octobre 1904",
+      "stations": "25",
+      "termini": "Pont de Levallois - Bécon ↔ Gallieni",
+      "length": "11,7 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne 5 du métro de Paris",
+      "network": "Paris",
+      "opening": "2 juin 1906",
+      "stations": "22",
+      "termini": "Bobigny - Pablo Picasso ↔ Place d'Italie",
+      "length": "14,6 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne 4 du métro de Paris",
+      "network": "Paris",
+      "opening": "21 avril 1908",
+      "stations": "29",
+      "termini": "Porte de Clignancourt ↔ Bagneux - Lucie Aubrac",
+      "length": "14,0 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne 6 du métro de Paris",
+      "network": "Paris",
+      "opening": "1 er mars 1909",
+      "stations": "28",
+      "termini": "Charles de Gaulle - Étoile ↔ Nation",
+      "length": "13,6 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne 7 du métro de Paris",
+      "network": "Paris",
+      "opening": "5 novembre 1910",
+      "stations": "38",
+      "termini": "La Courneuve - 8 Mai 1945 ↔ Villejuif - Louis Aragon / Mairie d'Ivry",
+      "length": "22,5 km",
+      "communes": "6"
+    },
+    {
+      "line": "Ligne 12 du métro de Paris",
+      "network": "Paris",
+      "opening": "5 novembre 1910",
+      "stations": "31",
+      "termini": "Mairie d'Aubervilliers ↔ Mairie d'Issy",
+      "length": "17,1 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne 13 du métro de Paris",
+      "network": "Paris",
+      "opening": "26 février 1911",
+      "stations": "32",
+      "termini": "Les Courtilles / Saint-Denis - Université ↔ Châtillon - Montrouge",
+      "length": "24,4 km",
+      "communes": "9"
+    },
+    {
+      "line": "Ligne 8 du métro de Paris",
+      "network": "Paris",
+      "opening": "13 juillet 1913",
+      "stations": "38",
+      "termini": "Balard ↔ Pointe du Lac",
+      "length": "23,4 km",
+      "communes": "4"
+    },
+    {
+      "line": "Ligne 9 du métro de Paris",
+      "network": "Paris",
+      "opening": "8 novembre 1922",
+      "stations": "37",
+      "termini": "Pont de Sèvres ↔ Mairie de Montreuil",
+      "length": "19,6 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne 10 du métro de Paris",
+      "network": "Paris",
+      "opening": "30 décembre 1923",
+      "stations": "23",
+      "termini": "Boulogne - Pont de Saint-Cloud ↔ Gare d'Austerlitz",
+      "length": "11,7 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne 11 du métro de Paris",
+      "network": "Paris",
+      "opening": "28 avril 1935",
+      "stations": "19",
+      "termini": "Châtelet ↔ Rosny-Bois-Perrier",
+      "length": "11,7 km",
+      "communes": "6"
+    },
+    {
+      "line": "Ligne 7bis du métro de Paris",
+      "network": "Paris",
+      "opening": "3 décembre 1967",
+      "stations": "8",
+      "termini": "Louis Blanc ↔ Pré-Saint-Gervais",
+      "length": "3,1 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne 3bis du métro de Paris",
+      "network": "Paris",
+      "opening": "27 mars 1971",
+      "stations": "4",
+      "termini": "Gambetta ↔ Porte des Lilas",
+      "length": "1,3 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne C du métro de Lyon",
+      "network": "Lyon",
+      "opening": "9 décembre 1974",
+      "stations": "5",
+      "termini": "Hôtel de Ville - Louis Pradel ↔ Cuire",
+      "length": "2,4 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne 1 du métro de Marseille",
+      "network": "Marseille",
+      "opening": "26 novembre 1977",
+      "stations": "18",
+      "termini": "La Rose - Technopôle de Château-Gombert ↔ La Fourragère",
+      "length": "12,9 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne A du métro de Lyon",
+      "network": "Lyon",
+      "opening": "2 mai 1978",
+      "stations": "14",
+      "termini": "Perrache ↔ Vaulx-en-Velin - La Soie",
+      "length": "9,3 km",
+      "communes": "3"
+    },
+    {
+      "line": "Ligne B du métro de Lyon",
+      "network": "Lyon",
+      "opening": "2 mai 1978",
+      "stations": "12",
+      "termini": "Charpennes - Charles Hernu ↔ Saint-Genis-Laval Hôpital Lyon Sud",
+      "length": "10,2 km",
+      "communes": "4"
+    },
+    {
+      "line": "Ligne 1 du métro de Lille",
+      "network": "Lille",
+      "opening": "25 avril 1983",
+      "stations": "18",
+      "termini": "Quatre Cantons - Stade Pierre-Mauroy ↔ CHU - Eurasanté",
+      "length": "12,5 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne 2 du métro de Marseille",
+      "network": "Marseille",
+      "opening": "3 mars 1984",
+      "stations": "13",
+      "termini": "Gèze ↔ Sainte-Marguerite - Dromel",
+      "length": "9,8 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne 2 du métro de Lille",
+      "network": "Lille",
+      "opening": "1 er avril 1989",
+      "stations": "44",
+      "termini": "Saint-Philibert ↔ CH Dron",
+      "length": "31,1 km",
+      "communes": "8"
+    },
+    {
+      "line": "Ligne D du métro de Lyon",
+      "network": "Lyon",
+      "opening": "9 septembre 1991",
+      "stations": "15",
+      "termini": "Gare de Vaise - Gérard Collomb ↔ Gare de Vénissieux",
+      "length": "12,6 km",
+      "communes": "2"
+    },
+    {
+      "line": "Orlyval",
+      "network": "Orlyval",
+      "opening": "2 octobre 1991",
+      "stations": "3",
+      "termini": "Antony ↔ Orly 4",
+      "length": "7,3 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne A du métro de Toulouse",
+      "network": "Toulouse",
+      "opening": "26 juin 1993",
+      "stations": "18",
+      "termini": "Basso Cambo ↔ Balma – Gramont",
+      "length": "12,5 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne 14 du métro de Paris",
+      "network": "Paris",
+      "opening": "15 octobre 1998",
+      "stations": "21",
+      "termini": "Saint-Denis Pleyel ↔ Aéroport d'Orly",
+      "length": "27,8 km",
+      "communes": "11"
+    },
+    {
+      "line": "Ligne a du métro de Rennes",
+      "network": "Rennes",
+      "opening": "15 mars 2002",
+      "stations": "15",
+      "termini": "J.F. Kennedy ↔ La Poterie",
+      "length": "9,4 km",
+      "communes": "1"
+    },
+    {
+      "line": "CDGVAL 1",
+      "network": "CDGVAL",
+      "opening": "3 avril 2007",
+      "stations": "5",
+      "termini": "Terminal 1 ↔ Terminal 2E",
+      "length": "3,5 km",
+      "communes": "4"
+    },
+    {
+      "line": "CDGVAL 2",
+      "network": "CDGVAL",
+      "opening": "27 juin 2007",
+      "stations": "3",
+      "termini": "Satellite S4 ↔ Terminal 2E",
+      "length": "1,3 km",
+      "communes": "1"
+    },
+    {
+      "line": "Ligne B du métro de Toulouse",
+      "network": "Toulouse",
+      "opening": "30 juin 2007",
+      "stations": "20",
+      "termini": "Borderouge ↔ Ramonville",
+      "length": "15,7 km",
+      "communes": "2"
+    },
+    {
+      "line": "Ligne b du métro de Rennes",
+      "network": "Rennes",
+      "opening": "20 septembre 2022",
+      "stations": "15",
+      "termini": "Saint-Jacques - Gaîté ↔ Cesson - Viasilva",
+      "length": "14,1 km",
+      "communes": "3"
+    }
+  ],
+  "meta": {
+    "title": "Lignes de métro en France - Free Download",
+    "description": "Lignes de métro en service en France (Paris, Lyon, Marseille, Lille, Toulouse, Rennes, Orlyval, CDGVAL) avec réseau, date d'ouverture, nombre de stations, terminus et longueur. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lignes de métro en France | ListBase",
+    "seo_description": "Download Lignes de métro en France — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
