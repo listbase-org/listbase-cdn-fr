@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-28T02:21:59.459Z",
-  "total_datasets": 763,
-  "total_records": 1353040,
+  "generated": "2026-12-28T02:22:09.074Z",
+  "total_datasets": 764,
+  "total_records": 1353124,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -15887,6 +15887,33 @@
         "xlsx": {
           "name": "fr-batailles-sieges-guerre-de-cent-ans_FR.xlsx",
           "size": 13683
+        }
+      }
+    },
+    {
+      "id": "fr-convois-de-la-deportation",
+      "name": "Convois de la déportation des Juifs de France",
+      "category": "history",
+      "record_count": 84,
+      "columns": [
+        "convoy",
+        "departure_date",
+        "departure_place",
+        "destination",
+        "deportees",
+        "survivors_1945"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21079,
+      "files": {
+        "csv": {
+          "name": "fr-convois-de-la-deportation_FR.csv",
+          "size": 7027
+        },
+        "xlsx": {
+          "name": "fr-convois-de-la-deportation_FR.xlsx",
+          "size": 10470
         }
       }
     },

@@ -1,0 +1,728 @@
+{
+  "id": "fr-convois-de-la-deportation",
+  "name": "Convois de la déportation des Juifs de France",
+  "title": "Convois de la déportation des Juifs de France",
+  "description": "Convois de déportation partis de France pendant la Seconde Guerre mondiale, avec date et lieu de départ, destination, nombre de déportés et de survivants en 1945.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 84,
+  "columns": [
+    {
+      "key": "convoy",
+      "label": "Convoy",
+      "type": "string"
+    },
+    {
+      "key": "departure_date",
+      "label": "Departure Date",
+      "type": "string"
+    },
+    {
+      "key": "departure_place",
+      "label": "Departure Place",
+      "type": "string"
+    },
+    {
+      "key": "destination",
+      "label": "Destination",
+      "type": "string"
+    },
+    {
+      "key": "deportees",
+      "label": "Deportees",
+      "type": "number"
+    },
+    {
+      "key": "survivors_1945",
+      "label": "Survivors 1945",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "convoy": "n o 1",
+      "departure_date": "27 mars 1942",
+      "departure_place": "Camp de Drancy et Camp de Royallieu",
+      "destination": "Auschwitz",
+      "deportees": "1115",
+      "survivors_1945": "37"
+    },
+    {
+      "convoy": "n o 2",
+      "departure_date": "5 juin 1942",
+      "departure_place": "Camp de Royallieu",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "41"
+    },
+    {
+      "convoy": "n o 3",
+      "departure_date": "22 juin 1942",
+      "departure_place": "Camp de Drancy (hommes), Camp des Tourelles (femmes)",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "24"
+    },
+    {
+      "convoy": "n o 4",
+      "departure_date": "25 juin 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "999",
+      "survivors_1945": "51"
+    },
+    {
+      "convoy": "n o 5",
+      "departure_date": "28 juin 1942",
+      "departure_place": "Camp de Beaune-la-Rolande",
+      "destination": "Auschwitz",
+      "deportees": "1 038",
+      "survivors_1945": "35"
+    },
+    {
+      "convoy": "n o 6",
+      "departure_date": "17 juillet 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "928",
+      "survivors_1945": "18"
+    },
+    {
+      "convoy": "n o 7",
+      "departure_date": "19 juillet 1942",
+      "departure_place": "Camp de Drancy (hommes), Camp des Tourelles (49 femmes)",
+      "destination": "Auschwitz",
+      "deportees": "999",
+      "survivors_1945": "16"
+    },
+    {
+      "convoy": "n o 8",
+      "departure_date": "20 juillet 1942",
+      "departure_place": "Angers",
+      "destination": "Auschwitz",
+      "deportees": "827",
+      "survivors_1945": "14"
+    },
+    {
+      "convoy": "n o 9",
+      "departure_date": "22 juillet 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "998",
+      "survivors_1945": "5"
+    },
+    {
+      "convoy": "n o 10",
+      "departure_date": "24 juillet 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "4"
+    },
+    {
+      "convoy": "n o 11",
+      "departure_date": "27 juillet 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "11 ou 12"
+    },
+    {
+      "convoy": "n o 12",
+      "departure_date": "29 juillet 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 001",
+      "survivors_1945": "5"
+    },
+    {
+      "convoy": "n o 13",
+      "departure_date": "31 juillet 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "1 049 dont 146 enfants",
+      "survivors_1945": "13"
+    },
+    {
+      "convoy": "n o 14",
+      "departure_date": "3 août 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "1 034",
+      "survivors_1945": "4"
+    },
+    {
+      "convoy": "n o 15",
+      "departure_date": "5 août 1942",
+      "departure_place": "Camp de Beaune-la-Rolande",
+      "destination": "Auschwitz",
+      "deportees": "1 014 dont 219 enfants",
+      "survivors_1945": "5"
+    },
+    {
+      "convoy": "n o 16",
+      "departure_date": "7 août 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "1 069 dont 298 enfants",
+      "survivors_1945": "6"
+    },
+    {
+      "convoy": "n o 17",
+      "departure_date": "10 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 006",
+      "survivors_1945": "1"
+    },
+    {
+      "convoy": "n o 18",
+      "departure_date": "12 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 007",
+      "survivors_1945": "10"
+    },
+    {
+      "convoy": "n o 19",
+      "departure_date": "14 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "991",
+      "survivors_1945": "1"
+    },
+    {
+      "convoy": "n o 20",
+      "departure_date": "17 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 581 enfants",
+      "survivors_1945": "3"
+    },
+    {
+      "convoy": "n o 21",
+      "departure_date": "19 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 452 enfants",
+      "survivors_1945": "5"
+    },
+    {
+      "convoy": "n o 22",
+      "departure_date": "21 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 606 enfants",
+      "survivors_1945": "7"
+    },
+    {
+      "convoy": "n o 23",
+      "departure_date": "24 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 580 enfants",
+      "survivors_1945": "3"
+    },
+    {
+      "convoy": "n o 24",
+      "departure_date": "26 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 002 dont 400 enfants",
+      "survivors_1945": "23"
+    },
+    {
+      "convoy": "n o 25",
+      "departure_date": "28 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 285 enfants",
+      "survivors_1945": "8"
+    },
+    {
+      "convoy": "n o 26",
+      "departure_date": "31 août 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 244 enfants",
+      "survivors_1945": "17"
+    },
+    {
+      "convoy": "n o 27",
+      "departure_date": "2 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "30"
+    },
+    {
+      "convoy": "n o 28",
+      "departure_date": "4 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 013",
+      "survivors_1945": "26"
+    },
+    {
+      "convoy": "n o 29",
+      "departure_date": "7 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "34"
+    },
+    {
+      "convoy": "n o 30",
+      "departure_date": "9 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "42"
+    },
+    {
+      "convoy": "n o 31",
+      "departure_date": "11 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "13"
+    },
+    {
+      "convoy": "n o 32",
+      "departure_date": "14 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "45"
+    },
+    {
+      "convoy": "n o 33",
+      "departure_date": "16 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 003",
+      "survivors_1945": "33"
+    },
+    {
+      "convoy": "n o 34",
+      "departure_date": "18 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "21"
+    },
+    {
+      "convoy": "n o 35",
+      "departure_date": "21 septembre 1942",
+      "departure_place": "Camp de Pithiviers",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "23"
+    },
+    {
+      "convoy": "n o 36",
+      "departure_date": "23 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 006",
+      "survivors_1945": "26"
+    },
+    {
+      "convoy": "n o 37",
+      "departure_date": "25 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 004",
+      "survivors_1945": "15"
+    },
+    {
+      "convoy": "n o 38",
+      "departure_date": "28 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "904",
+      "survivors_1945": "18"
+    },
+    {
+      "convoy": "n o 39",
+      "departure_date": "30 septembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "210",
+      "survivors_1945": "0"
+    },
+    {
+      "convoy": "n o 40",
+      "departure_date": "4 novembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "4"
+    },
+    {
+      "convoy": "n o 42",
+      "departure_date": "6 novembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 217 enfants",
+      "survivors_1945": "4"
+    },
+    {
+      "convoy": "n o 44",
+      "departure_date": "9 novembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000",
+      "survivors_1945": "15"
+    },
+    {
+      "convoy": "n o 45",
+      "departure_date": "11 novembre 1942",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "745",
+      "survivors_1945": "2"
+    },
+    {
+      "convoy": "n o 46",
+      "departure_date": "9 février 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 122 enfants",
+      "survivors_1945": "21 dont 7 femmes"
+    },
+    {
+      "convoy": "n o 47",
+      "departure_date": "11 février 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "998 dont 182 enfants",
+      "survivors_1945": "10 dont 1 femme"
+    },
+    {
+      "convoy": "n o 48",
+      "departure_date": "13 février 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 151 enfants",
+      "survivors_1945": "12 dont 1 femme"
+    },
+    {
+      "convoy": "n o 49",
+      "departure_date": "2 mars 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 33 enfants",
+      "survivors_1945": "6 dont 2 femmes"
+    },
+    {
+      "convoy": "n o 50",
+      "departure_date": "4 mars 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Majdanek",
+      "deportees": "1 000 dont 7 enfants",
+      "survivors_1945": "3"
+    },
+    {
+      "convoy": "n o 51",
+      "departure_date": "6 mars 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Majdanek",
+      "deportees": "998 dont 3 enfants",
+      "survivors_1945": "4"
+    },
+    {
+      "convoy": "n o 52",
+      "departure_date": "23 mars 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Sobibór",
+      "deportees": "994 dont 66 enfants",
+      "survivors_1945": "0"
+    },
+    {
+      "convoy": "n o 53",
+      "departure_date": "25 mars 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Sobibór",
+      "deportees": "1 008 dont 118 enfants",
+      "survivors_1945": "5"
+    },
+    {
+      "convoy": "n o 55",
+      "departure_date": "23 juin 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 018 dont 123 enfants",
+      "survivors_1945": "72 dont 37 femmes"
+    },
+    {
+      "convoy": "n o 57",
+      "departure_date": "18 juillet 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 137 enfants",
+      "survivors_1945": "43 dont 16 femmes"
+    },
+    {
+      "convoy": "n o 58",
+      "departure_date": "31 juillet 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 98 enfants",
+      "survivors_1945": "28 dont 18 femmes"
+    },
+    {
+      "convoy": "n o 59",
+      "departure_date": "2 septembre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 138 enfants",
+      "survivors_1945": "13 dont 3 femmes"
+    },
+    {
+      "convoy": "n o 60",
+      "departure_date": "7 octobre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 101 enfants",
+      "survivors_1945": "31 dont 2 femmes"
+    },
+    {
+      "convoy": "n o 61",
+      "departure_date": "28 octobre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 138 enfants",
+      "survivors_1945": "42 dont 3 femmes"
+    },
+    {
+      "convoy": "n o 62",
+      "departure_date": "20 novembre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 200 dont 150 enfants",
+      "survivors_1945": "29 dont 2 femmes"
+    },
+    {
+      "convoy": "n o 63",
+      "departure_date": "17 décembre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "850 dont 101 enfants",
+      "survivors_1945": "22 ou 29 dont 4 femmes"
+    },
+    {
+      "convoy": "n o 64",
+      "departure_date": "7 décembre 1943",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 155 enfants",
+      "survivors_1945": "42 dont 2 femmes"
+    },
+    {
+      "convoy": "n o 66",
+      "departure_date": "20 janvier 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 155 dont 203 enfants",
+      "survivors_1945": "47 dont 15 femmes"
+    },
+    {
+      "convoy": "n o 67",
+      "departure_date": "3 février 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 214 dont 188 enfants",
+      "survivors_1945": "26 dont 12 femmes"
+    },
+    {
+      "convoy": "n o 68",
+      "departure_date": "10 février 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 500 dont 295 enfants",
+      "survivors_1945": "42 dont 24 femmes"
+    },
+    {
+      "convoy": "n o 69",
+      "departure_date": "7 mars 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 501 dont 178 enfants",
+      "survivors_1945": "20 dont 5 femmes"
+    },
+    {
+      "convoy": "n o 70",
+      "departure_date": "27 mars 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 104 enfants",
+      "survivors_1945": "125 dont 60 femmes"
+    },
+    {
+      "convoy": "n o 71",
+      "departure_date": "13 avril 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 500 dont 289 enfants",
+      "survivors_1945": "105 dont 70 femmes"
+    },
+    {
+      "convoy": "n o 72",
+      "departure_date": "29 avril 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 004 dont 179 enfants",
+      "survivors_1945": "37 dont 25 femmes"
+    },
+    {
+      "convoy": "n o 73",
+      "departure_date": "15 mai 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Kaunas et, Reval [ Tallinn ]",
+      "deportees": "878 dont 38 enfants",
+      "survivors_1945": "22"
+    },
+    {
+      "convoy": "n o 74",
+      "departure_date": "20 mai 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 200 dont 188 enfants",
+      "survivors_1945": "157 dont 108 femmes"
+    },
+    {
+      "convoy": "n o 75",
+      "departure_date": "30 mai 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 000 dont 112 enfants",
+      "survivors_1945": "85 dont 51 femmes"
+    },
+    {
+      "convoy": "n o 76",
+      "departure_date": "30 juin 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 100 dont 161 enfants",
+      "survivors_1945": "167 dont 100 femmes"
+    },
+    {
+      "convoy": "n o 77",
+      "departure_date": "31 juillet 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Auschwitz",
+      "deportees": "1 300 dont 325 enfants",
+      "survivors_1945": "209 dont 141 femmes"
+    },
+    {
+      "convoy": "n o 78",
+      "departure_date": "11 août 1944",
+      "departure_place": "Lyon",
+      "destination": "Auschwitz",
+      "deportees": "750 dont 438 hommes, 300 femmes et 12 enfants",
+      "survivors_1945": "32 ou 157 dont 16 femmes"
+    },
+    {
+      "convoy": "n o 79",
+      "departure_date": "17 août 1944",
+      "departure_place": "Camp de Royallieu et Camp de Drancy",
+      "destination": "Buchenwald",
+      "deportees": "1 255",
+      "survivors_1945": "656, *****"
+    },
+    {
+      "convoy": "",
+      "departure_date": "11 septembre 1942",
+      "departure_place": "Lille",
+      "destination": "Camp de Malines, puis Auschwitz",
+      "deportees": "",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "80 (liste)",
+      "departure_date": "23 juillet 1944",
+      "departure_place": "Camp de Drancy",
+      "destination": "Bergen-Belsen",
+      "deportees": "257 dont 77 enfants",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "81 (liste)",
+      "departure_date": "30 juillet 1944",
+      "departure_place": "Camp de Noé, puis Toulouse",
+      "destination": "Buchenwald, puis Ravensbrück",
+      "deportees": "350 dont 27 enfants",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "82 (liste)",
+      "departure_date": "20 août 1944",
+      "departure_place": "Clermont-Ferrand",
+      "destination": "Auschwitz",
+      "deportees": "381 dont 68 juifs",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "Train de Loos",
+      "departure_date": "1 er septembre 1944",
+      "departure_place": "Tourcoing",
+      "destination": "Sachsenhausen",
+      "deportees": "870",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "",
+      "departure_date": "1 er septembre 1944",
+      "departure_place": "Belfort",
+      "destination": "Ravensbrück",
+      "deportees": "",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "",
+      "departure_date": "2 septembre 1944",
+      "departure_place": "Dijon",
+      "destination": "Dachau",
+      "deportees": "",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "",
+      "departure_date": "5 septembre 1944",
+      "departure_place": "Belfort",
+      "destination": "Buchenwald",
+      "deportees": "",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "",
+      "departure_date": "3 octobre 1944",
+      "departure_place": "Belfort",
+      "destination": "Buchenwald",
+      "deportees": "",
+      "survivors_1945": ""
+    },
+    {
+      "convoy": "",
+      "departure_date": "12 novembre 1944",
+      "departure_place": "Metz",
+      "destination": "Dachau",
+      "deportees": "",
+      "survivors_1945": ""
+    }
+  ],
+  "meta": {
+    "title": "Convois de la déportation des Juifs de France - Free Download",
+    "description": "Convois de déportation partis de France pendant la Seconde Guerre mondiale, avec date et lieu de départ, destination, nombre de déportés et de survivants en 1945. Contains 84 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Convois de la déportation des Juifs de France | ListBase",
+    "seo_description": "Download Convois de la déportation des Juifs de France — 84 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 84 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
