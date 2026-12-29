@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-29T02:28:25.243Z",
-  "total_datasets": 765,
-  "total_records": 1353163,
+  "generated": "2026-12-29T02:28:37.840Z",
+  "total_datasets": 766,
+  "total_records": 1353188,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -15651,6 +15651,29 @@
         "xlsx": {
           "name": "fr-hopitaux-ap-hp_FR.xlsx",
           "size": 8284
+        }
+      }
+    },
+    {
+      "id": "fr-hopitaux-militaires",
+      "name": "Hôpitaux militaires en France",
+      "category": "health",
+      "record_count": 25,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:H%C3%B4pital_militaire_en_France",
+      "updated": "2026-12",
+      "size": 8070,
+      "files": {
+        "csv": {
+          "name": "fr-hopitaux-militaires_FR.csv",
+          "size": 5482
+        },
+        "xlsx": {
+          "name": "fr-hopitaux-militaires_FR.xlsx",
+          "size": 8840
         }
       }
     },
