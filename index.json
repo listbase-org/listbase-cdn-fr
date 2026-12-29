@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-28T02:22:09.074Z",
-  "total_datasets": 764,
-  "total_records": 1353124,
+  "generated": "2026-12-29T02:28:25.243Z",
+  "total_datasets": 765,
+  "total_records": 1353163,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -21931,6 +21931,29 @@
         "xlsx": {
           "name": "fr-emetteurs-tdf_FR.xlsx",
           "size": 7210
+        }
+      }
+    },
+    {
+      "id": "fr-entreprises-informatiques",
+      "name": "Entreprises informatiques ayant leur siège en France",
+      "category": "tech",
+      "record_count": 39,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Entreprise_informatique_ayant_son_si%C3%A8ge_en_France",
+      "updated": "2026-12",
+      "size": 10102,
+      "files": {
+        "csv": {
+          "name": "fr-entreprises-informatiques_FR.csv",
+          "size": 6641
+        },
+        "xlsx": {
+          "name": "fr-entreprises-informatiques_FR.xlsx",
+          "size": 9659
         }
       }
     },
