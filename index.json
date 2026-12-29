@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-29T02:28:37.840Z",
-  "total_datasets": 766,
-  "total_records": 1353188,
+  "generated": "2026-12-29T02:28:49.467Z",
+  "total_datasets": 767,
+  "total_records": 1353199,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -17355,6 +17355,35 @@
         "xlsx": {
           "name": "fr-referendums-nationaux_FR.xlsx",
           "size": 8256
+        }
+      }
+    },
+    {
+      "id": "fr-seconds-tours-elections-presidentielles",
+      "name": "Seconds tours des élections présidentielles françaises sous la Ve République",
+      "category": "politics",
+      "record_count": 11,
+      "columns": [
+        "year",
+        "elected_president",
+        "winner_score",
+        "runner_up",
+        "runner_up_score",
+        "margin",
+        "debate_audience",
+        "turnout"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_%C3%A9lections_pr%C3%A9sidentielles_fran%C3%A7aises_sous_la_Cinqui%C3%A8me_R%C3%A9publique",
+      "updated": "2026-12",
+      "size": 5684,
+      "files": {
+        "csv": {
+          "name": "fr-seconds-tours-elections-presidentielles_FR.csv",
+          "size": 1259
+        },
+        "xlsx": {
+          "name": "fr-seconds-tours-elections-presidentielles_FR.xlsx",
+          "size": 7740
         }
       }
     },
