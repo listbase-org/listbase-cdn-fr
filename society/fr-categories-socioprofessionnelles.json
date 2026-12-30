@@ -1,0 +1,298 @@
+{
+  "id": "fr-categories-socioprofessionnelles",
+  "name": "Professions et catégories socioprofessionnelles en France",
+  "title": "Professions et catégories socioprofessionnelles en France",
+  "description": "Correspondance entre les groupes et les catégories de la nomenclature française des professions et catégories socioprofessionnelles.",
+  "category": "society",
+  "source": "https://fr.wikipedia.org/wiki/Professions_et_cat%C3%A9gories_socioprofessionnelles_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Professions_et_cat%C3%A9gories_socioprofessionnelles_en_France",
+  "updated": "2026-12",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "group_code",
+      "label": "Group Code",
+      "type": "number"
+    },
+    {
+      "key": "group_name",
+      "label": "Group Name",
+      "type": "string"
+    },
+    {
+      "key": "category_code",
+      "label": "Category Code",
+      "type": "number"
+    },
+    {
+      "key": "category_name",
+      "label": "Category Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group_code": "1",
+      "group_name": "Agriculteurs exploitants",
+      "category_code": "11",
+      "category_name": "Agriculteurs sur petite exploitation"
+    },
+    {
+      "group_code": "1",
+      "group_name": "Agriculteurs exploitants",
+      "category_code": "12",
+      "category_name": "Agriculteurs sur moyenne exploitation"
+    },
+    {
+      "group_code": "1",
+      "group_name": "Agriculteurs exploitants",
+      "category_code": "13",
+      "category_name": "Agriculteurs sur grande exploitation"
+    },
+    {
+      "group_code": "2",
+      "group_name": "Artisans, commerçants et chefs d’entreprise",
+      "category_code": "21",
+      "category_name": "Artisan"
+    },
+    {
+      "group_code": "2",
+      "group_name": "Artisans, commerçants et chefs d’entreprise",
+      "category_code": "22",
+      "category_name": "Commerçant et assimilés"
+    },
+    {
+      "group_code": "2",
+      "group_name": "Artisans, commerçants et chefs d’entreprise",
+      "category_code": "23",
+      "category_name": "Chefs d’entreprise de 10 salariés ou plus"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "31",
+      "category_name": "Professions libérales"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "33",
+      "category_name": "Cadres de la fonction publique"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "34",
+      "category_name": "Professeurs, professions scientifiques"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "35",
+      "category_name": "Professions de l’information, des arts et des spectacles"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "37",
+      "category_name": "Cadres administratifs et commerciaux d’entreprise"
+    },
+    {
+      "group_code": "3",
+      "group_name": "Cadres et professions intellectuelles supérieures",
+      "category_code": "38",
+      "category_name": "Ingénieurs et cadres techniques d’entreprise"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "42",
+      "category_name": "Professeurs des écoles, instituteurs et assimilés"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "43",
+      "category_name": "Professions intermédiaires de la santé et du travail social"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "44",
+      "category_name": "Clergé, religieux"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "45",
+      "category_name": "Professions intermédiaires administratives de la fonction publique"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "46",
+      "category_name": "Professions intermédiaires administratives et commerciales des entreprises"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "47",
+      "category_name": "Techniciens"
+    },
+    {
+      "group_code": "4",
+      "group_name": "Professions intermédiaires",
+      "category_code": "48",
+      "category_name": "Contremaîtres, agents de maîtrise"
+    },
+    {
+      "group_code": "5",
+      "group_name": "Employés",
+      "category_code": "52",
+      "category_name": "Employés civils et agents de service de la fonction publique"
+    },
+    {
+      "group_code": "5",
+      "group_name": "Employés",
+      "category_code": "53",
+      "category_name": "Policiers et militaires"
+    },
+    {
+      "group_code": "5",
+      "group_name": "Employés",
+      "category_code": "54",
+      "category_name": "Employés administratifs d’entreprise"
+    },
+    {
+      "group_code": "5",
+      "group_name": "Employés",
+      "category_code": "55",
+      "category_name": "Employés de commerce"
+    },
+    {
+      "group_code": "5",
+      "group_name": "Employés",
+      "category_code": "56",
+      "category_name": "Personnels des services directs aux particuliers"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "62",
+      "category_name": "Ouvriers qualifiés de type industriel"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "63",
+      "category_name": "Ouvriers qualifiés de type artisanal"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "64",
+      "category_name": "Chauffeurs"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "65",
+      "category_name": "Ouvriers qualifiés de la manutention, du magasinage et du transport"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "67",
+      "category_name": "Ouvriers non qualifiés de type industriel"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "68",
+      "category_name": "Ouvriers non qualifiés de type artisanal"
+    },
+    {
+      "group_code": "6",
+      "group_name": "Ouvriers",
+      "category_code": "69",
+      "category_name": "Ouvriers agricoles"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "71",
+      "category_name": "Anciens agriculteurs exploitants"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "72",
+      "category_name": "Anciens artisans, commerçants et chefs d’entreprise"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "74",
+      "category_name": "Anciens cadres"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "75",
+      "category_name": "Anciennes professions intermédiaires"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "77",
+      "category_name": "Anciens employés"
+    },
+    {
+      "group_code": "7",
+      "group_name": "Retraités",
+      "category_code": "78",
+      "category_name": "Anciens ouvriers"
+    },
+    {
+      "group_code": "8",
+      "group_name": "Autres personnes sans activité professionnelle",
+      "category_code": "81",
+      "category_name": "Chômeurs n’ayant jamais travaillé"
+    },
+    {
+      "group_code": "8",
+      "group_name": "Autres personnes sans activité professionnelle",
+      "category_code": "83",
+      "category_name": "Militaires du contingent"
+    },
+    {
+      "group_code": "8",
+      "group_name": "Autres personnes sans activité professionnelle",
+      "category_code": "84",
+      "category_name": "Élèves, étudiants"
+    },
+    {
+      "group_code": "8",
+      "group_name": "Autres personnes sans activité professionnelle",
+      "category_code": "85",
+      "category_name": "Personnes diverses sans activité professionnelle de moins de 60 ans (sauf retraités)"
+    },
+    {
+      "group_code": "8",
+      "group_name": "Autres personnes sans activité professionnelle",
+      "category_code": "86",
+      "category_name": "Personnes diverses sans activité professionnelle de 60 ans et plus (sauf retraités)"
+    }
+  ],
+  "meta": {
+    "title": "Professions et catégories socioprofessionnelles en France - Free Download",
+    "description": "Correspondance entre les groupes et les catégories de la nomenclature française des professions et catégories socioprofessionnelles. Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Professions et catégories socioprofessionnelles en France | ListBase",
+    "seo_description": "Download Professions et catégories socioprofessionnelles en France — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Professions_et_cat%C3%A9gories_socioprofessionnelles_en_France"
+    ]
+  }
+}
