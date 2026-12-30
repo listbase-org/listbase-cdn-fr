@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-29T02:28:49.467Z",
-  "total_datasets": 767,
-  "total_records": 1353199,
+  "generated": "2026-12-30T02:22:28.187Z",
+  "total_datasets": 768,
+  "total_records": 1353215,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 11
+      "dataset_count": 12
     }
   ],
   "datasets": [
@@ -23279,6 +23279,30 @@
         "xlsx": {
           "name": "fr-anciennes-unites-de-mesure_FR.xlsx",
           "size": 8285
+        }
+      }
+    },
+    {
+      "id": "fr-chevaux-fiscaux-deux-roues",
+      "name": "Puissance fiscale des deux-roues motorisés en France",
+      "category": "units",
+      "record_count": 16,
+      "columns": [
+        "min_displacement_cm3",
+        "max_displacement_exclusive_cm3",
+        "fiscal_horsepower"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Cheval_fiscal",
+      "updated": "2026-12",
+      "size": 3818,
+      "files": {
+        "csv": {
+          "name": "fr-chevaux-fiscaux-deux-roues_FR.csv",
+          "size": 369
+        },
+        "xlsx": {
+          "name": "fr-chevaux-fiscaux-deux-roues_FR.xlsx",
+          "size": 7065
         }
       }
     },
