@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-30T02:22:28.187Z",
-  "total_datasets": 768,
-  "total_records": 1353215,
+  "generated": "2026-12-30T02:22:40.524Z",
+  "total_datasets": 769,
+  "total_records": 1353328,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -21825,6 +21825,39 @@
         "xlsx": {
           "name": "fr-occitanie-clubs-football_FR.xlsx",
           "size": 6951
+        }
+      }
+    },
+    {
+      "id": "fr-palmares-tour-de-france",
+      "name": "Palmarès du Tour de France depuis 1903",
+      "category": "sports",
+      "record_count": 113,
+      "columns": [
+        "year_and_edition",
+        "winner",
+        "second_place",
+        "third_place",
+        "winning_team",
+        "stage_count",
+        "distance_km",
+        "winner_average_speed",
+        "mountains_winner",
+        "points_winner",
+        "young_rider_winner",
+        "combativity_winner"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Palmar%C3%A8s_du_Tour_de_France",
+      "updated": "2026-12",
+      "size": 54772,
+      "files": {
+        "csv": {
+          "name": "fr-palmares-tour-de-france_FR.csv",
+          "size": 17736
+        },
+        "xlsx": {
+          "name": "fr-palmares-tour-de-france_FR.xlsx",
+          "size": 17717
         }
       }
     },
