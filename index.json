@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-30T02:22:52.123Z",
-  "total_datasets": 770,
-  "total_records": 1353370,
+  "generated": "2026-12-31T02:26:17.950Z",
+  "total_datasets": 771,
+  "total_records": 1353410,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -21124,6 +21124,29 @@
         "xlsx": {
           "name": "fr-membres-academie-royale-des-sciences_FR.xlsx",
           "size": 27748
+        }
+      }
+    },
+    {
+      "id": "fr-musees-scientifiques-en-france",
+      "name": "Musées et centres scientifiques en France",
+      "category": "science",
+      "record_count": 40,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Cat%C3%A9gorie%3AMus%C3%A9e_scientifique_en_France",
+      "updated": "2026-12",
+      "size": 6784,
+      "files": {
+        "csv": {
+          "name": "fr-musees-scientifiques-en-france_FR.csv",
+          "size": 3378
+        },
+        "xlsx": {
+          "name": "fr-musees-scientifiques-en-france_FR.xlsx",
+          "size": 8458
         }
       }
     },
