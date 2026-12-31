@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-31T02:26:29.864Z",
-  "total_datasets": 772,
-  "total_records": 1353426,
+  "generated": "2026-12-31T02:26:41.645Z",
+  "total_datasets": 773,
+  "total_records": 1353514,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "geography",
@@ -3254,6 +3254,29 @@
         "xlsx": {
           "name": "fr-restaurants-michelin_FR.xlsx",
           "size": 1074187
+        }
+      }
+    },
+    {
+      "id": "fr-sauces-francaises",
+      "name": "Sauces françaises",
+      "category": "food",
+      "record_count": 88,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Cat%C3%A9gorie%3ASauce_fran%C3%A7aise",
+      "updated": "2026-12",
+      "size": 11917,
+      "files": {
+        "csv": {
+          "name": "fr-sauces-francaises_FR.csv",
+          "size": 6344
+        },
+        "xlsx": {
+          "name": "fr-sauces-francaises_FR.xlsx",
+          "size": 9838
         }
       }
     },
