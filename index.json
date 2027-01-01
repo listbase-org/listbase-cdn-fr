@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2026-12-31T02:26:41.645Z",
-  "total_datasets": 773,
-  "total_records": 1353514,
+  "generated": "2027-01-01T02:32:01.457Z",
+  "total_datasets": 774,
+  "total_records": 1353566,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -436,6 +436,32 @@
         "xlsx": {
           "name": "fr-cathedrales-catholiques_FR.xlsx",
           "size": 12771
+        }
+      }
+    },
+    {
+      "id": "fr-chateaux-departement-loire",
+      "name": "Châteaux du département de la Loire",
+      "category": "culture",
+      "record_count": 52,
+      "columns": [
+        "name",
+        "commune",
+        "protection",
+        "notes",
+        "coordinates"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_ch%C3%A2teaux_de_la_Loire",
+      "updated": "2027-01",
+      "size": 12513,
+      "files": {
+        "csv": {
+          "name": "fr-chateaux-departement-loire_FR.csv",
+          "size": 5420
+        },
+        "xlsx": {
+          "name": "fr-chateaux-departement-loire_FR.xlsx",
+          "size": 9554
         }
       }
     },
