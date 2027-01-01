@@ -1,0 +1,292 @@
+{
+  "id": "fr-tgv-voyageurs-par-annee",
+  "name": "Nombre de voyageurs du TGV par année (1981–2025)",
+  "title": "Nombre de voyageurs du TGV par année (1981–2025)",
+  "description": "Nombre annuel de voyageurs transportés par le TGV, en millions. Les chiffres incluent Eurostar à partir de 1994 et Thalys à partir de 1997.",
+  "category": "transport",
+  "source": "https://fr.wikipedia.org/wiki/TGV",
+  "source_url": "https://fr.wikipedia.org/wiki/TGV",
+  "updated": "2027-01",
+  "record_count": 41,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "passengers_million",
+      "label": "Passengers Million",
+      "type": "string"
+    },
+    {
+      "key": "cumulative_passengers_million",
+      "label": "Cumulative Passengers Million",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1981",
+      "passengers_million": "1,26",
+      "cumulative_passengers_million": "1,26",
+      "notes": ""
+    },
+    {
+      "year": "1982",
+      "passengers_million": "6,08",
+      "cumulative_passengers_million": "7,34",
+      "notes": ""
+    },
+    {
+      "year": "1983",
+      "passengers_million": "9,20",
+      "cumulative_passengers_million": "16,54",
+      "notes": ""
+    },
+    {
+      "year": "1984",
+      "passengers_million": "13,77",
+      "cumulative_passengers_million": "30,31",
+      "notes": ""
+    },
+    {
+      "year": "1985",
+      "passengers_million": "15,38",
+      "cumulative_passengers_million": "45,69",
+      "notes": ""
+    },
+    {
+      "year": "1986",
+      "passengers_million": "15,57",
+      "cumulative_passengers_million": "61,26",
+      "notes": ""
+    },
+    {
+      "year": "1987",
+      "passengers_million": "16,97",
+      "cumulative_passengers_million": "78,23",
+      "notes": ""
+    },
+    {
+      "year": "1988",
+      "passengers_million": "18,10",
+      "cumulative_passengers_million": "96,33",
+      "notes": ""
+    },
+    {
+      "year": "1989",
+      "passengers_million": "19,16",
+      "cumulative_passengers_million": "115,49",
+      "notes": ""
+    },
+    {
+      "year": "1990",
+      "passengers_million": "29,93",
+      "cumulative_passengers_million": "145,42",
+      "notes": ""
+    },
+    {
+      "year": "1991",
+      "passengers_million": "37,00",
+      "cumulative_passengers_million": "182,42",
+      "notes": ""
+    },
+    {
+      "year": "1992",
+      "passengers_million": "39,30",
+      "cumulative_passengers_million": "221,72",
+      "notes": ""
+    },
+    {
+      "year": "1993",
+      "passengers_million": "40,12",
+      "cumulative_passengers_million": "261,84",
+      "notes": ""
+    },
+    {
+      "year": "1994",
+      "passengers_million": "43,91",
+      "cumulative_passengers_million": "305,75",
+      "notes": "À partir de 1994, y compris Eurostar"
+    },
+    {
+      "year": "1995",
+      "passengers_million": "46,59",
+      "cumulative_passengers_million": "352,34",
+      "notes": ""
+    },
+    {
+      "year": "1996",
+      "passengers_million": "55,73",
+      "cumulative_passengers_million": "408,07",
+      "notes": ""
+    },
+    {
+      "year": "1997",
+      "passengers_million": "62,60",
+      "cumulative_passengers_million": "470,67",
+      "notes": "À partir de 1997, y compris Thalys"
+    },
+    {
+      "year": "1998",
+      "passengers_million": "71,00",
+      "cumulative_passengers_million": "541,67",
+      "notes": ""
+    },
+    {
+      "year": "1999",
+      "passengers_million": "74,00",
+      "cumulative_passengers_million": "615,67",
+      "notes": ""
+    },
+    {
+      "year": "2000",
+      "passengers_million": "79,70",
+      "cumulative_passengers_million": "695,37",
+      "notes": ""
+    },
+    {
+      "year": "2001",
+      "passengers_million": "83,50",
+      "cumulative_passengers_million": "778,87",
+      "notes": ""
+    },
+    {
+      "year": "2002",
+      "passengers_million": "87,90",
+      "cumulative_passengers_million": "866,77",
+      "notes": ""
+    },
+    {
+      "year": "2003",
+      "passengers_million": "86,70",
+      "cumulative_passengers_million": "953,47",
+      "notes": ""
+    },
+    {
+      "year": "2004",
+      "passengers_million": "90,80",
+      "cumulative_passengers_million": "1044,27",
+      "notes": ""
+    },
+    {
+      "year": "2005",
+      "passengers_million": "94,00",
+      "cumulative_passengers_million": "1138,27",
+      "notes": ""
+    },
+    {
+      "year": "2006",
+      "passengers_million": "97",
+      "cumulative_passengers_million": "1235",
+      "notes": ""
+    },
+    {
+      "year": "2008",
+      "passengers_million": "114",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2009",
+      "passengers_million": "122",
+      "cumulative_passengers_million": "1540",
+      "notes": ""
+    },
+    {
+      "year": "2010",
+      "passengers_million": "98,5",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2013",
+      "passengers_million": "",
+      "cumulative_passengers_million": "2000",
+      "notes": ""
+    },
+    {
+      "year": "2015",
+      "passengers_million": "127",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2016",
+      "passengers_million": "126",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2017",
+      "passengers_million": "138",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2018",
+      "passengers_million": "135",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2019",
+      "passengers_million": "142",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2020",
+      "passengers_million": "75,5",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2021",
+      "passengers_million": "95,5",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2022",
+      "passengers_million": "142",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2023",
+      "passengers_million": "156",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2024",
+      "passengers_million": "163",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    },
+    {
+      "year": "2025",
+      "passengers_million": "168",
+      "cumulative_passengers_million": "",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Nombre de voyageurs du TGV par année (1981–2025) - Free Download",
+    "description": "Nombre annuel de voyageurs transportés par le TGV, en millions. Les chiffres incluent Eurostar à partir de 1994 et Thalys à partir de 1997. Contains 41 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nombre de voyageurs du TGV par année (1981–2025) | ListBase",
+    "seo_description": "Download Nombre de voyageurs du TGV par année (1981–2025) — 41 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 41 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/TGV"
+    ]
+  }
+}

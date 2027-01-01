@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2027-01-01T02:32:13.538Z",
-  "total_datasets": 775,
-  "total_records": 1353656,
+  "generated": "2027-01-01T02:32:24.852Z",
+  "total_datasets": 776,
+  "total_records": 1353697,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "units",
@@ -23339,6 +23339,31 @@
         "xlsx": {
           "name": "fr-stations-metro-paris_FR.xlsx",
           "size": 17189
+        }
+      }
+    },
+    {
+      "id": "fr-tgv-voyageurs-par-annee",
+      "name": "Nombre de voyageurs du TGV par année (1981–2025)",
+      "category": "transport",
+      "record_count": 41,
+      "columns": [
+        "year",
+        "passengers_million",
+        "cumulative_passengers_million",
+        "notes"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/TGV",
+      "updated": "2027-01",
+      "size": 7333,
+      "files": {
+        "csv": {
+          "name": "fr-tgv-voyageurs-par-annee_FR.csv",
+          "size": 1121
+        },
+        "xlsx": {
+          "name": "fr-tgv-voyageurs-par-annee_FR.xlsx",
+          "size": 7989
         }
       }
     },
