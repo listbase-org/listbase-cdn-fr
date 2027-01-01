@@ -1,12 +1,12 @@
 {
   "lang": "fr",
-  "generated": "2027-01-01T02:32:01.457Z",
-  "total_datasets": 774,
-  "total_records": 1353566,
+  "generated": "2027-01-01T02:32:13.538Z",
+  "total_datasets": 775,
+  "total_records": 1353656,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -384,6 +384,31 @@
         "xlsx": {
           "name": "fr-races-porcines_FR.xlsx",
           "size": 7324
+        }
+      }
+    },
+    {
+      "id": "fr-valeur-production-agricole-1990-2019",
+      "name": "Valeur des productions agricoles en France (1990–2019)",
+      "category": "agriculture",
+      "record_count": 90,
+      "columns": [
+        "production",
+        "group",
+        "year",
+        "value_billion_eur"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Agriculture_en_France",
+      "updated": "2027-01",
+      "size": 14149,
+      "files": {
+        "csv": {
+          "name": "fr-valeur-production-agricole-1990-2019_FR.csv",
+          "size": 4209
+        },
+        "xlsx": {
+          "name": "fr-valeur-production-agricole-1990-2019_FR.xlsx",
+          "size": 8571
         }
       }
     },

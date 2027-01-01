@@ -1,0 +1,586 @@
+{
+  "id": "fr-valeur-production-agricole-1990-2019",
+  "name": "Valeur des productions agricoles en France (1990–2019)",
+  "title": "Valeur des productions agricoles en France (1990–2019)",
+  "description": "Valeur des productions agricoles françaises par catégorie, en milliards d'euros, pour certaines années entre 1990 et 2019.",
+  "category": "agriculture",
+  "source": "https://fr.wikipedia.org/wiki/Agriculture_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Agriculture_en_France",
+  "updated": "2027-01",
+  "record_count": 90,
+  "columns": [
+    {
+      "key": "production",
+      "label": "Production",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "value_billion_eur",
+      "label": "Value Billion Eur",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "production": "Production végétale",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "34,2"
+    },
+    {
+      "production": "Production végétale",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "31,5"
+    },
+    {
+      "production": "Production végétale",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "40,2"
+    },
+    {
+      "production": "Production végétale",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "42,7"
+    },
+    {
+      "production": "Production végétale",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "44,7"
+    },
+    {
+      "production": "Céréales",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "9,1"
+    },
+    {
+      "production": "Céréales",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "6,7"
+    },
+    {
+      "production": "Céréales",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "11,7"
+    },
+    {
+      "production": "Céréales",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "11,0"
+    },
+    {
+      "production": "Céréales",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "10,8"
+    },
+    {
+      "production": "Oléagineux",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "1,8"
+    },
+    {
+      "production": "Oléagineux",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "1,0"
+    },
+    {
+      "production": "Oléagineux",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "2,7"
+    },
+    {
+      "production": "Oléagineux",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "2,5"
+    },
+    {
+      "production": "Oléagineux",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "2,1"
+    },
+    {
+      "production": "Fruits",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "2,4"
+    },
+    {
+      "production": "Fruits",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "2,4"
+    },
+    {
+      "production": "Fruits",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "2,8"
+    },
+    {
+      "production": "Fruits",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "2,7"
+    },
+    {
+      "production": "Fruits",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "3,1"
+    },
+    {
+      "production": "Légumes",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "2,7"
+    },
+    {
+      "production": "Légumes",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "3,0"
+    },
+    {
+      "production": "Légumes",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "3,0"
+    },
+    {
+      "production": "Légumes",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "2,8"
+    },
+    {
+      "production": "Légumes",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "9,9"
+    },
+    {
+      "production": "Vins",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "9,0"
+    },
+    {
+      "production": "Vins",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "9,5"
+    },
+    {
+      "production": "Vins",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "9,6"
+    },
+    {
+      "production": "Vins",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "12,4"
+    },
+    {
+      "production": "Vins",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "12,0"
+    },
+    {
+      "production": "Autres",
+      "group": "Production végétale",
+      "year": "1990",
+      "value_billion_eur": "9,2"
+    },
+    {
+      "production": "Autres",
+      "group": "Production végétale",
+      "year": "2000",
+      "value_billion_eur": "8,9"
+    },
+    {
+      "production": "Autres",
+      "group": "Production végétale",
+      "year": "2010",
+      "value_billion_eur": "10,5"
+    },
+    {
+      "production": "Autres",
+      "group": "Production végétale",
+      "year": "2014",
+      "value_billion_eur": "11,3"
+    },
+    {
+      "production": "Autres",
+      "group": "Production végétale",
+      "year": "2019",
+      "value_billion_eur": "7,0"
+    },
+    {
+      "production": "Production animale",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "23,4"
+    },
+    {
+      "production": "Production animale",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "22,8"
+    },
+    {
+      "production": "Production animale",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "22,9"
+    },
+    {
+      "production": "Production animale",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "27,0"
+    },
+    {
+      "production": "Production animale",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "26,5"
+    },
+    {
+      "production": "Bovins",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "7,7"
+    },
+    {
+      "production": "Bovins",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "6,5"
+    },
+    {
+      "production": "Bovins",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "6,5"
+    },
+    {
+      "production": "Bovins",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "7,3"
+    },
+    {
+      "production": "Bovins",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "6,8"
+    },
+    {
+      "production": "Porcins",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "2,9"
+    },
+    {
+      "production": "Porcins",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "3,0"
+    },
+    {
+      "production": "Porcins",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "2,8"
+    },
+    {
+      "production": "Porcins",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "3,2"
+    },
+    {
+      "production": "Porcins",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "3,5"
+    },
+    {
+      "production": "Lait",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "7,9"
+    },
+    {
+      "production": "Lait",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "8,0"
+    },
+    {
+      "production": "Lait",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "8,1"
+    },
+    {
+      "production": "Lait",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "10,2"
+    },
+    {
+      "production": "Lait",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "10,0"
+    },
+    {
+      "production": "Produits avicoles",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "3,4"
+    },
+    {
+      "production": "Produits avicoles",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "4,0"
+    },
+    {
+      "production": "Produits avicoles",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "4,1"
+    },
+    {
+      "production": "Produits avicoles",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "4,8"
+    },
+    {
+      "production": "Produits avicoles",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "4,7"
+    },
+    {
+      "production": "Autres",
+      "group": "Production animale",
+      "year": "1990",
+      "value_billion_eur": "1,5"
+    },
+    {
+      "production": "Autres",
+      "group": "Production animale",
+      "year": "2000",
+      "value_billion_eur": "1,4"
+    },
+    {
+      "production": "Autres",
+      "group": "Production animale",
+      "year": "2010",
+      "value_billion_eur": "1,3"
+    },
+    {
+      "production": "Autres",
+      "group": "Production animale",
+      "year": "2014",
+      "value_billion_eur": "1,4"
+    },
+    {
+      "production": "Autres",
+      "group": "Production animale",
+      "year": "2019",
+      "value_billion_eur": "1,4"
+    },
+    {
+      "production": "Production de services",
+      "group": "",
+      "year": "1990",
+      "value_billion_eur": "2,0"
+    },
+    {
+      "production": "Production de services",
+      "group": "",
+      "year": "2000",
+      "value_billion_eur": "3,0"
+    },
+    {
+      "production": "Production de services",
+      "group": "",
+      "year": "2010",
+      "value_billion_eur": "4,1"
+    },
+    {
+      "production": "Production de services",
+      "group": "",
+      "year": "2014",
+      "value_billion_eur": "4,7"
+    },
+    {
+      "production": "Production de services",
+      "group": "",
+      "year": "2019",
+      "value_billion_eur": "5,0"
+    },
+    {
+      "production": "Subventions sur les produits",
+      "group": "",
+      "year": "1990",
+      "value_billion_eur": "0,6"
+    },
+    {
+      "production": "Subventions sur les produits",
+      "group": "",
+      "year": "2000",
+      "value_billion_eur": "6,6"
+    },
+    {
+      "production": "Subventions sur les produits",
+      "group": "",
+      "year": "2010",
+      "value_billion_eur": "1,2"
+    },
+    {
+      "production": "Subventions sur les produits",
+      "group": "",
+      "year": "2014",
+      "value_billion_eur": "1,1"
+    },
+    {
+      "production": "Subventions sur les produits",
+      "group": "",
+      "year": "2019",
+      "value_billion_eur": "1,1"
+    },
+    {
+      "production": "Production totale",
+      "group": "",
+      "year": "1990",
+      "value_billion_eur": "60,2"
+    },
+    {
+      "production": "Production totale",
+      "group": "",
+      "year": "2000",
+      "value_billion_eur": "63,9"
+    },
+    {
+      "production": "Production totale",
+      "group": "",
+      "year": "2010",
+      "value_billion_eur": "68,4"
+    },
+    {
+      "production": "Production totale",
+      "group": "",
+      "year": "2014",
+      "value_billion_eur": "75,4"
+    },
+    {
+      "production": "Production totale",
+      "group": "",
+      "year": "2019",
+      "value_billion_eur": "77,3"
+    },
+    {
+      "production": "Autres subventions",
+      "group": "",
+      "year": "1990",
+      "value_billion_eur": "1,7"
+    },
+    {
+      "production": "Autres subventions",
+      "group": "",
+      "year": "2000",
+      "value_billion_eur": "1,6"
+    },
+    {
+      "production": "Autres subventions",
+      "group": "",
+      "year": "2010",
+      "value_billion_eur": "8,5"
+    },
+    {
+      "production": "Autres subventions",
+      "group": "",
+      "year": "2014",
+      "value_billion_eur": "8,0"
+    },
+    {
+      "production": "Autres subventions",
+      "group": "",
+      "year": "2019",
+      "value_billion_eur": "8,3"
+    },
+    {
+      "production": "Total des ressources",
+      "group": "",
+      "year": "1990",
+      "value_billion_eur": "61,8"
+    },
+    {
+      "production": "Total des ressources",
+      "group": "",
+      "year": "2000",
+      "value_billion_eur": "65,5"
+    },
+    {
+      "production": "Total des ressources",
+      "group": "",
+      "year": "2010",
+      "value_billion_eur": "76,9"
+    },
+    {
+      "production": "Total des ressources",
+      "group": "",
+      "year": "2014",
+      "value_billion_eur": "83,4"
+    },
+    {
+      "production": "Total des ressources",
+      "group": "",
+      "year": "2019",
+      "value_billion_eur": "85,6"
+    }
+  ],
+  "meta": {
+    "title": "Valeur des productions agricoles en France (1990–2019) - Free Download",
+    "description": "Valeur des productions agricoles françaises par catégorie, en milliards d'euros, pour certaines années entre 1990 et 2019. Contains 90 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Valeur des productions agricoles en France (1990–2019) | ListBase",
+    "seo_description": "Download Valeur des productions agricoles en France (1990–2019) — 90 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 90 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Agriculture_en_France"
+    ]
+  }
+}
