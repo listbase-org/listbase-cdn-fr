@@ -1,0 +1,400 @@
+{
+  "id": "fr-chaines-nationales-tnt",
+  "name": "Chaînes nationales de la télévision numérique terrestre en France",
+  "title": "Chaînes nationales de la télévision numérique terrestre en France",
+  "description": "Liste des chaînes nationales de la TNT française avec leur numéro, leur propriétaire, leur mode d'accès, leur multiplex et leur format de diffusion.",
+  "category": "tech",
+  "source": "https://fr.wikipedia.org/wiki/Télévision_numérique_terrestre_en_France",
+  "source_url": "https://fr.wikipedia.org/wiki/Télévision_numérique_terrestre_en_France",
+  "updated": "2027-01",
+  "record_count": 27,
+  "columns": [
+    {
+      "key": "channel_number",
+      "label": "Channel Number",
+      "type": "number"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "owner",
+      "label": "Owner",
+      "type": "string"
+    },
+    {
+      "key": "headquarters",
+      "label": "Headquarters",
+      "type": "string"
+    },
+    {
+      "key": "access",
+      "label": "Access",
+      "type": "string"
+    },
+    {
+      "key": "broadcast_start",
+      "label": "Broadcast Start",
+      "type": "string"
+    },
+    {
+      "key": "license_expiry",
+      "label": "License Expiry",
+      "type": "string"
+    },
+    {
+      "key": "multiplex",
+      "label": "Multiplex",
+      "type": "string"
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "channel_number": "1",
+      "name": "TF1",
+      "type": "Généraliste privée",
+      "owner": "Groupe TF1",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "5 mai 2033",
+      "multiplex": "R6",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "2",
+      "name": "France 2",
+      "type": "Généraliste publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R1",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "3",
+      "name": "France 3",
+      "type": "Généraliste publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R1",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "4",
+      "name": "France 4",
+      "type": "Généraliste publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R1",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "5",
+      "name": "France 5",
+      "type": "Généraliste publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "6",
+      "name": "M6",
+      "type": "Généraliste privée",
+      "owner": "Groupe M6",
+      "headquarters": "Neuilly-sur-Seine",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "5 mai 2033",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "7",
+      "name": "Arte",
+      "type": "Généraliste publique",
+      "owner": "Arte France",
+      "headquarters": "Strasbourg",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "8",
+      "name": "LCP",
+      "type": "Thématique publique",
+      "owner": "Assemblée nationale , Sénat",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "non",
+      "multiplex": "R6",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "9",
+      "name": "W9",
+      "type": "Généraliste privée",
+      "owner": "Groupe M6",
+      "headquarters": "Neuilly-sur-Seine",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "28 février 2035",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "10",
+      "name": "TMC",
+      "type": "Généraliste privée",
+      "owner": "Groupe TF1",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005",
+      "license_expiry": "28 février 2035",
+      "multiplex": "R6",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "11",
+      "name": "TFX",
+      "type": "Généraliste privée",
+      "owner": "Groupe TF1",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "31 mars 2005 (NT1) / 30 janvier 2018 (TFX)",
+      "license_expiry": "28 février 2035",
+      "multiplex": "R6",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "12",
+      "name": "Gulli",
+      "type": "Généraliste privée",
+      "owner": "Groupe M6",
+      "headquarters": "Neuilly-sur-Seine",
+      "access": "Gratuit",
+      "broadcast_start": "18 novembre 2005",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "13",
+      "name": "BFM TV",
+      "type": "Thématique privée",
+      "owner": "RMC BFM",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "28 novembre 2005",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "14",
+      "name": "CNews",
+      "type": "Thématique privée",
+      "owner": "Groupe Canal+",
+      "headquarters": "Issy-les-Moulineaux",
+      "access": "Gratuit",
+      "broadcast_start": "14 octobre 2005 (I>Télé) / 27 février 2017 (CNews)",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "15",
+      "name": "LCI",
+      "type": "Thématique privée",
+      "owner": "Groupe TF1",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "15 février 2006",
+      "license_expiry": "28 février 2035",
+      "multiplex": "R6",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "16",
+      "name": "France Info",
+      "type": "Thématique publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "1 septembre 2016",
+      "license_expiry": "non",
+      "multiplex": "R1",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "17",
+      "name": "CStar",
+      "type": "Généraliste privée",
+      "owner": "Groupe Canal+",
+      "headquarters": "Issy-les-Moulineaux",
+      "access": "Gratuit",
+      "broadcast_start": "17 octobre 2005 (Europe 2 TV) / 5 septembre 2016 (CStar)",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "18",
+      "name": "T18",
+      "type": "Généraliste privée",
+      "owner": "Czech Media Invest",
+      "headquarters": "Issy-les-Moulineaux",
+      "access": "Gratuit",
+      "broadcast_start": "6 juin 2025",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "19",
+      "name": "Novo 19",
+      "type": "Généraliste privée",
+      "owner": "Groupe SIPA Ouest-France",
+      "headquarters": "Rennes",
+      "access": "Gratuit",
+      "broadcast_start": "1 septembre 2025",
+      "license_expiry": "31 août 2035",
+      "multiplex": "R2",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "20",
+      "name": "TF1 Séries Films",
+      "type": "Généraliste privée",
+      "owner": "Groupe TF1",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "12 décembre 2012 (HD1) / 29 janvier 2018 (TF1 Séries Films)",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R7",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "21",
+      "name": "La chaîne L'Équipe",
+      "type": "Thématique privée",
+      "owner": "Groupe Amaury",
+      "headquarters": "Boulogne-Billancourt",
+      "access": "Gratuit",
+      "broadcast_start": "3 septembre 2016",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R7",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "22",
+      "name": "6ter",
+      "type": "Généraliste privée",
+      "owner": "Groupe M6",
+      "headquarters": "Neuilly-sur-Seine",
+      "access": "Gratuit",
+      "broadcast_start": "12 décembre 2012",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "23",
+      "name": "RMC Story",
+      "type": "Généraliste privée",
+      "owner": "RMC BFM",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "12 décembre 2012 (Numéro 23) / 3 septembre 2018 (RMC Story)",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R7",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "24",
+      "name": "RMC Découverte",
+      "type": "Thématique privée",
+      "owner": "RMC BFM",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "12 décembre 2012",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R7",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "25",
+      "name": "RMC Life",
+      "type": "Généraliste privée",
+      "owner": "RMC BFM",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "12 décembre 2012 (Chérie 25) / 1 octobre 2025 (RMC Life)",
+      "license_expiry": "11 décembre 2027",
+      "multiplex": "R7",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "26",
+      "name": "Paris Première",
+      "type": "Généraliste privée",
+      "owner": "Groupe M6",
+      "headquarters": "Neuilly-sur-Seine",
+      "access": "Payant (plages en clair)",
+      "broadcast_start": "17 novembre 2005",
+      "license_expiry": "2027",
+      "multiplex": "R4",
+      "format": "HD ( 1080i )"
+    },
+    {
+      "channel_number": "52",
+      "name": "France 2 UHD",
+      "type": "Généraliste publique",
+      "owner": "France Télévisions",
+      "headquarters": "Paris",
+      "access": "Gratuit",
+      "broadcast_start": "23 janvier 2024",
+      "license_expiry": "non",
+      "multiplex": "R9",
+      "format": "UHD ( 2160p )"
+    }
+  ],
+  "meta": {
+    "title": "Chaînes nationales de la télévision numérique terrestre en France - Free Download",
+    "description": "Liste des chaînes nationales de la TNT française avec leur numéro, leur propriétaire, leur mode d'accès, leur multiplex et leur format de diffusion. Contains 27 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Chaînes nationales de la télévision numérique terrestre en France | ListBase",
+    "seo_description": "Download Chaînes nationales de la télévision numérique terrestre en France — 27 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 27 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://fr.wikipedia.org/wiki/Télévision_numérique_terrestre_en_France"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2027-01-01T02:32:24.852Z",
-  "total_datasets": 776,
-  "total_records": 1353697,
+  "generated": "2027-01-02T02:22:09.590Z",
+  "total_datasets": 777,
+  "total_records": 1353724,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -22088,6 +22088,37 @@
         "xlsx": {
           "name": "fr-centres-de-donnees-neutres_FR.xlsx",
           "size": 16928
+        }
+      }
+    },
+    {
+      "id": "fr-chaines-nationales-tnt",
+      "name": "Chaînes nationales de la télévision numérique terrestre en France",
+      "category": "tech",
+      "record_count": 27,
+      "columns": [
+        "channel_number",
+        "name",
+        "type",
+        "owner",
+        "headquarters",
+        "access",
+        "broadcast_start",
+        "license_expiry",
+        "multiplex",
+        "format"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Télévision_numérique_terrestre_en_France",
+      "updated": "2027-01",
+      "size": 11922,
+      "files": {
+        "csv": {
+          "name": "fr-chaines-nationales-tnt_FR.csv",
+          "size": 3931
+        },
+        "xlsx": {
+          "name": "fr-chaines-nationales-tnt_FR.xlsx",
+          "size": 8690
         }
       }
     },
