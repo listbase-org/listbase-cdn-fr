@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2027-01-02T02:22:09.590Z",
-  "total_datasets": 777,
-  "total_records": 1353724,
+  "generated": "2027-01-02T02:22:21.770Z",
+  "total_datasets": 778,
+  "total_records": 1353752,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -17053,6 +17053,29 @@
         "xlsx": {
           "name": "fr-instruments-de-musique_FR.xlsx",
           "size": 8295
+        }
+      }
+    },
+    {
+      "id": "fr-opera-de-paris-denominations",
+      "name": "Dénominations successives de l'Opéra de Paris",
+      "category": "music",
+      "record_count": 28,
+      "columns": [
+        "date",
+        "name"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Opéra_de_Paris",
+      "updated": "2027-01",
+      "size": 3853,
+      "files": {
+        "csv": {
+          "name": "fr-opera-de-paris-denominations_FR.csv",
+          "size": 1336
+        },
+        "xlsx": {
+          "name": "fr-opera-de-paris-denominations_FR.xlsx",
+          "size": 7451
         }
       }
     },
