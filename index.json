@@ -1,8 +1,8 @@
 {
   "lang": "fr",
-  "generated": "2027-01-02T02:22:21.770Z",
-  "total_datasets": 778,
-  "total_records": 1353752,
+  "generated": "2027-01-02T02:22:32.712Z",
+  "total_datasets": 779,
+  "total_records": 1353806,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "food",
@@ -3066,6 +3066,30 @@
         "xlsx": {
           "name": "fr-plan-comptable-general-comptes_FR.xlsx",
           "size": 9470
+        }
+      }
+    },
+    {
+      "id": "fr-sous-gouverneurs-banque-de-france",
+      "name": "Sous-gouverneurs de la Banque de France",
+      "category": "finance",
+      "record_count": 54,
+      "columns": [
+        "decree_date",
+        "first_deputy_governor",
+        "second_deputy_governor"
+      ],
+      "source": "https://fr.wikipedia.org/wiki/Liste_des_sous-gouverneurs_de_la_Banque_de_France",
+      "updated": "2027-01",
+      "size": 9954,
+      "files": {
+        "csv": {
+          "name": "fr-sous-gouverneurs-banque-de-france_FR.csv",
+          "size": 2973
+        },
+        "xlsx": {
+          "name": "fr-sous-gouverneurs-banque-de-france_FR.xlsx",
+          "size": 8656
         }
       }
     },
